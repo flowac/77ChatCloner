@@ -1,0 +1,10 @@
+# Local scratch, raw inputs, HTTP cache, and staging artifacts
+tmp/
+scripts/_cache/
+scripts/_staging/
+
+# OS & Python artifacts
+.DS_Store
+__pycache__/
+*.py[cod]
+*.pyo

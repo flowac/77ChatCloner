@@ -1,0 +1,2044 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>77ChatArchives (Complete HTML Text Edition) - 77ChatArchivist - Cyberpunk: Edgerunners (Anime)</title>
+  <style type="text/css">
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0 auto;
+      max-width: 960px;
+      padding: 1.5em 1em 3em;
+      background: #0a0505;
+      color: #d8c2c2;
+      font-family: "Nimbus Roman No9 L", "Times New Roman", Georgia, serif;
+      line-height: 1.5;
+    }
+    a { color: #e04646; }
+    a:hover { color: #ff7878; }
+    p.message { text-align: center; }
+    .meta h1 { font-size: 1.6em; text-align: center; color: #f0dada; }
+    .meta h2 { font-size: 1.25em; text-align: center; margin-top: 2.2em; color: #e8c6c6; page-break-before: always; }
+    .meta.recovered-chapter h2 { color: #ff5959; }
+    .meta.continuation-chapter h2 { color: #5cd6ff; }
+    .meta .byline { text-align: center; margin-bottom: 1em; }
+    .meta dl.tags { border: 1px solid #4e1515; background: #120707; padding: 1em; }
+    .meta dt { font-weight: 700; color: #e0a8a8; }
+    .meta dd { margin: -1.4em 0 0.45em 10.5em; }
+    .meta .endnote-link { font-size: .85em; text-align: center; margin-top: 0.4em; }
+    #afterword { margin-top: 3em; border-top: 1px solid #4e1515; padding-top: 1.2em; }
+    #chapters { padding: 0.5em 0; }
+    .userstuff { padding: 0.4em 0; }
+    blockquote.userstuff {
+      border-left: 3px solid #910000;
+      background: #140606;
+      padding: 0.6em 1em;
+      margin: 0.6em auto;
+      max-width: 860px;
+    }
+    .toc-heading { display: none; }
+    .toc-box {
+      border: 1px solid #4e1515;
+      background: #120707;
+      padding: 0.9em 1.2em;
+      margin: 1.2em 0 1.8em;
+    }
+    .toc-box summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: #e8b0b0;
+    }
+    .toc-list {
+      columns: 2;
+      column-gap: 2em;
+      margin: 0.8em 0 0;
+      padding-left: 1.4em;
+      font-size: 0.92em;
+    }
+    .toc-list li { margin-bottom: 0.25em; }
+
+    /* Authentic 77Net/Chat & 20Net/Chat HTML Text Terminal Card */
+    .chapter-terminal-wrap {
+      margin: 0.8em auto 1.6em;
+      max-width: 860px;
+    }
+    .terminal-outer {
+      --rail-outer: #4e0101;
+      --rail-mid: #910000;
+      --rail-inner: #bd0000;
+      --text-primary: #bd0000;
+      --text-bright: #e01a1a;
+      --text-handle: #d41515;
+      --text-server: #a81010;
+      --text-greentext: #c93b2b;
+      position: relative;
+      background: #010101;
+      color: var(--text-primary);
+      font-family: "Courier New", "SF Mono", "Menlo", "Monaco", "Consolas", "Liberation Mono", monospace;
+      font-size: 15px;
+      line-height: 1.52;
+      padding: 14px 16px;
+      box-shadow: 0 0 28px rgba(78, 1, 1, 0.38), inset 0 0 20px rgba(78, 1, 1, 0.22);
+      overflow: visible;
+    }
+    .terminal-outer::before,
+    .terminal-outer::after {
+      content: "";
+      position: absolute;
+      pointer-events: none;
+    }
+    .terminal-outer::before {
+      inset: 10px 0;
+      border-top: 2px solid var(--rail-mid);
+      border-bottom: 2px solid var(--rail-mid);
+      box-shadow: 0 -2px 0 var(--rail-outer), 0 2px 0 var(--rail-outer);
+    }
+    .terminal-outer::after {
+      inset: 0 12px;
+      border-left: 2px solid var(--rail-mid);
+      border-right: 2px solid var(--rail-mid);
+      box-shadow: -2px 0 0 var(--rail-outer), 2px 0 0 var(--rail-outer);
+    }
+    .terminal-outer.is-2020 {
+      --rail-outer: #0d4a14;
+      --rail-mid: #1a8a27;
+      --rail-inner: #27bd39;
+      --text-primary: #27bd39;
+      --text-bright: #4ef061;
+      --text-handle: #3dd950;
+      --text-server: #1fa32f;
+      --text-greentext: #52f268;
+      box-shadow: 0 0 28px rgba(13, 74, 20, 0.38), inset 0 0 20px rgba(13, 74, 20, 0.22);
+    }
+    .terminal-inner {
+      position: relative;
+      z-index: 1;
+      background: #010101;
+      border: 1px solid var(--rail-outer);
+      padding: 16px 20px 22px;
+      overflow: visible;
+    }
+    .terminal-header {
+      margin-bottom: 14px;
+    }
+    .terminal-net-title {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--text-bright);
+      line-height: 1.2;
+    }
+    .terminal-divider {
+      border: none;
+      border-top: 2px dashed var(--rail-inner);
+      margin: 7px 0 8px;
+      opacity: 0.9;
+    }
+    .terminal-channel {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: 0.02em;
+    }
+    .chat-log {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      overflow: visible;
+    }
+    .msg-line {
+      padding: 1px 2px;
+      word-break: break-word;
+      overflow: visible;
+      line-height: 1.52;
+    }
+    .msg-chat {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      column-gap: 0.6em;
+      align-items: baseline;
+    }
+    .msg-handle {
+      color: var(--text-handle);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .msg-body {
+      white-space: pre-wrap;
+      min-width: 0;
+    }
+    .msg-greentext .msg-body {
+      color: var(--text-greentext);
+    }
+    .msg-server {
+      font-style: italic;
+      color: var(--text-server);
+      overflow: visible;
+    }
+    .msg-server.is-strikethrough {
+      text-decoration: line-through;
+      text-decoration-thickness: 1.5px;
+    }
+    .msg-bold-token {
+      font-weight: 700;
+      color: var(--text-bright);
+      font-style: normal;
+    }
+    .msg-raw {
+      white-space: pre-wrap;
+      color: var(--text-primary);
+    }
+    .inline-media {
+      margin-top: 6px;
+    }
+    .inline-media img {
+      display: block;
+      max-width: min(380px, 100%);
+      height: auto;
+      border: 1px solid var(--rail-inner);
+      padding: 2px;
+      background: #010101;
+    }
+
+    @media (max-width: 680px) {
+      .meta dd { margin: 0.1em 0 0.6em 0; }
+      .toc-list { columns: 1; }
+      .terminal-inner { padding: 12px 12px 16px; }
+      .msg-chat { grid-template-columns: 1fr; row-gap: 1px; }
+    }
+  </style>
+</head>
+<body>
+
+<div id="preface">
+  <h2 class="toc-heading">Preface</h2>
+
+  <p class="message">
+    <b>77ChatArchives (Complete HTML Text Edition)</b><br />
+    Posted originally on the <a href="https://archiveofourown.org/">Archive of Our Own</a> at <a href="https://archiveofourown.org/works/42673071">https://archiveofourown.org/works/42673071</a>.<br />
+    All 35 chapters (30 Archival [29 AO3 + 1 Recovered] + 5 Fan Continuation) are recreated as selectable HTML text. Only the 19 actual inline pictures are embedded as self-contained local images. Interactive terminal edition: <a href="index.html">index.html</a>.
+  </p>
+
+  <div class="meta">
+    <dl class="tags">
+      <dt>Rating:</dt>
+      <dd><a href="https://archiveofourown.org/tags/Explicit">Explicit</a></dd>
+      <dt>Archive Warning:</dt>
+      <dd><a href="https://archiveofourown.org/tags/Choose%20Not%20To%20Use%20Archive%20Warnings">Creator Chose Not To Use Archive Warnings</a></dd>
+      <dt>Categories:</dt>
+      <dd><a href="https://archiveofourown.org/tags/F*s*M">F/M</a>, <a href="https://archiveofourown.org/tags/Other">Other</a></dd>
+      <dt>Fandom:</dt>
+      <dd><a href="https://archiveofourown.org/tags/Cyberpunk:%20Edgerunners%20(Anime)">Cyberpunk: Edgerunners (Anime)</a></dd>
+      <dt>Relationship:</dt>
+      <dd><a href="https://archiveofourown.org/tags/Lucy*s*David%20Martinez%20(Cyberpunk:%20Edgerunners)">Lucy/David Martinez (Cyberpunk: Edgerunners)</a></dd>
+      <dt>Characters:</dt>
+      <dd><a href="https://archiveofourown.org/tags/Lucy%20(Cyberpunk:%20Edgerunners)">Lucy (Cyberpunk: Edgerunners)</a>, <a href="https://archiveofourown.org/tags/David%20Martinez%20(Cyberpunk:%20Edgerunners)">David Martinez (Cyberpunk: Edgerunners)</a>, <a href="https://archiveofourown.org/tags/8ug8ear%20(Cyberpunk%202077)">8ug8ear (Cyberpunk 2077)</a>, <a href="https://archiveofourown.org/tags/Vortex%20(Cyberpunk%202077)">Vortex (Cyberpunk 2077)</a>, <a href="https://archiveofourown.org/tags/R3n0%20(Cyberpunk%202077)">R3n0 (Cyberpunk 2077)</a>, <a href="https://archiveofourown.org/tags/T-Bug%20(Cyberpunk%202077)">T-Bug (Cyberpunk 2077)</a>, <a href="https://archiveofourown.org/tags/Kiwi%20(Cyberpunk:%20Edgerunners)">Kiwi (Cyberpunk: Edgerunners)</a></dd>
+      <dt>Additional Tags:</dt>
+      <dd><a href="https://archiveofourown.org/tags/Cyberbullying">Cyberbullying</a>, <a href="https://archiveofourown.org/tags/Lucy%20has%20an%20awful%20time">Lucy has an awful time</a>, <a href="https://archiveofourown.org/tags/NTR%20but%20not%20that%20kind">NTR but not that kind</a>, <a href="https://archiveofourown.org/tags/This%20started%20as%20a%20greentext%20and%20got%20out%20of%20hand">This started as a greentext and got out of hand</a></dd>
+      <dt>Language:</dt>
+      <dd>English</dd>
+      <dt>Stats:</dt>
+      <dd>
+        Published: 2022-10-27 &middot;
+        Updated: 2022-12-06 &middot;
+        Words: 6,245 &middot;
+        Chapters: 35/35 (30 Archival [29 AO3 + 1 Recovered] + 5 Fan Continuation)
+      </dd>
+    </dl>
+    <h1>77ChatArchives</h1>
+    <div class="byline">by <a rel="author" href="https://archiveofourown.org/users/77ChatArchivist/pseuds/77ChatArchivist">77ChatArchivist</a></div>
+    <p>Summary</p>
+    <blockquote class="userstuff"><p>A archive of Lucy's increasing insanity as she attempts to convince her 'friends' from the Netrunner message board that she's in a relationship, and not a stalker.</p></blockquote>
+
+    <details class="toc-box" open="open">
+      <summary>Chapter Index (35 chapters)</summary>
+      <ol class="toc-list">
+      <li><a href="#chapter-ao3-ch01">Chapter 1</a></li>
+      <li><a href="#chapter-ao3-ch02">Chapter 2</a></li>
+      <li><a href="#chapter-ao3-ch03">Chapter 3</a></li>
+      <li><a href="#chapter-ao3-ch04">Chapter 4</a></li>
+      <li><a href="#chapter-ao3-ch05">Chapter 5</a></li>
+      <li><a href="#chapter-ao3-ch06">Chapter 6</a></li>
+      <li><a href="#chapter-recovered-7l7htbumnxs91">Recovered: Meeting the In-Law (Gloria Martinez) [RECOVERED]</a></li>
+      <li><a href="#chapter-ao3-ch07">Chapter 7</a></li>
+      <li><a href="#chapter-ao3-ch08">Chapter 8</a></li>
+      <li><a href="#chapter-ao3-ch09">Chapter 9</a></li>
+      <li><a href="#chapter-ao3-ch10">Chapter 10</a></li>
+      <li><a href="#chapter-ao3-ch11">Chapter 11</a></li>
+      <li><a href="#chapter-ao3-ch12">Chapter 12</a></li>
+      <li><a href="#chapter-ao3-ch13">Chapter 13</a></li>
+      <li><a href="#chapter-ao3-ch14">Chapter 14</a></li>
+      <li><a href="#chapter-ao3-ch15">Chapter 15</a></li>
+      <li><a href="#chapter-ao3-ch16">Chapter 16</a></li>
+      <li><a href="#chapter-ao3-ch17">Chapter 17</a></li>
+      <li><a href="#chapter-ao3-ch18">Chapter 18</a></li>
+      <li><a href="#chapter-ao3-ch19">Chapter 19</a></li>
+      <li><a href="#chapter-ao3-ch20">Chapter 20</a></li>
+      <li><a href="#chapter-ao3-ch21">Chapter 21</a></li>
+      <li><a href="#chapter-ao3-ch22">Chapter 22</a></li>
+      <li><a href="#chapter-ao3-ch23">Chapter 23</a></li>
+      <li><a href="#chapter-ao3-ch24">Chapter 24</a></li>
+      <li><a href="#chapter-ao3-ch25">Chapter 25</a></li>
+      <li><a href="#chapter-ao3-ch26">Chapter 26</a></li>
+      <li><a href="#chapter-ao3-ch27">Chapter 27</a></li>
+      <li><a href="#chapter-ao3-ch28">Chapter 28: A Brief Intermission [BONUS]</a></li>
+      <li><a href="#chapter-ao3-ch29">Chapter 29</a></li>
+      <li><a href="#chapter-cont-01">Fan Continuation 1: Admin Privileges [FAN CONTINUATION]</a></li>
+      <li><a href="#chapter-cont-02">Fan Continuation 2: Militech Toy [FAN CONTINUATION]</a></li>
+      <li><a href="#chapter-cont-03">Fan Continuation 3: Dead Drop [FAN CONTINUATION]</a></li>
+      <li><a href="#chapter-cont-04">Fan Continuation 4: Arasaka Tower [FAN CONTINUATION]</a></li>
+      <li><a href="#chapter-cont-05">Fan Continuation 5: Orbital Relay [FAN CONTINUATION]</a></li>
+      </ol>
+    </details>
+  </div>
+</div>
+
+<div id="chapters" class="userstuff">
+
+<div class="meta group" id="chapter-ao3-ch01">
+  <h2 class="heading">
+      Chapter 1
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>What&#x27;s the best model of Midnight Lady?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I&#x27;ve got the Eddies and I want to give my future boyfriend a nice suprise.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>&quot;Future&quot; boyfriend?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>We&#x27;re not dating yet, but I can tell he&#x27;s into me.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Pr0t0killx03&gt;:</span><div class="msg-body"><span>Lol. Doubt it.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Heard it all before Lun4.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Anyway, installing an implant meant for hookers isn&#x27;t going to make guys like you anymore.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Boys will just think you&#x27;re desperate.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>You making up men agin Lun4cy?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I&#x27;m not lying! His name is David, and he&#x27;s really sweet and he&#x27;s cute.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Oh, him.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>I really don&#x27;t see him being interested after what you did.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>He got over it.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>We&#x27;ve been running together in the evenings and he&#x27;s being really nice.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Sounds like there&#x27;s a story there.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Pr0t0killx03&gt;:</span><div class="msg-body"><span>Let me translate from Lun4cy to sane.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Pr0t0killx03&gt;:</span><div class="msg-body"><span>&quot;I pissed off some guy, and now I&#x27;m chasing him at night to try and get laid&quot;</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Now that sounds more like Lun4. XD</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Fuck off Pr0t0.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I&#x27;ve totally been with guys before.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Pr0t0killx03&gt;:</span><div class="msg-body"><span>Didn&#x27;t say you hadn&#x27;t. Lol defensive much?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>pfft. Total virgin.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>....Can someone actually answer my question?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Reading their catalog. Looks like the DVB/07 has an self-vibrating function.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Pr0t0killx03&gt;:</span><div class="msg-body"><span>The Femcel option? Sounds perfect for Lun4.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I AM NOT A FEMCEL</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Oh wow, they make one with RGB.</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch02">
+  <h2 class="heading">
+      Chapter 2
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Well, it&#x27;s been fun ladies, but I&#x27;ve got a date with David planned.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Pr0t0killx03&gt;:</span><div class="msg-body"><span>For the last fucking time, no one belives that you&#x27;ve got a boyfriend</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>But it&#x27;s true!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Not this shit again, I&#x27;m out.</span></div></div>
+        <div class="msg-line msg-server">Message from server: T-Bug has disconnected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Look Lun4cy, maybe we would&#x27;ve bought you finding a man, but this crap about him using a Sandy in bed is too much.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Make it more believable next time.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I posted pictures of us though, explain that.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>You mean like this picture?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><div class="inline-media"><img src="assets/inline/ao3-ch02-img-1.png" alt="David looking surprised next to Kiwi smoking a cigarette while topless" width="317" height="284" loading="lazy" /></div></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Suprisingly, she wasn&#x27;t lying about the Sandy. The rest is fiction, though. Found him on Jig-Jig Street. He&#x27;s cheap, but he charges more for the boyfriend experience.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>LOL, Busted. Explain that one Lun4.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Pr0t0killx03&gt;:</span><div class="msg-body"><span>ROFL. LUN4CY GOT CUCKED BY HER JOYTOY LMAO</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>KIWI WHAT THE FUCK.</span></div></div>
+        <div class="msg-line msg-server">Message from server: Lun4cy has disconnected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Pr0t0killx03&gt;:</span><div class="msg-body"><span>Screencapped and saved. You&#x27;re my hero Blue</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch03">
+  <h2 class="heading">
+      Chapter 3
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Look, all I&#x27;m saying is that Netrunners who could upgrade from ice baths, but don&#x27;t, are probably just exibitionists.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I actually prefer the baths, never been a fan of the chairs.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>....I rest my case.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>What&#x27;s that supposed to mean?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>I see your point 8ug.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Hey!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Remind me, which Runner was it that &#x27;accidentally&#x27; uploaded a bootleg XBD of her and a joytoy?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>HE&#x27;S NOT A JOYTOY</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Still not buying it.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>And who was it that posted a picture of her naked with the same guy a week later?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Fuck you for that btw, I was on a job. I don&#x27;t need to see your junk flash up while I&#x27;m working.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>V0rtex told me to do it.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>No, I told you to prove that you have a bf.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Not to scroll yourself being slammed by some rentboy.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Fuck you guys, I&#x27;m jacking out.</span></div></div>
+        <div class="msg-line msg-server">Message from server: Lun4cy has disconnected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Lol</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Never gets old.</span></div></div>
+        <div class="msg-line msg-server">Message from server: Blue_Milk has connected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Getting lots of angry messages from Lun4cy, what&#x27;d I miss?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Started with ice baths. Read the chat.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>I see. You guys know I still use the ice? Saves on my power bill. Water too, if I count it as a shower.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>That&#x27;s cool girl, respect the hustle.</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch04">
+  <h2 class="heading">
+      Chapter 4
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Pr0t0killx03&gt;:</span><div class="msg-body"><span>Girls, an update on our favorite desperate runner.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Pr0t0killx03&gt;:</span><div class="msg-body"><span>So, I was at Afterlife a few weeks ago, scrolled some pics. Only just got around to checking the reel, and guess who I saw?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Pr0t0killx03&gt;:</span><div class="msg-body"><div class="inline-media"><img src="assets/inline/ao3-ch04-img-1.png" alt="David celebrating at the Afterlife with Kiwi, Dorio, Maine, and Rebecca while Lucy sits alone in the background" width="378" height="260" loading="lazy" /></div></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Is that Lun4cy&#x27;s joytoy? The one she keeps trying to tell us is her input?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Pr0t0killx03&gt;:</span><div class="msg-body"><span>Lol, yeah it is. Don&#x27;t know who the women are, he&#x27;s probably booked for a bachelorette party, or something.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Pr0t0killx03&gt;:</span><div class="msg-body"><span>But check who&#x27;s in the background.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Pr0t0killx03&gt;:</span><div class="msg-body"><div class="inline-media"><img src="assets/inline/ao3-ch04-img-2.png" alt="Cropped close-up of Lucy drinking alone in the background" width="111" height="180" loading="lazy" /></div></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Oh man, that&#x27;s just sad.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Omfg, Lmao. She&#x27;s following the poor guy.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Pr0t0killx03&gt;:</span><div class="msg-body"><span>Do you think stayed around to watch her husbando get thrown around by the lanky chick? Lol. She must be like 80, and she&#x27;s getting more action than Lun4cy.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>.......80?</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch05">
+  <h2 class="heading">
+      Chapter 5
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>So someone&#x27;s been a naughty girl.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Hey Lun4cy, how old are you?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>20. Why?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Wow. Ok then Ladies, take a look at this.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><div class="inline-media"><img src="assets/inline/ao3-ch05-img-1.png" alt="School portrait of David Martinez in his Arasaka Academy uniform" width="153" height="199" loading="lazy" /></div></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Presenting one David Martinez. Arasaka Academy dropout.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Aged Seventeen.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>She didn&#x27;t</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Oh, she did. We&#x27;ve all seen the BDs.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>What the fuck Lun4?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I DIDN&#x27;T KNOW!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Jesus Christ.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Is there someone we can call? NCPD, The Mox, &#x27;Saka?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>DON&#x27;T!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>PLEASE</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Best not, we don&#x27;t want any heat here.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>....</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>If I go to prison because of you Lun4cy, you&#x27;re a dead woman.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Lun4cy around high-schoolers.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><div class="inline-media"><img src="assets/inline/ao3-ch05-img-2.png" alt="Lucy grinning with glowing red lens-flare eyes" width="218" height="110" loading="lazy" /></div></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Lol, but really tho. Gross.</span></div></div>
+        <div class="msg-line msg-server">Message from server: Pr0t0killx03 has connected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Pr0t0killx03&gt;:</span><div class="msg-body"><span>Lun4cy fucked a Corpo? Ew.</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch06">
+  <h2 class="heading">
+      Chapter 6
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I don&#x27;t even care if you don&#x27;t believe me anymore.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I&#x27;m going on a nice day out with David, you losers can stay inside by yourselves.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Don&#x27;t get mad, Lun4. I&#x27;m just asking for David&#x27;s deets. I&#x27;ve got an itch that needs scratching.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Pr0t0killx03&gt;:</span><div class="msg-body"><span>And if you&#x27;re going to get lonely in the mean time, we can find you a substitute.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Pr0t0killx03&gt;:</span><div class="msg-body"><span>Why not that old guy Blue scrolled herself with? Seeing as neither you or your Joytoy mind an age gap.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Too far.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>You leave Falco out of this.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Another one? Do you know every manwhore in this city?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Falco isn&#x27;t a joytoy</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Lol</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>AND DAVID ISN&#x27;T EITHER</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Pr0t0killx03&gt;:</span><div class="msg-body"><span>lmao</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Pr0t0killx03&gt;:</span><div class="msg-body"><span>Don&#x27;t be embarrassed Lun4cy, it&#x27;s something you&#x27;ve got in common with David.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Pr0t0killx03&gt;:</span><div class="msg-body"><span>He was with that old lady from that party, so why not take a moustache ride?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Cut it out.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Pr0t0killx03&gt;:</span><div class="msg-body"><span>Maybe &#x27;your boyfriend&#x27; is onto something with banging the elderly.</span></div></div>
+        <div class="msg-line msg-server is-strikethrough">Message from server: Pr0t0killx03 has disconnected.</div>
+        <div class="msg-line msg-server">Message from server: <strong class="msg-bold-token">WARNING.</strong> Jacking out without safely disconnecting may cause system damage.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>WTF was that?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>No idea.</span></div></div>
+        <div class="msg-line msg-server">Message from server: Blue_Milk has disconnected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Pr0t0, you OK?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Pr0t0?</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group recovered-chapter" id="chapter-recovered-7l7htbumnxs91">
+  <h2 class="heading">
+      Recovered: Meeting the In-Law (Gloria Martinez)
+  </h2>
+    <p>Chapter Notes</p>
+      <blockquote class="userstuff"><p><strong>[RECOVERED PAGE — Not in original AO3 export]</strong><br />Origin: <a href="https://desuarchive.org/a/thread/243578105/#243584808">/a/ thread #243578105 post #243584808</a><br />Local seed 7l7htbumnxs91.png (missing from AO3 HTML export). Slotted at #7 (between Ch 6 and Ch 7) in Complete order to match narrative continuity (after Ch 5/6 and before Ch 7&#x27;s established relationship / Ch 10&#x27;s mention of Gloria&#x27;s death) and Reddit r/Edgerunners Part 7 &#x27;meeting the in-law&#x27; (y2cbl8). Earliest 4chan /a/ post timestamp (2022-10-08 20:47:53 UTC, #243584808) is preserved for Chronological mode.<br />Reference: <a href="https://www.reddit.com/r/Edgerunners/comments/y2cbl8/femcel_saga_part_7_meeting_the_inlaw/">r/Edgerunners (Part 7: meeting the in-law, y2cbl8)</a></p></blockquote>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>How do you suppose I should introduce myself to David&#x27;s mom?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I was thinking maybe dial back the makeup, look more natural. Don&#x27;t want to come off as slutty. Latina fury and all...</span></div></div>
+        <div class="msg-line msg-chat msg-greentext"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>&gt;The imaginary boyfriend now has a latina mom.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>lmao @ Catho Lun4.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>The lore is getting deeper.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Imagine if this was real.You&#x27;d be the only virgin around to fail the whore test.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>You jealous shits wish you had a bombshell of a redhead mom like my Davido. How can your orphan inputs even compete?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><div class="inline-media"><img src="assets/inline/recovered-7l7htbumnxs91-img-1.png" alt="Portrait of Gloria Martinez looking over her shoulder" width="235" height="235" loading="lazy" /></div></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>This can&#x27;t be fucking happening.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>wdym?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Do you even check the pics you post? I know you&#x27;re desperate but damn.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>oh fuck me</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>!?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Using obituary pictures for your joytoy larp, now that&#x27;s fucking low even for the resident pedo.</span></div></div>
+        <div class="msg-line msg-server">Message from server: T-Bug has connected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>AHAHAHHAHAHAHAHAHAHAHAHHAHAHAHAHAHHAHAHA</span></div></div>
+        <div class="msg-line msg-server">Message from server: Lun4cy has disconnected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Lol. It&#x27;s one of those days.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>AHAHAHAHAHAHAHA THIS IS GETTING FRAMED</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>NO AMOUNT OF ARISTOTLE CAN FIX THIS BITCH</span></div></div>
+        <div class="msg-line msg-server">Message from server: User T-Bug has requested a public archive.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>kek</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Blue, you really ought to get her on some meds.</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch07">
+  <h2 class="heading">
+      Chapter 7
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Did you girls see the news about the Mr.Studd recall? Looks like everyone with a XCV/19 just about roasted their dicks off.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Mega lolz. Manwhores had it coming.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Anything to say Lun4cy?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Fuck off</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Do you want to tell them, or should I?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>FUCK OFF KIWI</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Guess I&#x27;ll tell the story then.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>David has a Mr.Studd.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>OMFG. Yes</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Last night, I get about 30 calls from Lun4cy.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>&quot;Send a car, right now&quot; &quot;Get David to a Ripper&quot;</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>lmao. :D</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>When I get there, David comes running out. The kid&#x27;s pants are on fire. Literally on fire.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Rofl</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>So we get him there, screaming the entire way.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>No sign of Lun4cy, and we don&#x27;t hear anything from her.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>You left your &quot;boyfriend&quot; to suffer Lun4?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Yeah bitch, at least take him yourself.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>That&#x27;s the best part, she couldn&#x27;t.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Any guesses on what they were doing when the overheat started?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>YES YES YES YES YES</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Holy kek</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>no way.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>She&#x27;s been in an ice bath all day, and won&#x27;t come out. She won&#x27;t even talk to David.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>I&#x27;m actually crying. Fuck me</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Laughing so hard the Tyger&#x27;s came over to make sure I wasn&#x27;t going pyscho.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Hey Lun4cy, big boss Tyger dude says &quot;Tell poor lady, I very sorry for her pussy.&quot;</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>You can all go fuck yourselves.</span></div></div>
+        <div class="msg-line msg-server">Message from server: Lun4cy has disconnected.</div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch08">
+  <h2 class="heading">
+      Chapter 8
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Can&#x27;t go wrong with anything Tetratronic if you&#x27;re looking to upgrade V0rtex. Gives some serious kick for the Eddies</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Hard Wire has good stock. They&#x27;re lesser known, but I rate their soft.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Fuck off, Corpo shill.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>So everyone&#x27;s going for more RAM over buffer size these days?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Pretty much, you want quickhacks in your back pocket if things get rough.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I use a Paraline.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>wat?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>...Why?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Clue&#x27;s in the name. It lets you run multiple breach protocols simultaneously.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Why would you ever... Why am I even asking?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>And because It&#x27;s Militech, it&#x27;s good for cracking Arasaka ICE walls.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Lun4 cracking &#x27;Saka ICE? lol</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Who is this schizo?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Our resident freak of nature.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>A Fuyutsuki MK.1 is only 5 large.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Are you struggling Lun4?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Did you blow all your scratch on your joytoy?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>HE&#x27;S NOT A JOYTOY</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Do you have somewhere to stay?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Are you jacked in from a box on the street?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Lun4cy right now:</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><div class="inline-media"><img src="assets/inline/ao3-ch08-img-1.png" alt="Lucy peeking out of a cardboard box labeled MAY CONTAIN NUT" width="214" height="116" loading="lazy" /></div></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>rofl</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>too true lmao.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>I&#x27;m so embarrassed.</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch09">
+  <h2 class="heading">
+      Chapter 9
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Lun4cy this stuff is disgusting, you&#x27;re sick.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>But it&#x27;s not mine!</span></div></div>
+        <div class="msg-line msg-server">Message from server: V0rtex has connected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Girls, you would not believe the day I&#x27;ve had.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Wtf is this shit?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>You know those BDs Lun4 was uploading?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>R3n0 got hold of her watch history from her wreath.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>It&#x27;s fucking wild.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>We were laughing at the 1000s of views of some moon BD.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Then we saw the snuff.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>I&#x27;m so fucked, this shit is on my work deck.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>XBDs of Psychos? I think I&#x27;m going to be sick.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>That isn&#x27;t mine! I just watch the moon BD!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>So how&#x27;d it get on your wreath?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I lent it to David, his was broken.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>They must have been put on there when he had it.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>NOW YOU&#x27;RE PINNING IT ON THE JOYTOY?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>An Arasaka dropout has a trove of black market BDs? Rrrrriiiiggghhhhtttttt...</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Blue you&#x27;ve used his services, what&#x27;s your take?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>No chance, sweetest kid I&#x27;ve ever met.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Wouldn&#x27;t even stare at me naked.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Really? Aw, that&#x27;s so sweet. :)</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>PRIORITIES YOU FUCKING FREAK.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Lun4, get some help. Anyone know how to get this shit off my drive?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Format the drive, lose the deck.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>There&#x27;s a warehouse full of old crap out back, I&#x27;ll dump it there.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Fuck me, it&#x27;s all murders and ads for moon tours.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>This bitch is cracked.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Don&#x27;t forget the folder labelled &quot;proof&quot;.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Is that her and the joytoy?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>WHY IS IT 4TBs?</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch10">
+  <h2 class="heading">
+      Chapter 10
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I need some help.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>We know. We&#x27;ve seen your BDs.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Not like that. I mean, I need some advice.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>And you&#x27;re asking us because?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>You&#x27;re my best friends.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>That&#x27;s really sad.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Lol</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>David&#x27;s been staying around mine a lot lately.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Because you&#x27;re paying him for sex.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>HE&#x27;S NOT A JOYTOY! He&#x27;s my boyfriend, he really, really is! You&#x27;re just jealous.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>lmao :D</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Can we move this along? I&#x27;m busy.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I don&#x27;t think David&#x27;s happy in his mom&#x27;s old place. I want him to move in with me. But I don&#x27;t know how to ask him and I don&#x27;t know if we&#x27;re there yet, and I don&#x27;t want to look clingy.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Bit late for looking clingy, Lun4.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Just tell me how I should ask him. He doesn&#x27;t sleep properly when he&#x27;s not with me. I&#x27;m worried about him.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>....How do you know that?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I slotted him with a tracking chip. He keeps going for runs in the middle of the night.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Guys?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Is anyone still there?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Oh my fucking god.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Yeah. Fuck this.</span></div></div>
+        <div class="msg-line msg-server">Message from server: R3n0 has disconnected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>What&#x27;s wrong with that?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I just want to make sure he&#x27;s safe, some pervert tried to kidnap him the other day.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Was it you?</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch11">
+  <h2 class="heading">
+      Chapter 11
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-server">Message from server: Blue_Milk has connected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Word of advice ladies. Don&#x27;t deep dive when your crew&#x27;s solo is both impatient and on the verge of going psycho.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Ow.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Glad you&#x27;re OK Blue, we saw what happened on NN54.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>What happened? I only just woke up.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Fuck</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>You&#x27;re not going to like this.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Just tell me.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Half your crew got zeroed.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Bug!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Blue&#x27;s a big girl, she can handle it.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Don&#x27;t know what they did, but the place was swarmed. MaxTac. Entire building went up in a fireball shortly after.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>I need to check in with the others.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Back later.</span></div></div>
+        <div class="msg-line msg-server">Message from server: Blue_Milk has disconnected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>You could&#x27;ve let me give her the good news first.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>There&#x27;s good news?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Sure is.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><div class="inline-media"><img src="assets/inline/ao3-ch11-img-1.png" alt="NCPD camera footage of David in his yellow jacket carrying a naked Lucy over his shoulder" width="159" height="119" loading="lazy" /></div></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Camera footage, ripped from NCPD servers.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>I recognise that jacket.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>I recognise that ass.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Lun4cy&#x27;s joytoy got her out?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Now that&#x27;s service.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>He&#x27;s like the hooker Trauma Team. What a guy.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>I want to get in on that, did we ever work out his number?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>V0RTEX, NO!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>You know where he&#x27;s been!</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch12">
+  <h2 class="heading">
+      Chapter 12
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Heads up, someone zeroed one of Arasaka&#x27;s runners.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Oh boy.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Stay out of any &#x27;Saka systems, some serious ICE in play right now.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Soulkiller?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Don&#x27;t know, not risking it.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Well, there goes my plans for the evening.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Anyone got anything going on?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Not really.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Date night.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>&quot;Date night&quot; with a joytoy. lol</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>How does a date work with the &#x27;boyfriend experience&#x27; anyway? I mean, who pays at the restaurant?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I&#x27;m not letting you ruin this for me.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I need to get ready, see you guys tomorrow.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Wait.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>You scroll the entire evening, with a timestamp, and I&#x27;ll believe you about David.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Fuck off.</span></div></div>
+        <div class="msg-line msg-server">Message from server: Lun4cy has disconnected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Nice try.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Wait for it.</span></div></div>
+        <div class="msg-line msg-server">Message from server: Lun4cy has connected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lunc4y&gt;:</span><div class="msg-body"><span>You have to belive me after this, OK?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><div class="inline-media"><img src="assets/inline/ao3-ch12-img-1.png" alt="Selfie of Lucy smiling with 4:00pm written on her collarbone" width="237" height="230" loading="lazy" /></div></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>lmao</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Sure Lun4, I promise.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Why is she always naked? It&#x27;s four in the afternoon.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Fucking NEETrunners</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch13">
+  <h2 class="heading">
+      Chapter 13
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Lun4cy, word on the street is that your joytoy is making a bit of a name for himself.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Care to comment?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>He&#x27;s not a joytoy.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>...Not really sure what I expected.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Heard you aren&#x27;t with the old crew anymore, Lun4.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>But David is? How&#x27;d that work out?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>The kid stepped up. Good thing too, none of the others are suited for running the show.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>You could&#x27;ve done it.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>I&#x27;m more of a follower.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>The view&#x27;s better back here. :)</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>I&#x27;ll say. I&#x27;ve seen his ass.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Did we really never find his deets?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Don&#x27;t you dare.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Not her you need to worry about.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>KIWI!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Hey, I didn&#x27;t mean me.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>WHO?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>I&#x27;m sworn to secrecy. Won&#x27;t say. Sorry Lun4, but I won&#x27;t betray a friend like that.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>It&#x27;s Rebecca isn&#x27;t it?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Maybe.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>You tell her to stay away from him.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Who&#x27;s Rebecca?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Solo in our crew.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Looks like you&#x27;ve got a rival Lun4, nervous?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Why would I be nervous? David and I have a special connection, Rebecca doesn&#x27;t have that with him. We live together, and we spend every night together. He loves me, no way he&#x27;d ever think of looking at another woman when he&#x27;s got me. I&#x27;m not nervous.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>wow</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Uh huh. I see, totally calm.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>She&#x27;s too old for him anyway.</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch14">
+  <h2 class="heading">
+      Chapter 14
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Lets say I believe you that David isn&#x27;t a joytoy.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>How did you two meet then?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>It was so romantic, we met on the NCART.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>He&#x27;d seen me around before, and wanted to get to know me.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>She tried to picksocket him.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>He collapsed, she jumped on him in the meatwagon, and took him back to her place.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>what?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>You have to be fucking with us</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Stop it Kiwi! You know it wasn&#x27;t like that!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Lun4, what the fuck does that mean?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>She&#x27;s making it sound worse than it was!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Did you climb on top of a 17 year old in an ambulance or not?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Yes, but it was for a good reason!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>That&#x27;s insane, even for you.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>I&#x27;m actually getting chills, this is so fucked up.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>It gets worse. Dashcam footage from the night:</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><div class="inline-media"><img src="assets/inline/ao3-ch14-img-1.png" alt="Dashcam footage of Lucy straddling David strapped to a stretcher rolling down a dark road" width="181" height="183" loading="lazy" /></div></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Is he tied down?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>YOU FUCKING KIDNAPPED HIM?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>No! I was saving him!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>From what? You rolled him out an ambulance!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>I blame myself, really.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Blue?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Lun4cy once asked me what to look for in a man.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>I said I&#x27;ve always liked guys with a nice set of wheels.</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch15">
+  <h2 class="heading">
+      Chapter 15
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>You all remember Lun4cy&#x27;s &#x27;proof&#x27; folder?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Wish I didn&#x27;t.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>I watched it.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>WTF why? Don&#x27;t tell me you&#x27;re a pervert too.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>It was for a good cause.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Here&#x27;s the highlight reel.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>This better be good V0rtex.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Lun4 seeing David&#x27;s Mr.Studd for the first time:</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><div class="inline-media"><img src="assets/inline/ao3-ch15-img-1.png" alt="Close-up of Lucy staring wide-eyed with a blank expression" width="96" height="120" loading="lazy" /></div></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Oh, I see where this is going.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>lol.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>She was so smug about it too. I&#x27;ll enjoy this.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>This is Lun4 after deciding she could handle it.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><div class="inline-media"><img src="assets/inline/ao3-ch15-img-2.png" alt="Close-up of Lucy blushing heavily with a shocked, regretful expression" width="160" height="165" loading="lazy" /></div></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>I have titled it &quot;Regret&quot;.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Ha!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Oh, this is mean. Keep going.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>LMAO</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>My favorite next. Lun4&#x27;s face after David uses his Sandevistan. And hits the wrong hole.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><div class="inline-media"><img src="assets/inline/ao3-ch15-img-3.png" alt="Close-up of Lucy grimacing in pain with tears running down her face" width="152" height="158" loading="lazy" /></div></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>rofl. poor girl.</span></div></div>
+        <div class="msg-line msg-server">Message from server: Lun4cy has connected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>......You know something, V0rtex?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>You&#x27;re a real pain in the ass sometimes.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Eh, looks like you&#x27;ve had worse.</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch16">
+  <h2 class="heading">
+      Chapter 16
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Everyone all set for the meetup?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>I&#x27;m ready, but how do I know who&#x27;s who?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Never been to one of these before.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Just say what you&#x27;ll be wearing.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Suit jacket, skirt, red mask.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Coming straight from work, I&#x27;ll be in uniform.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Got a sweet jacket from the Tygers.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>I&#x27;ll be in an Us Cracks shirt.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>That everyone who&#x27;s coming?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>You forgot me.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>You&#x27;re not coming, not after last time.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I wasn&#x27;t that bad.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>You got drunk and started crying about the moon and your joytoy or something.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Blue had to call your crew to come and get you.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I don&#x27;t remember that.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Oh, I bet you don&#x27;t.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>You were a real bitch too.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>You kept trying to pull Blue&#x27;s mask off, and saying that you&#x27;d &quot;got her nose&quot;.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>You can be a bit of a bully sometimes, Lun4cy.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Yeah Lun4, what&#x27;s your problem with Blue?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>You&#x27;re always picking on her, and I&#x27;m sick of it.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>but..she...</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>That&#x27;s not fair!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>I feel like it should be your call Blue, can she come or not?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Only if she apologises.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Fine.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I&#x27;m sorry.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>All is forgiven. Meetup is at the usual place in The Glen.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>See you there guys. :)</span></div></div>
+        <div class="msg-line msg-server">Message from server: Lun4cy has disconnected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>I thought we were going to Palms View?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Yep. lol</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Oh dear, must have slipped my mind.</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch17">
+  <h2 class="heading">
+      Chapter 17
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Leonora&gt;:</span><div class="msg-body"><span>Today&#x27;s outlook: The masses will be satisfied, but the resent remains.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Can anyone shut this bot up? Enough of this shit.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;SW33TE11I3&gt;:</span><div class="msg-body"><span>You can&#x27;t silence the truth!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>It&#x27;s pissing me off.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Leonora&gt;:</span><div class="msg-body"><span>The future is uncertain, but the downful of the oppressors is not.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Shut it down or I pull the plug.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;SW33TE11I3&gt;:</span><div class="msg-body"><span>Fine, it&#x27;s in beta anyway.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;SW33TE11I3&gt;:</span><div class="msg-body"><span>Anyone want their fortune told before I kill the script?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Sure. Why not?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Leonora&gt;:</span><div class="msg-body"><span>You shall meet your knight in shining armor, but beware things getting too hot too fast.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>I&#x27;ll keep that in mind. lol</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Good to hear one of us gets a love life.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Leonora&gt;:</span><div class="msg-body"><span>Opportunity will come your way, you should learn the value of what others discard.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>What&#x27;s that mean?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>I think it&#x27;s saying you should look for someone on a rebound. lmao</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>lol. At this point I&#x27;ll take it.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Come on, it&#x27;s just spitting out random prompts.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Leonora&gt;:</span><div class="msg-body"><span>Beware older women targeting the youth, money will be involved.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Seems to have you figured out, Lun4cy.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Rofl. Even the fucking bot thinks you&#x27;re a creep.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>&quot;Money will be involved&quot;, so he *is* a joytoy.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>NO HE&#x27;S NOT!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Tell them Kiwi!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Don&#x27;t argue with the prophet.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Leonora&gt;:</span><div class="msg-body"><span>Let age bring wisdom, and be careful about your choices. Your special place is a dumpster.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>???</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>....This thing is stupid.</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch18">
+  <h2 class="heading">
+      Chapter 18
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Lun4, what have you done to your joytoy?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>He&#x27;s not a joytoy V0rtex. Fuck off.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>No really, what happened?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Something wrong with him?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Not wrong exactly, but.. Well, just look at him.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><div class="inline-media"><img src="assets/inline/ao3-ch18-img-1.png" alt="Heavily chromed and muscular David Martinez in his yellow jacket" width="179" height="151" loading="lazy" /></div></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>He&#x27;s a beefcake now?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Saw him around. He&#x27;s got the works: subdermal armor, gorilla arms.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Oh, and he&#x27;s about a foot taller.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Christ Lun4, how much did you spend on this guy?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>What? I didn&#x27;t buy him all that.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>He had to get the eddies from somewhere, and you&#x27;re the one paying him to screw you.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>He isn&#x27;t a hooker! He&#x27;s a merc. A good one.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Fine, he runs on the side. Anyone ever heard of a new merc getting that much scratch this fast?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Nope.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Honestly, I haven&#x27;t.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>No. You paying him to get swole, Lun4?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Do muscles and chrome get you going?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Oh no.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>What?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Her wreath.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>The one filled with XBDs of cyberpyschos?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>...Fuck.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>WHAT! No, come on guys. Don&#x27;t be gonks.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>YOU HAVE A PSYCHO FETISH?!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>No!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>She wants to imagine he&#x27;s a psycho? Holy shit.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I don&#x27;t have a psycho fetish! I&#x27;m into normal stuff! I liked David pulling my hair when he was in an Arasaka uniform, but that was it!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>...I&#x27;m never getting that image out of my head.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Corpos and psychos. You have issues, Lun4.</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch19">
+  <h2 class="heading">
+      Chapter 19
+  </h2>
+    <p>Chapter Notes</p>
+      <blockquote class="userstuff"><p>Halloween special.</p></blockquote>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Spookiest shit you&#x27;ve ever seen on the net, go.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>An oldnet Succubus with Red-Out installed.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>What&#x27;s that do?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Traps a runner in the net. Complete lockdown.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Ouch.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>It snared a group of newbies. Froze them.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Flatlined a dozen guys one by one.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>It was laughing the entire time.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Pretty freaky.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>That explains why I can&#x27;t find a runner bf. lol</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>They all keep trying to fuck Demons and Black ICE</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>lmao. Anyone else got anything good?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I&#x27;ve gone beyond the Blackwall.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Bullshit.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>It&#x27;s true.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Go on then, what&#x27;s it like?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Like a maze made of razor blades.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Poetic, but it&#x27;s still bullshit.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>lol. Lun4&#x27;s worst lie yet. Including the joytoy.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>The only thing you&#x27;ve gone beyond is restraining orders.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Rofl.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>I&#x27;ve got a scary story for you.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>It&#x27;s about a poor innocent 17 year old.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Fuck off.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Who&#x27;s riding the NCART, minding his own business.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Fuck you V0rtex.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>He feels a chill run down his spine.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Like a desperate woman is breathing on his neck.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I am not desperate!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>lol</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Like anyone&#x27;s going to believe that.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>If you don&#x27;t want to look desperate, maybe don&#x27;t lie about having an input for months.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Or make up stories to try and look important.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>&quot;Beyond the Blackwall&quot; Bull fucking shit.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I&#x27;m not lying! About anything!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I&#x27;ll never forget the feeling of an AI clawing me.</span></div></div>
+        <div class="msg-line msg-server">Message from server: s_̷̸̨h_e/̷̵̴̶̸̡̢̧c/&#x27;ˉ˘o~^˘m_˟ˊe/&#x27;ˊs_</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lilith&gt;:</span><div class="msg-body"><span>I&#x27;ll never forget you either, Lucy.</span></div></div>
+        <div class="msg-line msg-server">Message from server: I_˟⊓¨˒/˚˘ˋ˟ˈ˚˟ˇ˞˒/⊓ˇ¨ˎˉˊ˞/¨~˭ˍˈ˞˝/¨¨ˎ</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>WHAT THE FUCK WAS THAT?</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch20">
+  <h2 class="heading">
+      Chapter 20
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Rolls-Royce&gt;:</span><div class="msg-body"><span>Sup bitches, thought I&#x27;d ask some upstandin&#x27; codefiends for the list of the worst runners in the city. Who are totally hexed gonks?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Uh, hi. Why would you want to know that?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Rolls-Royce&gt;:</span><div class="msg-body"><span>We&#x27;re making a new hub for old-school anti-corpo mercs. No puppets, no bullshit.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Rolls-Royce&gt;:</span><div class="msg-body"><span>Need to know the worst fuckin&#x27; runners and solos you&#x27;d never recommend workin&#x27; with. So we can avoid them.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Nix. Thinks he&#x27;s an expert, but he wouldn&#x27;t know decent soft if it bit him on the ass.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>You girls remember Bryce Mosley? That Weeflerunner sold out, ran off to join Netwatch. Heard he still sniffs around NC though, so watch out.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Rule of thumb, Rolls. If it&#x27;s a male runner, assume they&#x27;re just doing it for the attention.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Dick or gtfo is a rule here for a reason. lol</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Spectral_Kid. Rude little brat.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Isn&#x27;t he like thirteen?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Trust Lun4 to know all about the underage boy. lol</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Lmao.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Rolls-Royce&gt;:</span><div class="msg-body"><span>What&#x27;s that about?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>One more for your list. Lun4cy, stalker, got a thing for chrome and the youth.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Don&#x27;t listen to them, Rolls! I can explain!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Rolls-Royce&gt;:</span><div class="msg-body"><span>I ain&#x27;t askin&#x27;. Thanks ladies for the help. Lun4, you&#x27;re out. Can&#x27;t be havin&#x27; that shit goin&#x27; on around my boys. I got standards.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Rolls-Royce&gt;:</span><div class="msg-body"><span>They deserve better than some chrome chaser.</span></div></div>
+        <div class="msg-line msg-server">Message from server: Rolls-Royce has disconnected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Thanks a lot guys, did you have to trash my rep in front of him?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>You walked into it. Also, him?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Don&#x27;t be a gonk, Lun4. Everyone knows there&#x27;s no males on the net.</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch21">
+  <h2 class="heading">
+      Chapter 21
+  </h2>
+      <div class="endnote-link">See the end of the chapter for <a href="#endnotes-ao3-ch21">notes</a></div>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Tell me about it. Been months since I had a date.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>What happened with that guy anyway?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Died in a car chase. What are the odds?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Wasn&#x27;t he with the Tygers?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>So? He was cute.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>I tried to hit on a runner on the Net yesterday.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>He ran off screaming. Don&#x27;t know why I bother.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>That&#x27;s rough. Probably thought you were a demon.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Fucking Bartmoss.</span></div></div>
+        <div class="msg-line msg-server">Message from server: Lun4cy has connected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Guys! I&#x27;m getting a new apartment with David!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><div class="inline-media"><img src="assets/inline/ao3-ch21-img-1.png" alt="Interior view of a luxury high-rise apartment overlooking Night City" width="290" height="179" loading="lazy" /></div></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Ugh. This is all I need.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Don&#x27;t be jealous. You&#x27;ll find someone eventually.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Great advice from the girl with a joytoy.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>You&#x27;re just hiring a man for sex, Lun4. We&#x27;re talking about real relationships.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>He&#x27;s not a joytoy.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Besides what David and I have is more than sex, it&#x27;s passionate and tender. It&#x27;s about expressing what we mean to each other.</span></div></div>
+        <div class="msg-line msg-server">Message from server: Blue_Milk has connected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Lun4, I&#x27;m at yours with the moving van.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>They want to know what to do with the bed, They had to burn the mattress. Apparently, it qualifed as a health hazard.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Ew.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>KIWI! WHY WOULD YOU POST THAT HERE?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Lmao. So much for &quot;Passionate and tender&quot;</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>I&#x27;m suddenly feeling much better. Love ya Blue.</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+  <div class="meta" id="endnotes-ao3-ch21">
+    <p>Chapter End Notes</p>
+    <blockquote class="userstuff"><p>Fixed a typo.</p></blockquote>
+  </div>
+
+
+<div class="meta group" id="chapter-ao3-ch22">
+  <h2 class="heading">
+      Chapter 22
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>FYI, We&#x27;ve got some new ICE covering us now.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Should keep whatever that thing was from Halloween out.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Good work Blue. You can do that?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>I&#x27;ve got Admin rights.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Wait, does that mean you can trace us?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Why would I do that? You can trust me.</span></div></div>
+        <div class="msg-line msg-server">Message from server: Lun4cy has connected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Advice please, quickly. Before David gets back.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Trouble in paradise?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>If he&#x27;s finally gotten sick of you Lun4, you can always send him my way. :)</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Fuck off V0rtex.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I need to know what to do with David&#x27;s mom.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>What?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>David put her in our bedroom, but it&#x27;s like she&#x27;s watching us. It&#x27;s killing the mood.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>The joytoy&#x27;s mom is living with you?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>That&#x27;s so fucking weird.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>It&#x27;s not that weird. She&#x27;s dead.</span></div></div>
+        <div class="msg-line msg-server">Message from server: T-Bug has disconnected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>I&#x27;m calling the cops.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Wait, not like that! She&#x27;s in an urn!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><div class="inline-media"><img src="assets/inline/ao3-ch22-img-1.png" alt="Green-lit cremation urn labeled GLORIA MARTINEZ" width="287" height="153" loading="lazy" /></div></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Oh, thank God.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Look, what should I tell David? I don&#x27;t want her ashes in the bedroom. It&#x27;s like she&#x27;s judging me.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>That&#x27;s nothing special Lun4, we&#x27;re all judging you.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>You should hire an exorcist.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I don&#x27;t think she&#x27;s haunting us.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>I meant to try and fix whatever the fuck is wrong with you.</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch23">
+  <h2 class="heading">
+      Chapter 23
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Holy shit, Found In Translation just hit DMS.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>So?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>So every commercial BD this side of Tokyo just got fucked up.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Nova. Big day for Netrunners everywhere.</span></div></div>
+        <div class="msg-line msg-server">Message from server: Lun4cy has connected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I&#x27;M GOING TO KILL THEM!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Uh, what?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>My BD!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Your moon thing? How do you not have a local copy of that?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I did! The shard it was on died last week.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Lol. Bad luck.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Probably all those fucked up XBDs you watch.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>.....</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>You know it&#x27;s true. Either that, or your homemade virtus finally broke the thing.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Girls, I&#x27;d settle down. I don&#x27;t know what Lun4 just threw at our ICE but it wasn&#x27;t pretty.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Why do you even care so much anyway? It&#x27;s an ad.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Doesn&#x27;t matter. I want it back.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>And what&#x27;s with the moon obsession anyway?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Well, the moon&#x27;s run by the ESA, so David is legal there.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>lmao.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Settle down, she says. Kek</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Don&#x27;t worry Kiwi, I&#x27;m not mad at you.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>It&#x27;s good to see you&#x27;ve still got a sense of humor at your age.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Wow. Rude.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Lol. Lun4 is seething.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Here Lun4: shorturl.at/ltUZ3</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Got a backup from when we ripped your wreath.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>This better not be dolphin porn like last time.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>GODDAMMIT V0RTEX!</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch24">
+  <h2 class="heading">
+      Chapter 24
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>V0rtex, I&#x27;m tired of waking up to holes in the ICE. Just give her the BDs.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Alright, fuck it. Fine. I&#x27;m going to bed.</span></div></div>
+        <div class="msg-line msg-server">Message from server: V0rtex has disconnected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Told you I&#x27;d outlast her.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Don&#x27;t act so smug. You just spent three days in an ice bath for some virtu.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Did you even sleep?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I&#x27;m used to long dives.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>That&#x27;s all you&#x27;re going to say about that?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Longest unbroken run I&#x27;ve ever seen, just so you could fuck a joytoy on the moon?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>WHO TOLD YOU?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>...Lucky guess.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>In hindsight, V0rt&#x27;s mistake was picking a fight with a NEETrunner who never leaves her apartment.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I still won.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>You are insane.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I don&#x27;t care what you think. David&#x27;s back, and I&#x27;m going rock his world.</span></div></div>
+        <div class="msg-line msg-server">Message from server: Lun4cy has disconnected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Jesus, what a lunatic.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Oh hey, that&#x27;s why she&#x27;s called Lun4cy. Just got it.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Really?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Girls. I just had an interesting call.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>What?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>From a panicking David, apparently Lun4 forgot to eat anything for the past few days.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>She got out of the bath and faceplanted. He&#x27;s taking her to a ripper to get an IV put in.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>lmao.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>lol. V0rtex is gonna be pissed she missed this.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Guess Lun4 won&#x27;t make it the moon tonight.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>I bet she&#x27;s seeing stars though.</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch25">
+  <h2 class="heading">
+      Chapter 25
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Seriously, it doesn&#x27;t make any sense.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I beat you, get over it.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Fuck off.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>She uses a Paraline. A fucking Paraline! How can she break ICE like that?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>When did you last update your ICE?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Last week! Got some preem shit from the Tygers.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>That just made it easier.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Uh, how?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I know Araska ICE.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Okay. That makes sense.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Oh wait, NO IT FUCKING DOESN&#x27;T! What&#x27;s Arasaka got to do with anything?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>&#x27;Saka backs the Tyger Claws.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Prove it.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Careful, remember the last time we asked her to prove something?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><div class="inline-media"><img src="assets/inline/ao3-ch25-img-1.png" alt="Close-up anime frame of Lucy&#x27;s face with mouth open" width="189" height="125" loading="lazy" /></div></div></div>
+        <div class="msg-line msg-server">Message from server: T-Bug has connected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Oh look, Lun4&#x27;s naked again. What I miss?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>She thinks the Tygers work for Arasaka.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Because they&#x27;re Asian? That&#x27;s pretty racist.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>That&#x27;s what I thought too.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Cut it out. Look, it&#x27;s not just about the deck.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>You need good plugs too.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>lol. Like your Midnight Lady?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Seen enough of you getting &#x27;plugged&#x27;, thanks.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I don&#x27;t know why I bother with you people.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>What do you mean &quot;you people&quot;?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>...I hate you sometimes.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>It&#x27;s because I&#x27;m black isn&#x27;t it?</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch26">
+  <h2 class="heading">
+      Chapter 26
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3N0&gt;:</span><div class="msg-body"><span>Hearing another &#x27;Saka runner just bought it.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Goddamm, how many does that make it now?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Four.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>All in the same way?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Yep. Neuralware cooked off, nerves fried.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Counter-Intel are crawling all over the city.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Which means assassination, not an accident.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>What do you think is going on?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Could be some &#x27;Saka AI that got loose</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Can&#x27;t be, Netwatch would be everywhere.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>This is a runner.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Who the fuck is crazy enough to do this, though?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Well, I can think of one woman.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Total schizo, hates Araska.</span></div></div>
+        <div class="msg-line msg-server">Message from server: Lun4cy has connected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Hey girls, what&#x27;s up?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>You don&#x27;t seriously think she could, right?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>She&#x27;s unstable, who knows what she could do.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I had nothing to do with this!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>lol.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>...We&#x27;re not talking about you.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>We&#x27;re talking about b@d.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Lun4 hears &#x27;crazy runner&#x27;, thinks it means her.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>lmao.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Did you really think that we thought it was you?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>Lun4. This is Arasaka, bit above your paygrade.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Whoever did this would have to be one of the best.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Hitting &#x27;Saka four times? They&#x27;d be a legend here.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>It could&#x27;ve be me, you don&#x27;t know who&#x27;s behind it!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Was it you?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>...</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Lun4?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>No. It wasn&#x27;t me.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>lol. Weirdo.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>What would Lun4 even have against &#x27;Saka anyway?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Well, they exploit children and get away with it.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>So she&#x27;s probably jealous.</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch27">
+  <h2 class="heading">
+      Chapter 27
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-server">Message from server: b@d has connected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;b@d&gt;:</span><div class="msg-body"><span>A little 8ear told me that you girls wanted to talk.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Hi b@d, long time no see.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>We&#x27;ve got some questions about what&#x27;s going on.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>I want to ask something first.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Oh boy, here we go.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>You&#x27;re a Netrunner, you hate Arasaka and the others say you&#x27;re young.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>b@d, are you like me?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Bad idea.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;b@d&gt;:</span><div class="msg-body"><span>I&#x27;M NOTHING LIKE YOU, YOU SLUT!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>What the fuck did you just call me?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;b@d&gt;:</span><div class="msg-body"><span>I&#x27;ve heard about you! Showing off your input every chance you get! You think you&#x27;re better than me, don&#x27;t you? Well, you&#x27;re not!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Uh, b@d, he&#x27;s just a joytoy she&#x27;s paying.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>DAVID. IS. NOT. A. JOYTOY.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Let this one go Lun4, trust me.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Can we get to the point? Where have you been, and are you the one who&#x27;s hitting Arasaka?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;b@d&gt;:</span><div class="msg-body"><span>&#x27;Saka is my new target, moved on from the Tygers.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Bit of a step up, why?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;b@d&gt;:</span><div class="msg-body"><span>Well, my mom banned me from the access points because I didn&#x27;t want to go to school.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>This is the runner you all say is better than me?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>She&#x27;s got a rep, and she earned it.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;b@d&gt;:</span><div class="msg-body"><span>I got Watcher to patch me into Kabuki&#x27;s system, I just wanted to get some BDs, found some juicy data.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;b@d&gt;:</span><div class="msg-body"><span>Arasaka... backs the Tyger Claws.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Wow. That&#x27;s huge.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Holy shit.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Who could&#x27;ve seen that coming?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>OH FUCK YOU ALL</span></div></div>
+        <div class="msg-line msg-server">Message from server: Lun4cy has disconnected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;b@d&gt;:</span><div class="msg-body"><span>Huh? What&#x27;s with her?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Don&#x27;t worry, she does that.</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group" id="chapter-ao3-ch28">
+  <h2 class="heading">
+      Chapter 28: A Brief Intermission
+  </h2>
+    <p>Chapter Notes</p>
+      <blockquote class="userstuff"><p>Consider this a bonus chapter. If you don&#x27;t know Cyberpunk 2020, you might not get this one. Feel free to skip it.</p></blockquote>
+      <div class="endnote-link">See the end of the chapter for <a href="#endnotes-ao3-ch28">notes</a></div>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer is-2020">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">20Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Spider_Murphy&gt;:</span><div class="msg-body"><span>Very funny guys, but that&#x27;s enough.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Dog&gt;:</span><div class="msg-body"><span>We&#x27;re not joking Murph.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Dog&gt;:</span><div class="msg-body"><span>We just don&#x27;t believe you.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Edger&gt;:</span><div class="msg-body"><span>It makes too much sense. Corpo family. Not much chance for dating.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Spider_Murphy&gt;:</span><div class="msg-body"><span>I&#x27;ve had outputs!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Dog&gt;:</span><div class="msg-body"><span>Name one.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Spider_Murphy&gt;:</span><div class="msg-body"><span>...</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Spider_Murphy&gt;:</span><div class="msg-body"><span>You wouldn&#x27;t know him, he lives in Olympia.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Frack&gt;:</span><div class="msg-body"><span>Utter bullshit.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Spider_Murphy&gt;:</span><div class="msg-body"><span>Fine then, how about me and Rache?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Dog&gt;:</span><div class="msg-body"><span>Uh, Murph? Rache is dead.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Spider_Murphy&gt;:</span><div class="msg-body"><span>Hang on, I&#x27;ll go get him.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Edger&gt;:</span><div class="msg-body"><span>?</span></div></div>
+        <div class="msg-line msg-server">Message from server: Rache_Bartmoss has connected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Frack&gt;:</span><div class="msg-body"><span>Bartmoss? How the fuck did you manage this one?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Rache_Bartmoss&gt;:</span><div class="msg-body"><span>Rumors of my death, were completely right.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Spider_Murphy&gt;:</span><div class="msg-body"><span>Not important, tell them about us.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Rache_Bartmoss&gt;:</span><div class="msg-body"><span>I did not have sexual relations with this woman.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Dog&gt;:</span><div class="msg-body"><span>HA!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Spider_Murphy&gt;:</span><div class="msg-body"><span>RACHE!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Rache_Bartmoss&gt;:</span><div class="msg-body"><span>Anyway, here&#x27;s news.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Rache_Bartmoss&gt;:</span><div class="msg-body"><div class="inline-media"><img src="assets/inline/ao3-ch28-img-1.png" alt="Black-and-white illustration of Spider Murphy&#x27;s ICON" width="159" height="125" loading="lazy" /></div></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Edger&gt;:</span><div class="msg-body"><span>Is that a new Succubus?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Frack&gt;:</span><div class="msg-body"><span>Hang on, that&#x27;s Spider&#x27;s ICON.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Rache_Bartmoss&gt;:</span><div class="msg-body"><span>Best way I can protect my darling little sister&#x27;s maidenly virtue now I&#x27;m gone.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Spider_Murphy&gt;:</span><div class="msg-body"><span>RACHE! WHY?</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+  <div class="meta" id="endnotes-ao3-ch28">
+    <p>Chapter End Notes</p>
+    <blockquote class="userstuff"><p>The regular bullying will resume shortly.</p></blockquote>
+  </div>
+
+
+<div class="meta group" id="chapter-ao3-ch29">
+  <h2 class="heading">
+      Chapter 29
+  </h2>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Look, I thought the girl had some talent.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>She&#x27;s a fucking nutjob.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Ok yes, she&#x27;s weird. But deep down, Lun4&#x27;s got some skills.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>That&#x27;s why I took her on. Give her time, she could be something special. Even with that busted old deck of hers.</span></div></div>
+        <div class="msg-line msg-server">Message from Server: Lun4cy has connected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>How do I get lotion out of interface plugs?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>What?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>How does something like that even happen?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Well, David took a day off.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Stop there, I don&#x27;t want to hear this.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Something special, huh?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Fuck off, Corpo.</span></div></div>
+        <div class="msg-line msg-server">Message from server: Blue_Milk has disconnected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Plugs, as in plural? How many do you even have?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Eleven.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>lol What! No way.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><div class="inline-media"><img src="assets/inline/ao3-ch29-img-1.png" alt="Anime frame of Lucy from behind showing cyberware interface plugs along her spine" width="230" height="174" loading="lazy" /></div></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Two more under my collarbones.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>That&#x27;s excessive.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Looks like preemo shit, though.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>That&#x27;s 10, Lun4. I know you don&#x27;t think so, but some numbers are important.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Fuck off R3n0, last one&#x27;s private.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>...Did you hook up your Midnight Lady?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>You did, didn&#x27;t you?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>It&#x27;s not the Midnight Lady!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Careful Lun4, you&#x27;ll catch a bug doing that.</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group continuation-chapter" id="chapter-cont-01">
+  <h2 class="heading">
+      Fan Continuation 1: Admin Privileges
+  </h2>
+    <p>Chapter Notes</p>
+      <blockquote class="userstuff"><p><strong>[FAN CONTINUATION — Episodes 8–10 Post-Archive Finale]</strong><br />Fan Continuation (Episode 8: Faraday&#x27;s Trap &amp; Kiwi&#x27;s Betrayal). Post-archive HTML-native continuation of the 2022 77ChatArchives series; not part of the original 2022 AO3/4chan archive.</p></blockquote>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;b@d&gt;:</span><div class="msg-body"><span>two more &#x27;Saka nodes dark in Kabuki. told you.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>uh huh. shouldn&#x27;t you be doing homework?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Speaking of, anyone seen our femcel since she ragequit?</span></div></div>
+        <div class="msg-line msg-server">Message from server: Lun4cy has connected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Speak of the devil. How&#x27;s the joytoy?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>KIWI</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>ARE YOU ON HERE</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>oh boy. she steal your boytoy again?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>My safehouse relay&#x27;s burned. Full &#x27;Saka trace.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Only one person had that key.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Active trace?! gtfo before you flag my work deck!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;b@d&gt;:</span><div class="msg-body"><span>lmao trying to steal my cred again</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>Faraday&#x27;s job is a setup. He&#x27;s walking into—</span></div></div>
+        <div class="msg-line msg-server">Message from server: Blue_Milk has connected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>You talk too much on public boards, Lucy.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>You sold us out. You fucking—</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Never trust a soul in Night City.</span></div></div>
+        <div class="msg-line msg-server">Message from server: Admin Blue_Milk has kicked and banned Lun4cy.</div>
+        <div class="msg-line msg-server">Message from server: Blue_Milk has disconnected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>...</span></div></div>
+        <div class="msg-line msg-chat msg-greentext"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>&gt;tfw the schizo wasn&#x27;t larping</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Wiping my logs. Fucking NEETrunners.</span></div></div>
+        <div class="msg-line msg-server">Message from server: R3n0 has disconnected.</div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group continuation-chapter" id="chapter-cont-02">
+  <h2 class="heading">
+      Fan Continuation 2: Militech Toy
+  </h2>
+    <p>Chapter Notes</p>
+      <blockquote class="userstuff"><p><strong>[FAN CONTINUATION — Episodes 8–10 Post-Archive Finale]</strong><br />Fan Continuation (Episode 9: Badlands Militech Convoy &amp; Cyberskeleton). Post-archive HTML-native continuation; not part of the original 2022 AO3/4chan archive.</p></blockquote>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>yo, Badlands Militech convoy just got flattened.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Yeah, NCPD scanner&#x27;s going apeshit.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Gravity well pings. Not standard edgerunner iron.</span></div></div>
+        <div class="msg-line msg-server">Message from server: R3n0 has connected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>DO NOT ping that subnet.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Corpo Plaza&#x27;s locking down.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Over one convoy?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>The prototype walked out wearing a kid.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>kek. chrome and the youth.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Drone feed just leaked. Look at the jacket.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Hold on.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Yellow EMT jacket. Sandy. Full grav-frame.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>no fucking way.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>That&#x27;s the kid from Lun4cy&#x27;s 4TB folder.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Headed straight for &#x27;Saka Tower.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>wait. Lun4cy still banned?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>And Blue&#x27;s been dark since the kick.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Oh Jesus.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>She was the bait.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>...fucking hell.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Yeah.</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group continuation-chapter" id="chapter-cont-03">
+  <h2 class="heading">
+      Fan Continuation 3: Dead Drop
+  </h2>
+    <p>Chapter Notes</p>
+      <blockquote class="userstuff"><p><strong>[FAN CONTINUATION — Episodes 8–10 Post-Archive Finale]</strong><br />Fan Continuation (Episodes 9–10: Kiwi&#x27;s Final Sign-Off &amp; T-Bug&#x27;s Konpeki Nod). Post-archive HTML-native continuation; not part of the original 2022 AO3/4chan archive.</p></blockquote>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-server">Message from server: Blue_Milk has connected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Blue? Where the fuck were you?!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>did you actually hand Lun4 to &#x27;Saka?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>45.882 / &#x27;Saka Tower exec deck. Faraday has her.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Tell Falco&#x27;s line.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Blue, 60% packet loss. What happened?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Fixer didn&#x27;t pay.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Tell the kid Faraday lied. Tell Lun4 to run.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>You hit?! Call Trauma—</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>With what eddies.</span></div></div>
+        <div class="msg-line msg-server">Message from server: Admin Blue_Milk has unbanned Lun4cy.</div>
+        <div class="msg-line msg-server">Message from server: Admin privileges transferred to V0rtex.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Blue_Milk&gt;:</span><div class="msg-body"><span>Board ICE is yours. Don&#x27;t let the corps</span></div></div>
+        <div class="msg-line msg-server">Message from server: Blue_Milk has disconnected.</div>
+        <div class="msg-line msg-server">Message from server: <strong class="msg-bold-token">WARNING.</strong> Jacking out without safely disconnecting may cause system damage.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>...Blue?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Blue_Milk?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>not again.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Burner node flatlined. She&#x27;s gone.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>First Pr0t0, now Kiwi.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Logging off. Got a big &#x27;Saka gig lined up. Then Crete.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>don&#x27;t get fried, Bug.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;T-Bug&gt;:</span><div class="msg-body"><span>Stay low.</span></div></div>
+        <div class="msg-line msg-server">Message from server: T-Bug has disconnected.</div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group continuation-chapter" id="chapter-cont-04">
+  <h2 class="heading">
+      Fan Continuation 4: Arasaka Tower
+  </h2>
+    <p>Chapter Notes</p>
+      <blockquote class="userstuff"><p><strong>[FAN CONTINUATION — Episodes 8–10 Post-Archive Finale]</strong><br />Fan Continuation (Episode 10: Adam Smasher &amp; Arasaka Tower Live Reaction). Post-archive HTML-native continuation; not part of the original 2022 AO3/4chan archive.</p></blockquote>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>TURN ON N54. NOW.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>holy shit, Corpo Plaza&#x27;s burning.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;b@d&gt;:</span><div class="msg-body"><span>wtf just dropped off the tower?!</span></div></div>
+        <div class="msg-line msg-server">Message from server: R3n0 has connected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Smasher.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>&#x27;Saka deployed Adam fucking Smasher.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>on a seventeen-year-old?!</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Chopper zoom. He&#x27;s holding her.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>He pulled her out of the AV.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;b@d&gt;:</span><div class="msg-body"><span>wait... those four &#x27;Saka runners. that was her?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Obviously. Wiping files on the kid.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>That&#x27;s the kid from Afterlife.</span></div></div>
+        <div class="msg-line msg-chat msg-greentext"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>&gt;he wasn&#x27;t a joytoy</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>jesus.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Car cleared the plaza. Wait—he didn&#x27;t.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;b@d&gt;:</span><div class="msg-body"><span>maybe he—</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Stop.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Nobody walks away from Smasher.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>...feed&#x27;s dead.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Goddamn this city.</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+
+<div class="meta group continuation-chapter" id="chapter-cont-05">
+  <h2 class="heading">
+      Fan Continuation 5: Orbital Relay
+  </h2>
+    <p>Chapter Notes</p>
+      <blockquote class="userstuff"><p><strong>[FAN CONTINUATION — Episodes 8–10 Post-Archive Finale]</strong><br />Fan Continuation (Episode 10 Epilogue: ESA Lunar Relay). Post-archive HTML-native finale; not part of the original 2022 AO3/4chan archive.</p></blockquote>
+</div>
+
+<!--chapter content-->
+<div class="userstuff chapter-terminal-wrap">
+  <div class="terminal-outer">
+    <div class="terminal-inner">
+      <div class="terminal-header">
+        <div class="terminal-net-title">77Net/Chat</div>
+        <hr class="terminal-divider" />
+        <div class="terminal-channel">/ntr/-netrunners</div>
+      </div>
+      <div class="chat-log">
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>board&#x27;s dead as shit lately.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Half the regulars are flatlined or laying low.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Heard from Bug? Konpeki&#x27;s locked down.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>nope. nothing since she left.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Maybe she made it to Crete.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>Sure. Let&#x27;s go with that.</span></div></div>
+        <div class="msg-line msg-server">Message from server: Lun4cy has connected. [ESA-L1 Relay | 2610ms]</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>...</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>no fucking way.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>ESA-L1? Lunar relay.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>Lun4?</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>4TB folder&#x27;s still bullshit, Lun4. ...Send a postcard.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>The sun&#x27;s brighter up here than in the BD.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;Lun4cy&gt;:</span><div class="msg-body"><span>He wasn&#x27;t imaginary.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>We know, Lucy.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;V0rtex&gt;:</span><div class="msg-body"><span>We saw.</span></div></div>
+        <div class="msg-line msg-server">Message from server: Lun4cy has disconnected.</div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;8ug8ear&gt;:</span><div class="msg-body"><span>damn.</span></div></div>
+        <div class="msg-line msg-chat"><span class="msg-handle">&lt;R3n0&gt;:</span><div class="msg-body"><span>At least one of us got out.</span></div></div>
+        <div class="msg-line msg-server">Message from server: User V0rtex has requested a public archive.</div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/chapter content-->
+
+</div>
+
+<div id="afterword">
+  <h2 class="toc-heading">Afterword</h2>
+  <p class="message">Please <a href="https://archiveofourown.org/works/42673071/comments/new">drop by the Archive and comment</a> to let the creator know if you enjoyed their work!</p>
+</div>
+
+</body>
+</html>

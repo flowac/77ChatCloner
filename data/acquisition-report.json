@@ -1,0 +1,3959 @@
+{
+  "generatedAt": 1797283158,
+  "summary": {
+    "totalEntries": 35,
+    "archivalEntries": 30,
+    "ao3Chapters": 29,
+    "recoveredTotal": 1,
+    "recoveredAuthorConfirmed": 1,
+    "recoveredUnconfirmed": 0,
+    "continuationChapters": 5,
+    "bonusChapters": 1,
+    "inlineMediaExtracted": 19,
+    "totalUnique860x1200Hashes": 647,
+    "excludedCount": 641,
+    "relatedTextLeadsCount": 1
+  },
+  "sourcesChecked": [
+    {
+      "name": "Local AO3 HTML (77ChatArchives.html)",
+      "outcome": "29 chapters parsed; all 29 i.imgur.com PNGs downloaded and verified (0 removed placeholders)."
+    },
+    {
+      "name": "Local Seed (7l7htbumnxs91.png)",
+      "outcome": "Registered as recovered entry; matched to 4chan /a/ (2022-10-08) and Reddit Part 7 (y2cbl8)."
+    },
+    {
+      "name": "AO3 Live (/works/42673071/navigate)",
+      "outcome": "HTTP 429 rate-limited (non-fatal; local export already provides all 29 chapters)."
+    },
+    {
+      "name": "desuarchive.org FoolFuuka API (/a/)",
+      "outcome": "HTTP 200. Full 860x1200 sweep (2022-09-01..present, 1,058 posts) + 7 origin threads yielded 647 unique 860x1200 hashes. Matched all 29 AO3 chapters + 7l7htbumnxs91.png to earliest 4chan timestamps; 2 non-canonical anon spin-offs (N54 News, NCHAT v1.612) logged in excluded[]."
+    },
+    {
+      "name": "archived.moe FoolFuuka API (/a/, /v/, /vg/)",
+      "outcome": "HTTP 403 (logged transparently; desuarchive.org provided full /a/ coverage)."
+    },
+    {
+      "name": "Reddit unauthenticated .json API",
+      "outcome": "HTTP 403 blocked (not scraped; verified r/Edgerunners thread IDs from #4 attached as secondary provenance links)."
+    }
+  ],
+  "blockedEndpoints": [
+    {
+      "endpoint": "https://www.reddit.com/r/Edgerunners/comments/*.json",
+      "status": 403,
+      "handling": "Not scraped; used verified thread IDs from Stage 1 as secondary provenance only."
+    },
+    {
+      "endpoint": "https://archiveofourown.org/works/42673071/navigate",
+      "status": 429,
+      "handling": "Non-fatal; local 77ChatArchives.html already contains all 29 chapters."
+    },
+    {
+      "endpoint": "https://archived.moe/_/api/chan/search/",
+      "status": 403,
+      "handling": "Non-fatal; desuarchive.org /a/ provided full 860x1200 and origin-thread coverage."
+    }
+  ],
+  "discoveredHashes": [
+    "gvE2xRTovr0DivpZE3bO+Q==",
+    "xL6f9bhTEmQBK4xqSr446Q==",
+    "r1hU8Y4EjNNV4yDJkh4ASw==",
+    "+gE/qqAI68Cg+Ot2dSmXPA==",
+    "IzDvMBduu2Z9UnwygAisjw==",
+    "gHhwEtdCAjgeSNNUsA7OEA==",
+    "e3w19Lmo5a01KTWuTAkzsw==",
+    "KVhhv+l7/CcGjwSPieXAeA==",
+    "Q8ga3SL3Hm8cLG4bRSCoSw==",
+    "UscZyC+FGcPnK424teZwgg==",
+    "ba5FLAcob/L9brb+EE7eww==",
+    "Rg4aRz+ZtWzNAazdL9CPJA==",
+    "Su+0eom+WHBGXql4X37dnw==",
+    "L1bQBORacH+qvHTQ2QKcXQ==",
+    "9NDtq2nyw05cXWM0EAmXgg==",
+    "4zbId7H8shSS46iHMq714w==",
+    "0q6wu40PGFU3iLVHWU40GA==",
+    "dCvOD7MCvyaDmiRTEAr85Q==",
+    "JKYkZfeAAoiTWvY3kvTQ5Q==",
+    "3ef9O1koy7WP0DdlYPjGYQ==",
+    "9iBoKTchzgfkpbdhEpsQHg==",
+    "bmOApjv4WuRNZD1QG2gWIw==",
+    "EfZW0ZmXtMplMvYYYv1/5A==",
+    "rwKx2yZiCUwRpXg3Hmi7sA==",
+    "fvGafnA9asB+/zNBFkAjBQ==",
+    "1u6Dj2cgI17kPhJ6rfA9ww==",
+    "WkD6bOnbDifc5Yw6wPJwHQ==",
+    "rU86vA89Z6BTfmV1/Yr1dQ==",
+    "dXi9XL1BLioM7wHTuB9Yfg==",
+    "Jy8eNTqJFWVaU/IHvswt5A==",
+    "l2s6oR08p/dBQVPqwYtLAQ==",
+    "pyesKl5XDHENnOT7WmTTmw==",
+    "eHpxCEGRRgG4WIf+5/l/Ew==",
+    "KdOsc4nFUCs3a4Bs0OFcDQ==",
+    "mqkw+MWT/qiEXWOZdk4MLQ==",
+    "6lCBPgkYqgymNr01k9tsSw==",
+    "QWEMJJf+4Vs54eGsVVuOBg==",
+    "qtFuC4OC5BBqmJcLEvLipw==",
+    "rd8gTJPhHcNxKNY1zcwBfw==",
+    "NlsUFAivUvavyCuyoAw5Pw==",
+    "QC7u2TRFOtJtVD49rTU/+g==",
+    "jx80IvwIAEMr9CRr5cRwRw==",
+    "yTOp2VT7HhKHA4c8I9j30A==",
+    "Vb+CvxIBsWYOsp4aHGkzIw==",
+    "BRqonGvA3GqZLPyqa4swwg==",
+    "P+fx+i2NmmBeLG193s7zYA==",
+    "GQ/JfqK1AVY5FvEfivcl1g==",
+    "4Ho/a3H+3h1kvRpGx9zxLg==",
+    "aVXVYmxOhXceH1COooV5CA==",
+    "ijDMoQUiAKvgEDgImy5Giw==",
+    "OT50VyZ5W8Ravwc7uce1iA==",
+    "9NOflaS97ibOY48R61Nv6w==",
+    "i7KgphjObrXIzcK7fmBdQA==",
+    "75ynVqMtaJ+ypGM8uqre5Q==",
+    "twE8FXql2+sg662LXudKng==",
+    "b8mgVLmuisXLLBmSTDk9YQ==",
+    "OysU0UpZDcUliwdjGxmRew==",
+    "VPD5zJOOORigIyobmIxzcA==",
+    "S4jO9YLrAgF4ZsqJax/COA==",
+    "ja+k5pTk4hd7yReobrFQNg==",
+    "s+EItvOasIeerlZbGxFsWA==",
+    "2eQmstLxXKd7hQvwdmoGrA==",
+    "fL2vjNGqSDO9Z9WQGKb0TA==",
+    "PAt7ppVKkRf9yCUIpNJ6BA==",
+    "gCK10J2HzV5i+fRsAh7N+A==",
+    "FA5ajz4Ogv4d5nNbRwqTRw==",
+    "Nt1a8j99wbiv5GFEuGsbqg==",
+    "B6qvEP1z1NTTVe8XHPgzAQ==",
+    "U3b5dZ38DwajpwQmO+j/vA==",
+    "yQC/hiu41yMiCzHwph3NQw==",
+    "NPrsEnaCdaie+7HAO2nUxA==",
+    "9W5ONw/ZL7NTY1IeBLQ5ow==",
+    "hSy1eds5YDKYAIo1k25pVQ==",
+    "+jL8CDL9ZWALy1Gff0jCNA==",
+    "7Y05lmG+as3T6V9SqTUr7g==",
+    "gpMZsTH+GPLg2lP+L2k2ng==",
+    "cMkITQlTJJZScX4Ch3f79A==",
+    "A0RNukSHrHbJtXKVEwsl5w==",
+    "z4r/TZ+I50esbLOe057kgg==",
+    "/p9dRfclr+3ccWqYnfRQ6A==",
+    "mtGaPaKGlAbwmWMaPKhFyw==",
+    "6phjczTJLhryr+HCw54DHA==",
+    "t1IeEO5O9pAPmzKXyz9lJQ==",
+    "NoMv8yNiXCAjnCWrT5hUNw==",
+    "vibe6TNTIBYg/S6Q4BTROQ==",
+    "g8ybJkEpmw5oMk1EiqMUwg==",
+    "HlsDQRDXbgbN0/+UVvGbkg==",
+    "yYc3hyTP83UiapgLteUp7A==",
+    "DOrM+ymIV+hlpq0cpDBTpA==",
+    "XosWVT29lUEsfl/fqtZb3A==",
+    "/RRgR2isiTLSDHcWFXGq8A==",
+    "5h+lJSehpPrZSsATL5v+Yw==",
+    "OhWWUT3XD3K5nCDE6wr4AQ==",
+    "gTlO0PWvDtDryIRAvsyOXQ==",
+    "u8/RGH+Y3ee25A0g38Tojw==",
+    "DzG3BtSpe5lbtdiE76znxg==",
+    "Oc+KQjIGfQ3RIVzVDjlk7Q==",
+    "kyenYllwYp/RjzCLGDUvXw==",
+    "V80nswYLNXU4/ErOgnj+ew==",
+    "UdLLP0fuC4SX/dKxS0J/OA==",
+    "GUkKMVZxaQJq7qT37t7gLQ==",
+    "7XIEz4bC+347cSbUNUxsDg==",
+    "6NTRSFXVnWf4kLaPpMJgmg==",
+    "cbMaotrYg9YgUG4e4465MQ==",
+    "L9qEyZ1x30NnCg9FWsUyuw==",
+    "6MSzUtjVOMUzmRJeOOCyeA==",
+    "Zw3S+/coCpzrjobjxmpUww==",
+    "TgjRci8p3i3VssLVDUp04A==",
+    "cO/zGcUhG+0XLL9LEWhuqA==",
+    "fHsap6K7M5pU3B471efQHg==",
+    "OAUUy/t9X2z1/QYNAD593w==",
+    "4tbHN+bTyxV6e8n/uky8zw==",
+    "qwohjzVyzFhRFKap4OjhJA==",
+    "n6Vnap8CUjl+XNQKdYvGwg==",
+    "e6pvn4kOYYGqtw/2iKg/Nw==",
+    "ozBA1WjoJGKXP4rdVg9Huw==",
+    "6NrTHO7q5fUokMh9iA0OWw==",
+    "f6aZgJNBS8Elq3WptvxlcQ==",
+    "1GL+4rlRvwsjf+r2klS1VQ==",
+    "A3yrmHmQOVb/J6zREF3TSg==",
+    "1wTa1kGuENabxqvT7L7c4A==",
+    "CtFemsDrNiV/AV62Nh1wCw==",
+    "dvO+68SM3oI46F7Jw35NgQ==",
+    "Mz8C+z+711aMK88i5+FJ+w==",
+    "DVcVMdSw7K05W19T59DfkQ==",
+    "hRF937BL211PgmzTlnBCjQ==",
+    "trmQmafhLFO/JNskFCFqYA==",
+    "IYM1zcO8Hm8Q78DovgtyfA==",
+    "mGui3bxG+445fmjmaLXxFA==",
+    "3zPk/ibMUaE0z1CJsYnjcQ==",
+    "ioIiiQbb+I0SdqqdU7EhrQ==",
+    "lGBDZ5yw2N9Ac1XANXFaRg==",
+    "je2xxWSUlyQqMh33gqhoxg==",
+    "MV+ZlNnpAxPb2cZzKPpobg==",
+    "uT+PpAE11MAn9PRzIZTcgA==",
+    "VUamfiooaxqRBxK4D+3gqQ==",
+    "maXv8ZBCcD3N8Q9P25PUIQ==",
+    "L7IbRkS+yjebHQluDBRz8Q==",
+    "JTBEBoIqOCEsIssxS22ERw==",
+    "3vovQxhxFJKSf079pXdRrg==",
+    "0XGWQmgqP2dl11dYfI170g==",
+    "WbTDFPV/X+Q4ewLAHoAeCg==",
+    "brCGG22FmczyL6EOTbAsNg==",
+    "4wcrH58/XMoj3pC4CnRpug==",
+    "od/rrLxkK6ATdjRJFQTQyg==",
+    "L2HvuagJie1p7tO+BWbt4Q==",
+    "v0g3+o2lCwgLH2dOmmY9Gw==",
+    "bdBO3M8xpkIpmaXgadicVg==",
+    "U93uYeWs7A8/NszHSA2/CA==",
+    "Jcko4yB5ZZyfPcejrO1z3g==",
+    "Mybh5kHSrnBH2rELERnCvA==",
+    "vURSBvfUBsFg29myuGwBDg==",
+    "3kFMQecb/bH8pTbASYglaQ==",
+    "V7qmkplCXRdEetj19N1CMw==",
+    "d3OU8cvBoZhj/Hpy2MZ8aA==",
+    "JxzKsR4iZiymWCSMAYZm6w==",
+    "ey1uNdWbQX2z47tGnS7upA==",
+    "RYJPgV3R5LfOysnEWZg5Nw==",
+    "dh5mWMaW+OXxGuZzFktQXQ==",
+    "QTpWA3AOJS/k56p7fHFUxQ==",
+    "ghM9rxjvqfihjwy1wXqtyQ==",
+    "hrC3Ywt4ukI4BtQ3RvZ1dQ==",
+    "P2Lbbwam524Xm9FXAAvfqg==",
+    "HWuFJLpOKUVoCr15xei9Rg==",
+    "BdU2v4eokewuQ3GjgmdWAg==",
+    "FyXth8iUrw5EQMewAfAqBw==",
+    "ko3sfBWjp9x3WsfVrTmJgg==",
+    "cw6cKvvOb5RzFDjDsRRczg==",
+    "kCmn6NCMGLfi/7fr9uD+lQ==",
+    "+cehZhyZVyA4sgK40q/84g==",
+    "ddjQ8O+DN+vXALKc8C00Dw==",
+    "WPwndK91Xd9gefe5ynBVcA==",
+    "zV575lFzVeDsplWIbmKdQg==",
+    "GozOiKjdqw4FU0cAfCf0ZA==",
+    "4FIiPB27AzbgYrr8tRd4Nw==",
+    "6f0PWCdvaBH+8YLrbjyeLA==",
+    "hvNA9gJp2sjbiRmSXyXjFA==",
+    "HEUjK4N6KipwODLQ0hyuQw==",
+    "oh2mR3llO6pDQzkgrh/QiQ==",
+    "hu8/z4SnCb0pE1WcOSRtrg==",
+    "5RTOXQytGAK+g3s2QcKb/A==",
+    "aI1eINmZydgNa5ZOofVFSA==",
+    "wg79GCrK+VMbkOO5qwxQrQ==",
+    "CC7vmbB+Z5jkGU+SzNx3Uw==",
+    "S/HSIe09vAPYgjWWJlHs4A==",
+    "m/5R+TWz3e90jt7YdStgkA==",
+    "+FEmc4JIu1lEA84QX/B6wQ==",
+    "xpsIHjRLrkiKO0XlZtX7xQ==",
+    "bNcarrec9JOzBZ4EBl2aow==",
+    "cN/tsRBaYoMqvetIrAitKQ==",
+    "rayvaIYxPNjB6a8ZFsip0Q==",
+    "d7TtmKqqxqiY8FmFDkXZww==",
+    "gDoW6dpIE92vi0jQn4gluA==",
+    "+u7lE8jCrm2FC9bOosKjHg==",
+    "6fHdFxxvrJF3IhkXK0nB8Q==",
+    "G2rEMhexjcFj2WQ9tsbw7A==",
+    "yp5v6nft+ulbaccJ2Ae7dQ==",
+    "qK/ydDSYIEUvb9CAmwI3Lg==",
+    "Aoq83xtH3w7WO5nVp5Gt5A==",
+    "W60optwjnTueDLUZalctvQ==",
+    "2sIrxkK8ywZmWQ/9Xgj/zQ==",
+    "/IkeKVl+pQfe4Vwj9/MNkA==",
+    "p8aGVopha/ssoiYQf2fJug==",
+    "hydZ2cCAmtCw9PeYU9yaTQ==",
+    "yST0/AWe4pahSYLCti7XBA==",
+    "iExq5hJRCy/B69J4TcGt0g==",
+    "jknRCf9HFIBpZbDFsUjZcA==",
+    "BDHMHfcM6d+RahtD3HF6rg==",
+    "DmTXLUz6FLWlhJL5RcD7wQ==",
+    "11PThnx4A/ucgKw7/hcBPg==",
+    "TNAsgWNF8m7VmYmyNJlddQ==",
+    "b3cefMGH05guLHGPUES+JA==",
+    "Te0KC+equ2Y/IyeXl/MU3w==",
+    "SFnegmLlWL/+MUK9vYRd5Q==",
+    "MR02Oh+j2t4mqfN7I2p+Bg==",
+    "kQ0wTQSB6tY+wt4XO/jEHQ==",
+    "GqNd0Uiv3o+NyIrG7DoKLQ==",
+    "k1W14pzPN9dEx/5A3l+/Zg==",
+    "Xj3r3mj5R4aFYOPBT3yNnQ==",
+    "Vb1la4VqEdt03waAMeLrqQ==",
+    "SRsQ1MsXiEPHDinJY3ygeQ==",
+    "KWC+DI+79mJHkeQxbkk4uA==",
+    "mmTuZr9ExLPTDrGzoXtRpw==",
+    "gEfIeojKp7p7k8ytSHfv5A==",
+    "9/KVp/3K/nTRVY6oJLiVXg==",
+    "FSQFQrGPesYXZe4wFBt5eA==",
+    "VZ796nvcs9iqQJqNZ04aDA==",
+    "nCHG2u4KVQ3uykSgjwvrvw==",
+    "0qKkBf/jn3ZKZLWHRyYFxw==",
+    "fJP7STF65mm8uJG7buLeXQ==",
+    "rVOdCqHUwyA4GepUL/6/fQ==",
+    "YQGi8/2rMY9E2vGF2/C+Fg==",
+    "/GC75bz845N7ON51wMXXYA==",
+    "3dIYtJpbaTh+sp5fU7ZJ8Q==",
+    "7N/kY0hGhvGRTGyGfe/8yw==",
+    "Yq+9jpP/qhOHyIc4F79Tow==",
+    "drBUgItEmEXCiwJbNvrNnw==",
+    "zYkX5b7inWzIkpcgwrh7OA==",
+    "vVso52hq4bdDBUc1qcQIew==",
+    "LkFDBfw8O3phmVWtna6vqQ==",
+    "Z0dUOUTvNW3ZZa/SVu4DCQ==",
+    "P6YpcG6/kEkpARPaLjztIQ==",
+    "oLrMDjJ91zPzsGUt14p6Iw==",
+    "7auRd9AvpWyxMSJ9/XEeqA==",
+    "OZgIrhHaXUdDZaJanSTDLw==",
+    "U64LOQKXbCwLOTgeFT8d8w==",
+    "B1YRrfGCMmLQyhUKiXBwhg==",
+    "CgWuPehsb3OcXJUnv7602g==",
+    "tFVyXlGoFL+kZmNpQqx52A==",
+    "1UUanv0Yg+5y+p1IUx2Eyw==",
+    "lTpXIqKk9npVvqdLH+GGvA==",
+    "cW63XfwU3shcsdECsZkaQQ==",
+    "Nt6BgBafk2CEOa1zK7Gi8Q==",
+    "b+wdL15sKOUkCj6Ojn7E8w==",
+    "AGmHX0OHM5drupS8yQh9ag==",
+    "pWWMkcjsxSsZQg0xU/xN+g==",
+    "KBQMH+nIVxiXmAUxT4lCFg==",
+    "fW6rsBUiyZhBwE+/jfawYQ==",
+    "cKr1Gf6r7kEGEjHMPiFgqQ==",
+    "iPaREyBd5g5J+rRtfOD2bw==",
+    "CnOJ8Ay6xuLqTTrOFngg/A==",
+    "nq6zjKU6WfHUn7QZzTt6tA==",
+    "ICIHL3Jl8Eceh/N88m9eSg==",
+    "QPwWANFBrvY20wS/XnRlCA==",
+    "CTReDhbhSKHbZoUogLF4fw==",
+    "fTbvftQq2ppOe0O8lRIFow==",
+    "ikK9vtLyUYUIGRsl8mlGbg==",
+    "JT4hyei4QznPbyOptB4Clg==",
+    "fc4QR1Bv5kBF9L7Lx7yRYg==",
+    "9CnD58UzL3HbqkAMwCdp2g==",
+    "DiijNLtGThOl0OvMMjQBfQ==",
+    "v+bp+jixUmfprHSKdEwR5g==",
+    "UTWH8R+Re8vqgN6VibkAQg==",
+    "mneR1nOqgfaLnTxF8ii30w==",
+    "BPUiY9xJO/FVtjWiik2JMQ==",
+    "O8L2HKVc2MzDhHPsgfJADQ==",
+    "3HUihH+V5d8d+zM2POAz+A==",
+    "UZGPxmKpde8MLUD95vSvjQ==",
+    "Qx7YRMxIUZbfbXH21UUC5w==",
+    "/DYnjDtwGalYsVhOnWlw7Q==",
+    "SPpXz9EqRahsBJxYkv3OzA==",
+    "1zjtQaqQKc+cMxjKw9aVzA==",
+    "Z+x4SWsQI52fnBGI9u715g==",
+    "zSEBzuG8WAxgxPlUOv2XQw==",
+    "M/QNdhEkQGTrdtn2YjMdCQ==",
+    "iMoKozlnGuhw1XRSg4pMTA==",
+    "/81DDIe5virywa8Cm+nFqA==",
+    "V8O0QQA2tYtZOEHsWDJJyA==",
+    "ZLFInws6CAoaaLy1cS0inQ==",
+    "+NFxsGcVW1zb9rys6A5v0A==",
+    "Jfk7ogtwUBAIDolWS8D3BQ==",
+    "I/A9brCLvzaRL6SZ5pQqjA==",
+    "Cb4I1dXd1DE1hZotntrw/w==",
+    "2tFu9dxmKgjIe+SD2fJcnw==",
+    "LVcna37WzH4gqs7uKePBBA==",
+    "TqSPreM/R+dw8IxYGhQ0CQ==",
+    "Nl5/tzPNuj1DODDZHyrkDw==",
+    "8YCEARz3X4wNbW+DH/SgAQ==",
+    "Q84PusP/GpE4UUG0r5mi8g==",
+    "sTBZYE4b8XQ5h+lGikHYLg==",
+    "7Mjbb2uf3QVS/WKCsA+oAg==",
+    "Pfp+usv9V1O5KuysObqfrg==",
+    "OKMKRNkhI7a8Jt41DTI1tQ==",
+    "zoL4v22uQBgbfCE+FpXTEQ==",
+    "1E1e0HClpCgOwAzfzh4iEQ==",
+    "zUbBHpWDZTYp18G2IWTyqA==",
+    "elmOZDF3U7emOsRTE7VNjg==",
+    "XhkQSrMa7UyjBpAY0eGUwQ==",
+    "qJL9UJgH4ot8bHWILnE4XA==",
+    "mpwQ3KHNo9mBqpFl17EGPw==",
+    "5gOs9BL5lrHSmLe9dGfVaw==",
+    "95zG2V3u+GTSHI2AKCxvPQ==",
+    "FytwVHqk7q8pu+JCUGHUiQ==",
+    "1ghytRvM31iOD11tRHupAw==",
+    "voNJfq7aQlzvKzgFWCu6Vg==",
+    "xL34AoQnhwPWJVWIr2Qy8Q==",
+    "KHhMEFcm2OGG9VyEd3Aj3A==",
+    "K0OKY1eA/nMWX+k7OF5n5g==",
+    "+gTZKZGaBTuYV43ZSpsABQ==",
+    "2XyA0ZlkwST8w6bam4k0xw==",
+    "XkEwjmKCmE5A09ftAwvXIA==",
+    "zMJSUtvC3VNoO9QTrcU65g==",
+    "jY8Me9ZVMhwWIwf6LTkKDA==",
+    "jtwkOTTijRMhmAiIpqNn0A==",
+    "yze8jajvPE2Z30mUymNRhQ==",
+    "iHHEKaLbcvPqigmUJ6AP3Q==",
+    "Le4j3GmHhi4Rg8/WkSL5WA==",
+    "7kh4mx4bw9SHqqjxgEn7aw==",
+    "LGsXNFKWcUECr/3wmOJGSg==",
+    "oaYy2VE7RKRO8b6AqWEzIw==",
+    "PIgDC8xOkLbmPJm1Ru4zkg==",
+    "1Nw0R9WyEmVHXYN4904Nfw==",
+    "YNDkDo33coTVbWfuMjNaVw==",
+    "Zg8wqv8gEHf/LTTgA0qKiA==",
+    "qyUaKON7IHN3CO4kq1K+vw==",
+    "K+EyFFFSzr6wAKiJtmkPwg==",
+    "OCXsg80LOsaWGlQIxb4Yzg==",
+    "LDb8+8o/DPz8BxCfvbsRHA==",
+    "sT0WhAZn5X2bRWQhBj46Bw==",
+    "KHt4jNveTf93GQdxb3cxJA==",
+    "5G/6jga5Z0c1Q6HXCMzegA==",
+    "OO2eorPTYlpcHDBsWUTjEg==",
+    "4OV8RN668H1Benya+SGGEA==",
+    "x/w/+dbSO3+pE60FY3O75g==",
+    "xbcFYF50dPM0DrVIUMozLQ==",
+    "c79Vx3HyhhDOAJYN4UDWhw==",
+    "RfTyPx2Kn8r8aCVTkNoDlA==",
+    "wMThtHyxMR7wjVjgffJEcA==",
+    "9wK7xD/SIP+sn2zfkX8fhQ==",
+    "MPuHEvnViIfEfOBUkvdGYA==",
+    "J7HRy9X0Sxbez+uCEic2MA==",
+    "lMhra0KLgfpEJcyyLOBp8g==",
+    "0ABQ1A5DI4gy2+cMzT9dBg==",
+    "svaW8HTHRvnmB+q+r+xWwg==",
+    "fu8sjScsHEOdccjZ591g2A==",
+    "VkVs/wp+ng1m0L5xytqVig==",
+    "m99FYNK4iC9p30J76ScVDg==",
+    "bZ2qmbhJwRWV8fLPV/e4IA==",
+    "ucLwfpNt7+K/z6s/Hks3AA==",
+    "5QvndrAeKiUnAFrxZzgf4A==",
+    "SVNCsBL5bwpUrVgX4mVfcQ==",
+    "2BTIZYKQdIPi4kkgwAzX9Q==",
+    "wqo2uGYuNYLkCXai3MzmRg==",
+    "Q8xHjTUqEG4uXphcoRV3NQ==",
+    "8DrpfRL7WlQNE9dxlKmfjg==",
+    "InzEY7QnGE8YT72ei3mzGQ==",
+    "i2gfn6VzT4qDKUuMnINIyw==",
+    "O+UPo2NSKWolQlUt0f4aqg==",
+    "hO5R3OfN5Qhropx8ftJOSA==",
+    "M/xUf+Y2iOTMVc2EtfDa7A==",
+    "4FC75sOOVpgowpoDRsjSgw==",
+    "XEHbAGcQNXYCZRzbQe7vxw==",
+    "1k69CXpY9xSPnxjc5yrPww==",
+    "qLH9jFXOBSHTKMsVLIzQkg==",
+    "2bZW5xKEfydyb+qo42clHA==",
+    "2/DClfw+pSM4U2QCoosUWw==",
+    "0oFzaJGv8R4lWf+t7QFE7g==",
+    "ZMjsxZ7gqINri79mp+W69Q==",
+    "eLD8XfiSs6Bm0Z6Mu4AihA==",
+    "2c25Kqz2acHArkz+/y+WJA==",
+    "n8wOkUsNVbmUS6gOArpcIA==",
+    "M9l3bsCS2oUmdfcQJif1nA==",
+    "+4MGXjFeblp4NcUB9znKLw==",
+    "wghdBADQig933PqN/bZzMg==",
+    "LIkYXgRu9dDDLzGLLA7TzA==",
+    "mBIdPPa2W5bqUWr1wreKLQ==",
+    "bNng8eurb6WQyG3lbOOykQ==",
+    "Dxw7TA8CBOhT39UMwJplDQ==",
+    "npR2M7V5Qd6806IVocwd7w==",
+    "1oOrdWqGnVetOdO8GSxFZQ==",
+    "vfVC/uie0qgn6148EUZWHg==",
+    "i1TWjGeyaaXElabUVP4piA==",
+    "o60muiP33lMd0VdnWfixpQ==",
+    "A/er/CbLtFu8QnVTh28qwA==",
+    "0i713hLPbUr2H3uTV74XEA==",
+    "gLut11QLsNRJiz4z6D5usw==",
+    "vs5tx+n9EvW3XXZqd1lknQ==",
+    "CH/GEdvCsTlXdWwOSfGq+Q==",
+    "2JZRdDTvL8NcZVAXnihaFg==",
+    "X+KkbhvR1/fzUaOZOJpHxA==",
+    "Y+m0Ncf8QWiUzSpUrTcPPQ==",
+    "miPdozSqMKPPlkM5o3kFlw==",
+    "i2BIDHwrFJ2XEjJTuVEmfQ==",
+    "lEXTfYAj9kt42iiz9f/rJQ==",
+    "gMh1KZPwDKxhAUAav8w5Ww==",
+    "WTiNX/3jd9YO90J0N94Edg==",
+    "bwDNwRjHsOOYIh6b7PpBRg==",
+    "vQHwcoqUFYZSaKtRR4x3+g==",
+    "tKta0qeAg23hzCOHgfTw1g==",
+    "8QWbjZYGVk/08R1vjwj0lA==",
+    "Fd9lO1gzrjmezSqzxfoPyg==",
+    "danCYvLSL9fLsv/zPKgrpQ==",
+    "9D1BR5evsP1p4w6W+T37vA==",
+    "vDPmDbSWVBahntd06ndzMQ==",
+    "USgFORGBK6YuF6ouV2XYNA==",
+    "1XmpYMHCfivUVkzHqANOXA==",
+    "tpltLycYfHcTBrwWkKjS0g==",
+    "B8/6AOJeBGYEJhOBBPS0Lg==",
+    "4qzbM8bnC7vy8C9NLob2Gg==",
+    "r5VMHdnfgrNk18+DTk+aTw==",
+    "Sp98m3gHGJ2TpSSCKxR5XA==",
+    "yOcuS4ZcRiseMlIivJrxCA==",
+    "cMXJBkm3YaI2QX62GOyx4g==",
+    "tBIzRJOBCjlR/WwoxEYl+g==",
+    "h8FURyHIHVy1kLcpKESYdA==",
+    "ZECzluxwLTCjf5jMdSmEWQ==",
+    "CZALPrw/FeoKkozKybtXsA==",
+    "n1w9aZAVhYErzKYAqN9iSA==",
+    "FqqsSu/3U7a+zVjb/4BQxA==",
+    "uWlWLd3LdkLPSTw3Tj9K7Q==",
+    "ZMK2cvbOAP+x+VVpg96s/g==",
+    "l/amkUPfBrdQgZHwTknsAA==",
+    "b1bUsL3OuzTT8WVTIJEPNQ==",
+    "/NgsxVRvG3lAMd33T/xyhA==",
+    "L4Gu8rT47SC9Z32IMUABhA==",
+    "+GXUVRnclb6N04u+ITH8yA==",
+    "QJiqKAJO0wWfxnlzD6dggA==",
+    "ukFccIv4FNDq4dzhcTfHqA==",
+    "R/83jtUrviYfKa3QJXYsGw==",
+    "FK4KgsKSoMeVU9PbDDi7DQ==",
+    "DteRgR0bLaVbSqvPizw/cw==",
+    "Q8eOz9mm7iAr8Z8h+AUH1g==",
+    "kGDJsyARqzOQkogn2xejjg==",
+    "BP0U/7abBAuYt1FQoLGoIQ==",
+    "fJc/5wJCr0s2LSmS316HPw==",
+    "p6AfjSD974zBuXDrLe0QNg==",
+    "olYfuQTtIPZsSdbqaUE2YQ==",
+    "/s5LnVglA+afeK59e5JAYQ==",
+    "fPQTOTc2ZUaQBH0CF3KPrw==",
+    "kV7kLFNTYkcJIK8lZPt2YA==",
+    "o6rXyHNp3qrRf/xeRcMBFA==",
+    "fRe61lVCSSRQ1PmooVcCPQ==",
+    "JtZ61ZLa24uqfDHv6poTjg==",
+    "b/THKTjWQOh6gPYzQqccHg==",
+    "RoqAhnVgZ9vdcbq/gwE5Ww==",
+    "CSVJqlhBL0sjMD3av84N7A==",
+    "2s+k7FUkH1ju6Ji+nlxU+A==",
+    "WSHbXzKj9GoJyHH0MVUVMA==",
+    "l9I2kALtTLARRm1OjBmldw==",
+    "Wqu7ymryQMByLGuFVo6nVg==",
+    "5mT9m8i1D+xNhnHqKEK5/Q==",
+    "PTdZgEuVUbaIF0skkA2J+g==",
+    "75POi99IbiZrAPZ/1bwhLA==",
+    "hnHvxrDEsoBF5Ur7vLhbAw==",
+    "Dx0hEjnR4N4/3YBw9XQ1zA==",
+    "gRztBPAxSlcReRXQdsRXWg==",
+    "ctFq4BPnEI/ThJt7k8iPtg==",
+    "/Qjm+E3lAn4o6XOEn/vfZQ==",
+    "6gwB7KTgb+n18JdCZZQAsA==",
+    "fko9xku/w+VVOuHV4E8pjQ==",
+    "NMi6zS4fz31TDQ8qbxurtw==",
+    "acmn53s6A43K6gZ2KsV4pA==",
+    "4q4oPye9W07zDH9wVR50uA==",
+    "DiyXD4/ML7DsbLJZDG22xg==",
+    "zWJ4+rhswdTWCSN1mj8phg==",
+    "X3F707ToFQ9EmROMLhbOtQ==",
+    "5VZ+5RaSCv6l1zjPko2kmw==",
+    "zKkEEE6oc1XKlf+bfoV5XA==",
+    "xpDqqjUIqhDYatveX+hm4w==",
+    "gXYYsOBb7975KTrzs+VGLg==",
+    "RTXybXDecftHSL1Eye39oA==",
+    "yQb0oKGRJ1eFKjjBj149lg==",
+    "/G48k35AnuvAwMcZUtMN1A==",
+    "G5bZ6JJl+zTmlyTkkqI2XA==",
+    "cvCwOoKckjtZH11bBT4M/Q==",
+    "tvDr0oyInNLJB1+41kwW9Q==",
+    "ulDzbPlmUuKDjsvOxdLRkA==",
+    "7QC/XI+5cTUzULHCFInqMg==",
+    "WniuZ+75UigfWsseIWqnpA==",
+    "t5yqMhdYgGfXmvCwf/+hRw==",
+    "2hvq4drvRKFhorLTgruOLQ==",
+    "JO44QN+Zhv+BhXaVxK5OKQ==",
+    "Y1eOC+dFaQ+BpMNuCe9I4g==",
+    "2s0X1k+RaG9HJtbswSO2qA==",
+    "BsOKJGw01V6mC3/0IsATmQ==",
+    "PlqrjmztkvehkJenvUKjLg==",
+    "B4j1ilJzAzot2w5W8wnweg==",
+    "7tT47pOyeNuYXADod2sigQ==",
+    "0jkdIbReBVjsEeEe7gjnvQ==",
+    "8rRb7kuFv9roTDcjy+DEoQ==",
+    "WOOYySfwzxYMkD2jxeml/w==",
+    "p58VvU2hUNUzB50aDUiFzA==",
+    "a0XvL8WSDqmt+gojN0tpkQ==",
+    "pe0IrdGUOo23ZdXSdruMmg==",
+    "U5d1KsstLz7ftBKqLqDETA==",
+    "tIdsLNjiKXMO7BF8qCGuTQ==",
+    "iKxGTqcnEPdaygMmCcfzpQ==",
+    "ruIjX7QOsML3Uh0MnbQNZA==",
+    "N0y1Qr20u+TVl4geOJiYYA==",
+    "QklZCv+k4fB+tbUD7HcUKQ==",
+    "zDvUeVjmIPoiKgaeo3bKmQ==",
+    "zN0K481Hf+9bLKc77ABf5Q==",
+    "qCOc++wr56eHycW0+lDmaA==",
+    "blS43ZMaafllb1OWwx+Bhg==",
+    "Xk4cNEyFOYbhzB+QjPB8fw==",
+    "gvVwTBAS2CCIpBourTkTLw==",
+    "cYtOXhCBrboDgFMlomGKWw==",
+    "FQ7DDaTm94J3rWB0efVkoA==",
+    "FG8+BY92bON6tPSmgQY27A==",
+    "ZumcGGjRGAjgSS/uh5D57A==",
+    "J/uuoOGN4HULxdOndaag4Q==",
+    "ua55pGgiGNmEV/vrFSc59w==",
+    "kWiCkuZjVs8sNHXQQGZf3w==",
+    "mY7YWS9QFBBsIYQCz9yQDQ==",
+    "ofJDDRuERZEQgQR1WEMc7w==",
+    "lQuKthEoo/X5J00KIIop9g==",
+    "7pgzmqV1Z79tbH49H0pxeA==",
+    "x8sDeqq7yb6tgW+gCcpS2A==",
+    "ja9vXR4jFIraykgy+KMq8g==",
+    "juube7+5KthRGlgBf1yHvA==",
+    "Lam3XhyriRFP+skKrfAl6A==",
+    "6RHhkDjVpOpzpzzSMa1N/g==",
+    "ZyWMZbA4pU7bye10q4Os/A==",
+    "yI8U1tTu5UKVBLJDMFfuTg==",
+    "MiUgP0KV6XM1gcTrezmRlA==",
+    "bWWrgLScjgZuCzPLY20qkQ==",
+    "Xi80SlwH6BWzEx/y6+zTJQ==",
+    "6NBB55lCvaPpbwJyLWlTOA==",
+    "+eg0L0z7QSjlHTunVyfE2g==",
+    "zFB6We6Q2axosezs2MWmRg==",
+    "/EGQxQSUeDjwNiIGGeapuw==",
+    "G6tL1bOYV6PT4J/EZnJylQ==",
+    "SqGsG418zKryW0zweELtVg==",
+    "N72ygt0J/lmuo8ej1k5kVQ==",
+    "CzwtaW/eKqyTxPW76F8kiA==",
+    "zOht+TtM7k4W+clLyUvLRw==",
+    "DGjNb2M2NT+N9U4eBpGvEg==",
+    "dmV8thY8LjI5KLxPy0sOsQ==",
+    "VSAlEdPbA0ZPrq4I4JbDwg==",
+    "s5BNY5reCMs2aAJtXNtXXQ==",
+    "XkcYh+58PRWmS5Syipvohw==",
+    "ZeBHRLo/Nz+AB64U1zU3Wg==",
+    "RKxxIsx6tndHvmzkitBl0Q==",
+    "16BhpFntl/tr6gGB6GXA6w==",
+    "OLQ7F2T+ocXGHoHFEw5yww==",
+    "6VMhxBjNPeq6nM/DNObozQ==",
+    "5Mpxfs2lfm0ArMDo6zRBag==",
+    "J8n4EaYJzwutq+BpSlCNnw==",
+    "gQuITe1pRgEjWN4TNUCClg==",
+    "Cz0N13AoKYfkjyDDCMSatg==",
+    "urT5pkQ4TrYfBWhDhW4B6Q==",
+    "W3mBIG/E4SAoSfO6/gEluw==",
+    "dY5il7k//oj45Z57EUXd6A==",
+    "5Tf9h5qIwNEJVFEi239d5Q==",
+    "k0Xnt7s9qTtuo3fnaDCELg==",
+    "vs5wD8uZJdRQsD5H4vsPDg==",
+    "K2lcU2ffxj4RWmdeJIlXYg==",
+    "L6EaoqQRprPb2dqFMr/wGA==",
+    "0ateIcwvtrhy8YL/X4I1sA==",
+    "LNhjuyXrScxL3ETuSGapSg==",
+    "1FKo5GhXdw04nBipLJ/H7A==",
+    "xhA/VpZ/nNrFNW8Q+EsuaQ==",
+    "tgulBavaNazTJWpApzBpJA==",
+    "aVlj1fSVvjW0op4BYYrxFQ==",
+    "FdLbBumzq+Ng0g9RzdU4ng==",
+    "N8Nj/JVN6RJSbXkk4OSqoA==",
+    "GbxA6s1uotIeyOMHWNriWg==",
+    "QaUyDMYkMGAq7SjsX7yy8A==",
+    "TLdbCNF5lVlz+srtJqOs7Q==",
+    "s2OGCzw3RrHGeFphgUEHqw==",
+    "NSHAxuyS/+HNKIY6NmvyWQ==",
+    "RI09EDAaTvH23jVKYfr3dw==",
+    "AjqORqtdQR8Io9i077Bmfg==",
+    "UbFAkmCUxustEsMfPVPtdg==",
+    "k5RPf5zKkOcZxTj0A0S0AQ==",
+    "vaDQXcVT+G23wwwGzjyoUA==",
+    "G4QC8HsBI8YsSw6JnI7NMQ==",
+    "nzZ8tCc84JLHdBXD2NYWTQ==",
+    "JQAhthCXo52DW5RGOxLTbA==",
+    "NRedn8SBha7tSeHde+UhUw==",
+    "KYt61bUo6mSmZw4/66lu/A==",
+    "czApzM3Nr5Uh/FPy8SvvUw==",
+    "pTH2rVoZ49f1iMsjPBdeWg==",
+    "bkuQiUXqCs/Y8iP/REF+qg==",
+    "jUuCQzYwzxUEMy2Te9Y1iw==",
+    "oB6L+NDLdGvOmoiIzWmV3w==",
+    "u6sMtkGitkO9nLfTSZlaDA==",
+    "GXP2npCbjQLXclTor345MQ==",
+    "V69mwCnfCbKsm3l/v37BIw==",
+    "KZACmr8x8TVsqpuHL5UTsg==",
+    "UYPI15jt/iETe1bxin2png==",
+    "6LWTKfJLBlG2ympSTx0Z0w==",
+    "2x8KnVDDaEmURrimYdl3vQ==",
+    "iONe0ix4BgWBVWPH1XugGA==",
+    "IrfDmdBJW4mW+FU7Ml26Jw==",
+    "cFdta6DYedo4j3xk58ko9w==",
+    "bk8+CMNgiE5BDdW5ObeHBA==",
+    "4qmOB0oGPr+dyiceGN6vww==",
+    "7OWTbTg7oslMWzRPZVlSSg==",
+    "niEPn2XSgh0oPnHl32SQLA==",
+    "JK3pOr/1HrofuLdwW+vY3A==",
+    "m5860ZXgCmKxLk1tANERag==",
+    "bDIIZdmRPML5LNP7oTIwvg==",
+    "fwYKrQGna3hxV8PXyWrIcQ==",
+    "nEjHHInLWn/e/i9LeNQ3fA==",
+    "eC0PZiqdi4qSC1A629Bh9w==",
+    "WIO6BSquROloRaN98ItG1Q==",
+    "2DPtsvWv86aF/d7k+oQvVA==",
+    "gkzfNVnxxN+zx0VEAWea7g==",
+    "gco79I7fQnJC4hY8IJ19vQ==",
+    "bCyFPFhpKDE1OMvJHdct6w==",
+    "WkEMi3mKkqmHlL/5x7LcjQ==",
+    "18AsMsTtAs8kln3H117sdQ==",
+    "1TFg/55QGlx22aPuKlt0jw==",
+    "CEN7RMfYdaOhTdT1K6gmww==",
+    "arySnIsNOL4mjn+jpvRXvQ==",
+    "eJpCOfVAt0WCvbr4NnSSqQ==",
+    "Jv3OZT81sdFIwLxKzNi4mg==",
+    "w4zxQao8Ai2tSa9AHAcFbA==",
+    "c2Y2FokA6w2HSd/FsEo6ZA==",
+    "PfMGUinKh3FWJrTGxBoIbw==",
+    "nuNU8SBl9dugO/DhSqH66A==",
+    "GbKXIcElcCCvqEg26Hls2w==",
+    "V/657peop+kCbv0xTjR4kA==",
+    "v231bQ/gbhzQCpOO5VNMtQ==",
+    "GAlRQex7IebDtPjd9abUBA==",
+    "o4Ivvqc752Gy6dqwrK/K0w==",
+    "w6A2Ec48D3v6voQ5x77g8w==",
+    "QEfM03kGDyR1Dyb2O5a5EA==",
+    "Hb6n5IyngBnTJEkYaSLrLw==",
+    "4PLbPCcujouQildF/SFT0g==",
+    "y3qjrROf44wfYn8h50iskQ==",
+    "KsZNtYDKvzz2tnP3ouORIA==",
+    "8qz8LErdtldfO8fM4qzpbg==",
+    "M5NOoG7m9uJdg9XVg8llfQ==",
+    "b0sZ2E6+vqQr05cfnjtf9A==",
+    "+8R/zTKfnrtGdNO4vINoPw=="
+  ],
+  "excluded": [
+    {
+      "md5Base64": "e3w19Lmo5a01KTWuTAkzsw==",
+      "filename": "1664910559341980.png",
+      "reason": "duplicate of ao3-ch02 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch02"
+    },
+    {
+      "md5Base64": "KVhhv+l7/CcGjwSPieXAeA==",
+      "filename": "1664743891692099.png",
+      "reason": "duplicate of ao3-ch03 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch03"
+    },
+    {
+      "md5Base64": "Q8ga3SL3Hm8cLG4bRSCoSw==",
+      "filename": "1664910979001534.png",
+      "reason": "duplicate of ao3-ch04 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch04"
+    },
+    {
+      "md5Base64": "UscZyC+FGcPnK424teZwgg==",
+      "filename": "77chatbase.png",
+      "reason": "blank 77Net/Chat template (77chatbase.png — no chat messages)"
+    },
+    {
+      "md5Base64": "ba5FLAcob/L9brb+EE7eww==",
+      "filename": "1664986418415005.png",
+      "reason": "duplicate of ao3-ch05 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch05"
+    },
+    {
+      "md5Base64": "Rg4aRz+ZtWzNAazdL9CPJA==",
+      "filename": "4567890.png",
+      "reason": "duplicate of ao3-ch06 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch06"
+    },
+    {
+      "md5Base64": "Su+0eom+WHBGXql4X37dnw==",
+      "filename": "1665249376255753.png",
+      "reason": "duplicate of ao3-ch07 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch07"
+    },
+    {
+      "md5Base64": "L1bQBORacH+qvHTQ2QKcXQ==",
+      "filename": "1665262073214117.png",
+      "reason": "duplicate of recovered-7l7htbumnxs91 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "recovered-7l7htbumnxs91"
+    },
+    {
+      "md5Base64": "9NDtq2nyw05cXWM0EAmXgg==",
+      "filename": "file.png",
+      "reason": "duplicate of recovered-7l7htbumnxs91 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "recovered-7l7htbumnxs91"
+    },
+    {
+      "md5Base64": "4zbId7H8shSS46iHMq714w==",
+      "filename": "1665434834441049.png",
+      "reason": "duplicate of ao3-ch08 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch08"
+    },
+    {
+      "md5Base64": "0q6wu40PGFU3iLVHWU40GA==",
+      "filename": "1665518572161140.png",
+      "reason": "duplicate of ao3-ch09 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch09"
+    },
+    {
+      "md5Base64": "dCvOD7MCvyaDmiRTEAr85Q==",
+      "filename": "1665611518746560.png",
+      "reason": "duplicate of ao3-ch10 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch10"
+    },
+    {
+      "md5Base64": "JKYkZfeAAoiTWvY3kvTQ5Q==",
+      "filename": "1665692108633383.png",
+      "reason": "duplicate of ao3-ch11 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch11"
+    },
+    {
+      "md5Base64": "3ef9O1koy7WP0DdlYPjGYQ==",
+      "filename": "1665774650581602.png",
+      "reason": "duplicate of ao3-ch01 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch01"
+    },
+    {
+      "md5Base64": "9iBoKTchzgfkpbdhEpsQHg==",
+      "filename": "110786.png",
+      "reason": "duplicate of ao3-ch12 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch12"
+    },
+    {
+      "md5Base64": "bmOApjv4WuRNZD1QG2gWIw==",
+      "filename": "12546.png",
+      "reason": "duplicate of ao3-ch13 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch13"
+    },
+    {
+      "md5Base64": "EfZW0ZmXtMplMvYYYv1/5A==",
+      "filename": "14312.png",
+      "reason": "duplicate of ao3-ch14 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch14"
+    },
+    {
+      "md5Base64": "rwKx2yZiCUwRpXg3Hmi7sA==",
+      "filename": "13456.png",
+      "reason": "duplicate of ao3-ch15 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch15"
+    },
+    {
+      "md5Base64": "fvGafnA9asB+/zNBFkAjBQ==",
+      "filename": "16021553.png",
+      "reason": "duplicate of ao3-ch16 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch16"
+    },
+    {
+      "md5Base64": "1u6Dj2cgI17kPhJ6rfA9ww==",
+      "filename": "17456.png",
+      "reason": "duplicate of ao3-ch17 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch17"
+    },
+    {
+      "md5Base64": "WkD6bOnbDifc5Yw6wPJwHQ==",
+      "filename": "18421.png",
+      "reason": "duplicate of ao3-ch18 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch18"
+    },
+    {
+      "md5Base64": "rU86vA89Z6BTfmV1/Yr1dQ==",
+      "filename": "192413.png",
+      "reason": "duplicate of ao3-ch19 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch19"
+    },
+    {
+      "md5Base64": "dXi9XL1BLioM7wHTuB9Yfg==",
+      "filename": "1667340120245331.png",
+      "reason": "duplicate of ao3-ch20 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch20"
+    },
+    {
+      "md5Base64": "Jy8eNTqJFWVaU/IHvswt5A==",
+      "filename": "217789.png",
+      "reason": "minor pre-typo-fix variant of ao3-ch21 (pixel MAE=0.414)",
+      "mappedEntryId": "ao3-ch21"
+    },
+    {
+      "md5Base64": "l2s6oR08p/dBQVPqwYtLAQ==",
+      "filename": "223451.png",
+      "reason": "duplicate of ao3-ch22 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch22"
+    },
+    {
+      "md5Base64": "pyesKl5XDHENnOT7WmTTmw==",
+      "filename": "23111.png",
+      "reason": "duplicate of ao3-ch23 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch23"
+    },
+    {
+      "md5Base64": "eHpxCEGRRgG4WIf+5/l/Ew==",
+      "filename": "2476.png",
+      "reason": "duplicate of ao3-ch24 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch24"
+    },
+    {
+      "md5Base64": "KdOsc4nFUCs3a4Bs0OFcDQ==",
+      "filename": "256678.png",
+      "reason": "duplicate of ao3-ch25 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch25"
+    },
+    {
+      "md5Base64": "mqkw+MWT/qiEXWOZdk4MLQ==",
+      "filename": "26889.png",
+      "reason": "duplicate of ao3-ch26 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch26"
+    },
+    {
+      "md5Base64": "6lCBPgkYqgymNr01k9tsSw==",
+      "filename": "1669421389753585.png",
+      "reason": "duplicate of ao3-ch27 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch27"
+    },
+    {
+      "md5Base64": "QWEMJJf+4Vs54eGsVVuOBg==",
+      "filename": "2986544.png",
+      "reason": "duplicate of ao3-ch29 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch29"
+    },
+    {
+      "md5Base64": "qtFuC4OC5BBqmJcLEvLipw==",
+      "filename": "file.png",
+      "reason": "duplicate of ao3-ch28 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch28"
+    },
+    {
+      "md5Base64": "rd8gTJPhHcNxKNY1zcwBfw==",
+      "filename": "1726837166624106.png",
+      "reason": "duplicate of ao3-ch05 (pre-Imgur 4chan original, pixel MAE=0.000)",
+      "mappedEntryId": "ao3-ch05"
+    },
+    {
+      "md5Base64": "NlsUFAivUvavyCuyoAw5Pw==",
+      "filename": "lun4cy fucks up.png",
+      "reason": "excluded anon spin-off (N54 News / Moon imitation — removed per archive curation)"
+    },
+    {
+      "md5Base64": "QC7u2TRFOtJtVD49rTU/+g==",
+      "filename": "nm8miym4vcy91.png",
+      "reason": "excluded fan spin-off (NCHAT v1.612 Horizon Festival — removed per archive curation)"
+    },
+    {
+      "md5Base64": "jx80IvwIAEMr9CRr5cRwRw==",
+      "filename": "8f1f3422fc0800432bf4246be5c47047.png",
+      "reason": "unrelated anime character PNG (visually verified: transparent background + red ERROR graphic)"
+    },
+    {
+      "md5Base64": "yTOp2VT7HhKHA4c8I9j30A==",
+      "filename": "1355613928433.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.1294, red=0.0)"
+    },
+    {
+      "md5Base64": "Vb+CvxIBsWYOsp4aHGkzIw==",
+      "filename": "0008.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0, red=0.0)"
+    },
+    {
+      "md5Base64": "BRqonGvA3GqZLPyqa4swwg==",
+      "filename": "1659695447702387.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0616, red=0.0001)"
+    },
+    {
+      "md5Base64": "P+fx+i2NmmBeLG193s7zYA==",
+      "filename": "1483549905528.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.082, red=0.0)"
+    },
+    {
+      "md5Base64": "GQ/JfqK1AVY5FvEfivcl1g==",
+      "filename": "1672891910775968.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.024, red=0.0)"
+    },
+    {
+      "md5Base64": "4Ho/a3H+3h1kvRpGx9zxLg==",
+      "filename": "1425869933112.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0519, red=0.0)"
+    },
+    {
+      "md5Base64": "aVXVYmxOhXceH1COooV5CA==",
+      "filename": "1576642962569.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0007, red=0.0)"
+    },
+    {
+      "md5Base64": "ijDMoQUiAKvgEDgImy5Giw==",
+      "filename": "1665970035254012.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0833, red=0.0)"
+    },
+    {
+      "md5Base64": "OT50VyZ5W8Ravwc7uce1iA==",
+      "filename": "1736008223546119.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.1788, red=0.0005)"
+    },
+    {
+      "md5Base64": "9NOflaS97ibOY48R61Nv6w==",
+      "filename": "Untitled.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.1507, red=0.0)"
+    },
+    {
+      "md5Base64": "i7KgphjObrXIzcK7fmBdQA==",
+      "filename": "1470047722787.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0, red=0.0)"
+    },
+    {
+      "md5Base64": "75ynVqMtaJ+ypGM8uqre5Q==",
+      "filename": "1666296966817411.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0, red=0.0)"
+    },
+    {
+      "md5Base64": "twE8FXql2+sg662LXudKng==",
+      "filename": "1689228689677.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0007, red=0.0)"
+    },
+    {
+      "md5Base64": "b8mgVLmuisXLLBmSTDk9YQ==",
+      "filename": "37_19.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.1068, red=0.0)"
+    },
+    {
+      "md5Base64": "OysU0UpZDcUliwdjGxmRew==",
+      "filename": "56165465465.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.2117, red=0.0)"
+    },
+    {
+      "md5Base64": "VPD5zJOOORigIyobmIxzcA==",
+      "filename": "1699444247321027.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.1985, red=0.0)"
+    },
+    {
+      "md5Base64": "S4jO9YLrAgF4ZsqJax/COA==",
+      "filename": "imagen_2023-12-19_192232055.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.003, red=0.0002)"
+    },
+    {
+      "md5Base64": "ja+k5pTk4hd7yReobrFQNg==",
+      "filename": "Untitled.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.1718, red=0.0)"
+    },
+    {
+      "md5Base64": "s+EItvOasIeerlZbGxFsWA==",
+      "filename": "35da309e-f206-47cf-aa93-385c23f89b5.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.086, red=0.0)"
+    },
+    {
+      "md5Base64": "2eQmstLxXKd7hQvwdmoGrA==",
+      "filename": "IMG_2193.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.1817, red=0.0)"
+    },
+    {
+      "md5Base64": "fL2vjNGqSDO9Z9WQGKb0TA==",
+      "filename": "1455843602060.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.2117, red=0.0)"
+    },
+    {
+      "md5Base64": "PAt7ppVKkRf9yCUIpNJ6BA==",
+      "filename": "1692212627299060.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.5303, red=0.0)"
+    },
+    {
+      "md5Base64": "gCK10J2HzV5i+fRsAh7N+A==",
+      "filename": "1711910321697430.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0603, red=0.1202)"
+    },
+    {
+      "md5Base64": "FA5ajz4Ogv4d5nNbRwqTRw==",
+      "filename": "f01.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.3407, red=0.0)"
+    },
+    {
+      "md5Base64": "Nt1a8j99wbiv5GFEuGsbqg==",
+      "filename": "025.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.2746, red=0.0)"
+    },
+    {
+      "md5Base64": "B6qvEP1z1NTTVe8XHPgzAQ==",
+      "filename": "066.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.3187, red=0.0)"
+    },
+    {
+      "md5Base64": "U3b5dZ38DwajpwQmO+j/vA==",
+      "filename": "latest_10.55.44.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.1778, red=0.0007)"
+    },
+    {
+      "md5Base64": "yQC/hiu41yMiCzHwph3NQw==",
+      "filename": "1696278358108060.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0205, red=0.0)"
+    },
+    {
+      "md5Base64": "NPrsEnaCdaie+7HAO2nUxA==",
+      "filename": "1400965920818.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0, red=0.0001)"
+    },
+    {
+      "md5Base64": "9W5ONw/ZL7NTY1IeBLQ5ow==",
+      "filename": "1727074366208199.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.3075, red=0.0)"
+    },
+    {
+      "md5Base64": "hSy1eds5YDKYAIo1k25pVQ==",
+      "filename": "1544714946926.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.082, red=0.0)"
+    },
+    {
+      "md5Base64": "+jL8CDL9ZWALy1Gff0jCNA==",
+      "filename": "1436246652790.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0, red=0.0051)"
+    },
+    {
+      "md5Base64": "7Y05lmG+as3T6V9SqTUr7g==",
+      "filename": "1727693744021.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0, red=0.0051)"
+    },
+    {
+      "md5Base64": "gpMZsTH+GPLg2lP+L2k2ng==",
+      "filename": "1715760994410409.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.2248, red=0.0)"
+    },
+    {
+      "md5Base64": "cMkITQlTJJZScX4Ch3f79A==",
+      "filename": "1730246722350874.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0052, red=0.0021)"
+    },
+    {
+      "md5Base64": "A0RNukSHrHbJtXKVEwsl5w==",
+      "filename": "1730633410598818.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.1957, red=0.0)"
+    },
+    {
+      "md5Base64": "z4r/TZ+I50esbLOe057kgg==",
+      "filename": "02.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0007, red=0.0)"
+    },
+    {
+      "md5Base64": "/p9dRfclr+3ccWqYnfRQ6A==",
+      "filename": "image_2025-03-31_140335555.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0166, red=0.003)"
+    },
+    {
+      "md5Base64": "mtGaPaKGlAbwmWMaPKhFyw==",
+      "filename": "1729373076495327.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.1166, red=0.0)"
+    },
+    {
+      "md5Base64": "6phjczTJLhryr+HCw54DHA==",
+      "filename": "1718860518493990.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.1808, red=0.0006)"
+    },
+    {
+      "md5Base64": "t1IeEO5O9pAPmzKXyz9lJQ==",
+      "filename": "filters_quality(95)format(webp).png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0, red=0.0082)"
+    },
+    {
+      "md5Base64": "NoMv8yNiXCAjnCWrT5hUNw==",
+      "filename": "IMG_7551.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0389, red=0.0)"
+    },
+    {
+      "md5Base64": "vibe6TNTIBYg/S6Q4BTROQ==",
+      "filename": "file.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0422, red=0.0231)"
+    },
+    {
+      "md5Base64": "g8ybJkEpmw5oMk1EiqMUwg==",
+      "filename": "6907a48eebb6e1583accce4d9e68277b.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0007, red=0.0)"
+    },
+    {
+      "md5Base64": "HlsDQRDXbgbN0/+UVvGbkg==",
+      "filename": "image.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.002, red=0.0002)"
+    },
+    {
+      "md5Base64": "yYc3hyTP83UiapgLteUp7A==",
+      "filename": "F0QYlUqaAAAzAmD.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0462, red=0.0)"
+    },
+    {
+      "md5Base64": "DOrM+ymIV+hlpq0cpDBTpA==",
+      "filename": "1765546535777128.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0321, red=0.0001)"
+    },
+    {
+      "md5Base64": "XosWVT29lUEsfl/fqtZb3A==",
+      "filename": "006.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.1507, red=0.0)"
+    },
+    {
+      "md5Base64": "/RRgR2isiTLSDHcWFXGq8A==",
+      "filename": "1767969156806734.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0109, red=0.0008)"
+    },
+    {
+      "md5Base64": "5h+lJSehpPrZSsATL5v+Yw==",
+      "filename": "file.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0378, red=0.0154)"
+    },
+    {
+      "md5Base64": "OhWWUT3XD3K5nCDE6wr4AQ==",
+      "filename": "file.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0823, red=0.0)"
+    },
+    {
+      "md5Base64": "gTlO0PWvDtDryIRAvsyOXQ==",
+      "filename": "1760527366592452.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0104, red=0.0002)"
+    },
+    {
+      "md5Base64": "u8/RGH+Y3ee25A0g38Tojw==",
+      "filename": "1795061564156473.png",
+      "reason": "non-77Net PNG (pixel profile blk=0.0096, red=0.0077)"
+    },
+    {
+      "md5Base64": "DzG3BtSpe5lbtdiE76znxg==",
+      "filename": "Ika_Musume_198_01.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "Oc+KQjIGfQ3RIVzVDjlk7Q==",
+      "filename": "Ika_Musume_198_02.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "kyenYllwYp/RjzCLGDUvXw==",
+      "filename": "Ika_Musume_198_03.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "V80nswYLNXU4/ErOgnj+ew==",
+      "filename": "Ika_Musume_198_04.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "UdLLP0fuC4SX/dKxS0J/OA==",
+      "filename": "Ika_Musume_198_05.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "GUkKMVZxaQJq7qT37t7gLQ==",
+      "filename": "Ika_Musume_198_06.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "7XIEz4bC+347cSbUNUxsDg==",
+      "filename": "Ika_Musume_198_07.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "6NTRSFXVnWf4kLaPpMJgmg==",
+      "filename": "Ika_Musume_198_08.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "cbMaotrYg9YgUG4e4465MQ==",
+      "filename": "gigastacy.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "L9qEyZ1x30NnCg9FWsUyuw==",
+      "filename": "c51455d1-222c-44c8-9a37-e09d9c5718ae.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "6MSzUtjVOMUzmRJeOOCyeA==",
+      "filename": "demon king on his throne.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "Zw3S+/coCpzrjobjxmpUww==",
+      "filename": "Sayonara, Zetsubou-sensei v27_Ch.270_01.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "TgjRci8p3i3VssLVDUp04A==",
+      "filename": "Sayonara, Zetsubou-sensei v27_Ch.270_02.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "cO/zGcUhG+0XLL9LEWhuqA==",
+      "filename": "Sayonara, Zetsubou-sensei v27_Ch.270_03.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "fHsap6K7M5pU3B471efQHg==",
+      "filename": "Sayonara, Zetsubou-sensei v27_Ch.270_04.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "OAUUy/t9X2z1/QYNAD593w==",
+      "filename": "Sayonara, Zetsubou-sensei v27_Ch.270_05.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "4tbHN+bTyxV6e8n/uky8zw==",
+      "filename": "Sayonara, Zetsubou-sensei v27_Ch.270_06.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "qwohjzVyzFhRFKap4OjhJA==",
+      "filename": "Sayonara, Zetsubou-sensei v27_Ch.270_07.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "n6Vnap8CUjl+XNQKdYvGwg==",
+      "filename": "Sayonara, Zetsubou-sensei v27_Ch.270_08.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "e6pvn4kOYYGqtw/2iKg/Nw==",
+      "filename": "Sayonara, Zetsubou-sensei v27_Ch.270_09.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "ozBA1WjoJGKXP4rdVg9Huw==",
+      "filename": "Sayonara, Zetsubou-sensei v27_Ch.270_10.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "6NrTHO7q5fUokMh9iA0OWw==",
+      "filename": "Sayonara, Zetsubou-sensei v27_Ch.270_11.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "f6aZgJNBS8Elq3WptvxlcQ==",
+      "filename": "Sayonara, Zetsubou-sensei v27_Ch.270_12.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "1GL+4rlRvwsjf+r2klS1VQ==",
+      "filename": "103448668_p2.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "A3yrmHmQOVb/J6zREF3TSg==",
+      "filename": "Anos_Throne.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "1wTa1kGuENabxqvT7L7c4A==",
+      "filename": "Smug.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "CtFemsDrNiV/AV62Nh1wCw==",
+      "filename": "002.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "dvO+68SM3oI46F7Jw35NgQ==",
+      "filename": "003.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "Mz8C+z+711aMK88i5+FJ+w==",
+      "filename": "004.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "DVcVMdSw7K05W19T59DfkQ==",
+      "filename": "005.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "hRF937BL211PgmzTlnBCjQ==",
+      "filename": "006.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "trmQmafhLFO/JNskFCFqYA==",
+      "filename": "007.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "IYM1zcO8Hm8Q78DovgtyfA==",
+      "filename": "008.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "mGui3bxG+445fmjmaLXxFA==",
+      "filename": "009.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "3zPk/ibMUaE0z1CJsYnjcQ==",
+      "filename": "010.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "ioIiiQbb+I0SdqqdU7EhrQ==",
+      "filename": "011.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "lGBDZ5yw2N9Ac1XANXFaRg==",
+      "filename": "012.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "je2xxWSUlyQqMh33gqhoxg==",
+      "filename": "013.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "MV+ZlNnpAxPb2cZzKPpobg==",
+      "filename": "014.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "uT+PpAE11MAn9PRzIZTcgA==",
+      "filename": "2beaceec-adfc-4cf6-9dc5-2e72f10fbde3.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "VUamfiooaxqRBxK4D+3gqQ==",
+      "filename": "kyouko687.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "maXv8ZBCcD3N8Q9P25PUIQ==",
+      "filename": "c0a4526d-8409-4a54-a5a8-d95cc688e271.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "L7IbRkS+yjebHQluDBRz8Q==",
+      "filename": "bakugo.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "JTBEBoIqOCEsIssxS22ERw==",
+      "filename": "72723068_p0.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "3vovQxhxFJKSf079pXdRrg==",
+      "filename": "53842601_p0.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "0XGWQmgqP2dl11dYfI170g==",
+      "filename": "1c68e8ef-f747-467a-a223-63565bdd7a7f.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "WbTDFPV/X+Q4ewLAHoAeCg==",
+      "filename": "Dungeon Meshi - Vol.3 Ch.17 - Raspberries - 3.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "brCGG22FmczyL6EOTbAsNg==",
+      "filename": "cocoa.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "4wcrH58/XMoj3pC4CnRpug==",
+      "filename": "fuyu.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "od/rrLxkK6ATdjRJFQTQyg==",
+      "filename": "elu.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "L2HvuagJie1p7tO+BWbt4Q==",
+      "filename": "megu_.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "v0g3+o2lCwgLH2dOmmY9Gw==",
+      "filename": "cocoa.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "bdBO3M8xpkIpmaXgadicVg==",
+      "filename": "107016534_p0.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "U93uYeWs7A8/NszHSA2/CA==",
+      "filename": "【少女の望まぬ英雄譚2】.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "Jcko4yB5ZZyfPcejrO1z3g==",
+      "filename": "90641188_p0.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "Mybh5kHSrnBH2rELERnCvA==",
+      "filename": "488a946c-e861-48d0-91cb-277049b868fe.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "vURSBvfUBsFg29myuGwBDg==",
+      "filename": "Gantz_ch285_p05[Whatever].png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "3kFMQecb/bH8pTbASYglaQ==",
+      "filename": "c8cc9503-a4b0-4b55-9a63-c93d0b5409c7.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "V7qmkplCXRdEetj19N1CMw==",
+      "filename": "bc2f636a-b71c-411c-b576-e539fe8a573b.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "d3OU8cvBoZhj/Hpy2MZ8aA==",
+      "filename": "f39cdf67-2b17-4bc1-8b59-12687e3677a5.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "JxzKsR4iZiymWCSMAYZm6w==",
+      "filename": "696591d6-13b2-47e8-bf32-4db2ca51d124.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "ey1uNdWbQX2z47tGnS7upA==",
+      "filename": "09c8a198-d28e-4e6e-a23c-41101d1bef73.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "RYJPgV3R5LfOysnEWZg5Nw==",
+      "filename": "3b090780-c8ee-4330-99d5-b02e51ea45e3.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "dh5mWMaW+OXxGuZzFktQXQ==",
+      "filename": "248ec3d0-df01-4f66-8a24-0cf1aa98384d.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "QTpWA3AOJS/k56p7fHFUxQ==",
+      "filename": "594e858a-c6f2-4c18-bb8d-1bf094805688.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "ghM9rxjvqfihjwy1wXqtyQ==",
+      "filename": "bc1ab86c-2aaa-4bfa-b142-84413cd2cedb.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "hrC3Ywt4ukI4BtQ3RvZ1dQ==",
+      "filename": "40d76578-1248-40c5-ba5e-36308b2d8a5a.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "P2Lbbwam524Xm9FXAAvfqg==",
+      "filename": "e7c50314-6909-4903-8a83-e491967338f0.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "HWuFJLpOKUVoCr15xei9Rg==",
+      "filename": "7213b5bb-324a-4af9-9342-2ee52de94149.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "BdU2v4eokewuQ3GjgmdWAg==",
+      "filename": "d55f0e80-ad09-4886-a198-340496a67f28.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "FyXth8iUrw5EQMewAfAqBw==",
+      "filename": "4c14d273-7e26-43c8-a805-388c607b99b0.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "ko3sfBWjp9x3WsfVrTmJgg==",
+      "filename": "90f4d4e7-c4a1-4fa6-b898-d3c3c5c7a246.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "cw6cKvvOb5RzFDjDsRRczg==",
+      "filename": "32050120-e31d-41d5-beea-f45f6451ab2a.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "kCmn6NCMGLfi/7fr9uD+lQ==",
+      "filename": "178c57e8-3e7a-46ae-ae87-af2df7c6875c.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "+cehZhyZVyA4sgK40q/84g==",
+      "filename": "202004ac-dd3c-4a33-82f2-f343cb5db93f.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "ddjQ8O+DN+vXALKc8C00Dw==",
+      "filename": "__miki_sayaka_and_sakura_kyoko_mahou_shoujo_madoka_magica_drawn_by_gecchu__59aa46fb6af97021c57ccbd6623abb7a.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "WPwndK91Xd9gefe5ynBVcA==",
+      "filename": "i-need-your-most-unhinged-baki-panels-v0-aor77y92iwbc1.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "zV575lFzVeDsplWIbmKdQg==",
+      "filename": "d5e3922f-db76-4d2c-b030-04530a78ee31.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "GozOiKjdqw4FU0cAfCf0ZA==",
+      "filename": "sample_129d9794e020ad2350f1073f019b3673.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "4FIiPB27AzbgYrr8tRd4Nw==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 01.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "6f0PWCdvaBH+8YLrbjyeLA==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 02.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "hvNA9gJp2sjbiRmSXyXjFA==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 03.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "HEUjK4N6KipwODLQ0hyuQw==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 04.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "oh2mR3llO6pDQzkgrh/QiQ==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 05.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "hu8/z4SnCb0pE1WcOSRtrg==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 06.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "5RTOXQytGAK+g3s2QcKb/A==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 07.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "aI1eINmZydgNa5ZOofVFSA==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 08.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "wg79GCrK+VMbkOO5qwxQrQ==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 09.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "CC7vmbB+Z5jkGU+SzNx3Uw==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 10.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "S/HSIe09vAPYgjWWJlHs4A==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 11.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "m/5R+TWz3e90jt7YdStgkA==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 12.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "+FEmc4JIu1lEA84QX/B6wQ==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 13.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "xpsIHjRLrkiKO0XlZtX7xQ==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 14.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "bNcarrec9JOzBZ4EBl2aow==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 15.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "cN/tsRBaYoMqvetIrAitKQ==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 16.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "rayvaIYxPNjB6a8ZFsip0Q==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 17.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "d7TtmKqqxqiY8FmFDkXZww==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 18.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "gDoW6dpIE92vi0jQn4gluA==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 19.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "+u7lE8jCrm2FC9bOosKjHg==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 20.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "6fHdFxxvrJF3IhkXK0nB8Q==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 21.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "G2rEMhexjcFj2WQ9tsbw7A==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 22.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "yp5v6nft+ulbaccJ2Ae7dQ==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 23.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "qK/ydDSYIEUvb9CAmwI3Lg==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 24.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "Aoq83xtH3w7WO5nVp5Gt5A==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 25.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "W60optwjnTueDLUZalctvQ==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 26.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "2sIrxkK8ywZmWQ/9Xgj/zQ==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 27.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "/IkeKVl+pQfe4Vwj9/MNkA==",
+      "filename": "Vol.09 Ch.0063 - St. Rose Academy (08) (en) [pew pew] 28.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "p8aGVopha/ssoiYQf2fJug==",
+      "filename": "hxh 107964275_p9_master1200.png",
+      "reason": "non-77Net manga/anime image (filename/dump pattern)"
+    },
+    {
+      "md5Base64": "hydZ2cCAmtCw9PeYU9yaTQ==",
+      "filename": "GPUTMSUboAA-3b-.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "yST0/AWe4pahSYLCti7XBA==",
+      "filename": "104693285_p14.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "iExq5hJRCy/B69J4TcGt0g==",
+      "filename": "71T33CaYRdL._SL1200_.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "jknRCf9HFIBpZbDFsUjZcA==",
+      "filename": "1631723049027.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "BDHMHfcM6d+RahtD3HF6rg==",
+      "filename": "1632083339338.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "DmTXLUz6FLWlhJL5RcD7wQ==",
+      "filename": "71NbdaCXofL.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "11PThnx4A/ucgKw7/hcBPg==",
+      "filename": "1692524645602650.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "TNAsgWNF8m7VmYmyNJlddQ==",
+      "filename": "Fzyv2W2aYAIOg57.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "b3cefMGH05guLHGPUES+JA==",
+      "filename": "1683118058577.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Te0KC+equ2Y/IyeXl/MU3w==",
+      "filename": "93083018_p0.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "SFnegmLlWL/+MUK9vYRd5Q==",
+      "filename": "94829642_p0.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "MR02Oh+j2t4mqfN7I2p+Bg==",
+      "filename": "Shakugan no Shana (Light Novel).jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "kQ0wTQSB6tY+wt4XO/jEHQ==",
+      "filename": "d6y5tpp-abbd66a9-c1c9-47c9-af65-00b5e2698870.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "GqNd0Uiv3o+NyIrG7DoKLQ==",
+      "filename": "dorry2.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "k1W14pzPN9dEx/5A3l+/Zg==",
+      "filename": "mudballs.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Xj3r3mj5R4aFYOPBT3yNnQ==",
+      "filename": "106957967_p0.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Vb1la4VqEdt03waAMeLrqQ==",
+      "filename": "1766453317342.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "SRsQ1MsXiEPHDinJY3ygeQ==",
+      "filename": "kv2[1].jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "KWC+DI+79mJHkeQxbkk4uA==",
+      "filename": "grimdan.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "mmTuZr9ExLPTDrGzoXtRpw==",
+      "filename": "potpourri0602_278.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "gEfIeojKp7p7k8ytSHfv5A==",
+      "filename": "6cece5fc8f50685e42a9210d5c20dc6e.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "9/KVp/3K/nTRVY6oJLiVXg==",
+      "filename": "__deedlit_record_of_lodoss_war_drawn_by_agahari__1cc8f39561c574a7ac082d52fd1837ea.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "FSQFQrGPesYXZe4wFBt5eA==",
+      "filename": "100432506_p0_master1200.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "VZ796nvcs9iqQJqNZ04aDA==",
+      "filename": "Eden_v14_198.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "nCHG2u4KVQ3uykSgjwvrvw==",
+      "filename": "Waifu1.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "0qKkBf/jn3ZKZLWHRyYFxw==",
+      "filename": "Eden_v14_196.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "fJP7STF65mm8uJG7buLeXQ==",
+      "filename": "Eden_v14_188.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "rVOdCqHUwyA4GepUL/6/fQ==",
+      "filename": "Ideon.gif",
+      "reason": "non-PNG 860x1200 image (.gif) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "YQGi8/2rMY9E2vGF2/C+Fg==",
+      "filename": "tominoideon.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "/GC75bz845N7ON51wMXXYA==",
+      "filename": "15839496032502.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "3dIYtJpbaTh+sp5fU7ZJ8Q==",
+      "filename": "6AE5F644-C679-4ED6-AFAC-C6723D149391.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "7N/kY0hGhvGRTGyGfe/8yw==",
+      "filename": "this guy.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Yq+9jpP/qhOHyIc4F79Tow==",
+      "filename": "112361438_p0_master1200.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "drBUgItEmEXCiwJbNvrNnw==",
+      "filename": "img000013.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "zYkX5b7inWzIkpcgwrh7OA==",
+      "filename": "Ozen BE.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "vVso52hq4bdDBUc1qcQIew==",
+      "filename": "F6oW7IVacAAh4nK.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "LkFDBfw8O3phmVWtna6vqQ==",
+      "filename": "yiff_in_hell.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Z0dUOUTvNW3ZZa/SVu4DCQ==",
+      "filename": "1729825343404992.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "P6YpcG6/kEkpARPaLjztIQ==",
+      "filename": "GmDcTIQaEAAlavM.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "oLrMDjJ91zPzsGUt14p6Iw==",
+      "filename": "1741909523097.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "7auRd9AvpWyxMSJ9/XEeqA==",
+      "filename": "1740250167407464.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "OZgIrhHaXUdDZaJanSTDLw==",
+      "filename": "1709756717887039.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "U64LOQKXbCwLOTgeFT8d8w==",
+      "filename": "1740375023204.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "B1YRrfGCMmLQyhUKiXBwhg==",
+      "filename": "Anne Anime.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "CgWuPehsb3OcXJUnv7602g==",
+      "filename": "125717269_p3_master1200.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "tFVyXlGoFL+kZmNpQqx52A==",
+      "filename": "1738821870261903.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "1UUanv0Yg+5y+p1IUx2Eyw==",
+      "filename": "Gjah1WwbMAA8HOr.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "lTpXIqKk9npVvqdLH+GGvA==",
+      "filename": "1683948275432414.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "cW63XfwU3shcsdECsZkaQQ==",
+      "filename": "fd1234884ddf1b015f501ec20824cc00.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Nt6BgBafk2CEOa1zK7Gi8Q==",
+      "filename": "GodqqC5WYAAwBAL.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "b+wdL15sKOUkCj6Ojn7E8w==",
+      "filename": "1751463044079.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "AGmHX0OHM5drupS8yQh9ag==",
+      "filename": "0059.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "pWWMkcjsxSsZQg0xU/xN+g==",
+      "filename": "GodnQoqWYAAFGjp.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "KBQMH+nIVxiXmAUxT4lCFg==",
+      "filename": "GodkfKaWoAAth4V.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "fW6rsBUiyZhBwE+/jfawYQ==",
+      "filename": "1754556480379542.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "cKr1Gf6r7kEGEjHMPiFgqQ==",
+      "filename": "DLRAW.NET-0001.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "iPaREyBd5g5J+rRtfOD2bw==",
+      "filename": "EbEpTaEXkAAjUY6.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "CnOJ8Ay6xuLqTTrOFngg/A==",
+      "filename": "G0Kdqc4aYAAGB7I.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "nq6zjKU6WfHUn7QZzTt6tA==",
+      "filename": "f60e41f231ebdfa382e142407b7442a9.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "ICIHL3Jl8Eceh/N88m9eSg==",
+      "filename": "アカギ#11_112.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "QPwWANFBrvY20wS/XnRlCA==",
+      "filename": "アカギ#11_107.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "CTReDhbhSKHbZoUogLF4fw==",
+      "filename": "アカギ#11_106.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "fTbvftQq2ppOe0O8lRIFow==",
+      "filename": "アカギ#11_105.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "ikK9vtLyUYUIGRsl8mlGbg==",
+      "filename": "アカギ#11_104.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "JT4hyei4QznPbyOptB4Clg==",
+      "filename": "アカギ#11_103.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "fc4QR1Bv5kBF9L7Lx7yRYg==",
+      "filename": "アカギ#11_102.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "9CnD58UzL3HbqkAMwCdp2g==",
+      "filename": "アカギ#11_101.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "DiijNLtGThOl0OvMMjQBfQ==",
+      "filename": "アカギ#11_100.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "v+bp+jixUmfprHSKdEwR5g==",
+      "filename": "アカギ#11_095.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "UTWH8R+Re8vqgN6VibkAQg==",
+      "filename": "アカギ#11_094.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "mneR1nOqgfaLnTxF8ii30w==",
+      "filename": "アカギ#11_093.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "BPUiY9xJO/FVtjWiik2JMQ==",
+      "filename": "アカギ#11_092.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "O8L2HKVc2MzDhHPsgfJADQ==",
+      "filename": "アカギ#11_091.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "3HUihH+V5d8d+zM2POAz+A==",
+      "filename": "アカギ#11_090.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "UZGPxmKpde8MLUD95vSvjQ==",
+      "filename": "アカギ#11_089.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Qx7YRMxIUZbfbXH21UUC5w==",
+      "filename": "アカギ#11_088.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "/DYnjDtwGalYsVhOnWlw7Q==",
+      "filename": "アカギ#11_085.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "SPpXz9EqRahsBJxYkv3OzA==",
+      "filename": "アカギ#11_084.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "1zjtQaqQKc+cMxjKw9aVzA==",
+      "filename": "アカギ#11_083.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Z+x4SWsQI52fnBGI9u715g==",
+      "filename": "アカギ#11_082.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "zSEBzuG8WAxgxPlUOv2XQw==",
+      "filename": "アカギ#11_081.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "M/QNdhEkQGTrdtn2YjMdCQ==",
+      "filename": "アカギ#11_080.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "iMoKozlnGuhw1XRSg4pMTA==",
+      "filename": "アカギ#11_077.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "/81DDIe5virywa8Cm+nFqA==",
+      "filename": "アカギ#11_076.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "V8O0QQA2tYtZOEHsWDJJyA==",
+      "filename": "GGq94Via0AANWyf.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "ZLFInws6CAoaaLy1cS0inQ==",
+      "filename": "GGq94VQawAAtHvx.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "+NFxsGcVW1zb9rys6A5v0A==",
+      "filename": "951f867ae0af2fdbe085f1af2206708e.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Jfk7ogtwUBAIDolWS8D3BQ==",
+      "filename": "fd08e6f84de5027e28e973849ffbdf65.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "I/A9brCLvzaRL6SZ5pQqjA==",
+      "filename": "1706749798114964.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Cb4I1dXd1DE1hZotntrw/w==",
+      "filename": "joan-of-arc drifters.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "2tFu9dxmKgjIe+SD2fJcnw==",
+      "filename": "SFII anime poster.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "LVcna37WzH4gqs7uKePBBA==",
+      "filename": "abby kiara summer.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "TqSPreM/R+dw8IxYGhQ0CQ==",
+      "filename": "1688333449929834.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Nl5/tzPNuj1DODDZHyrkDw==",
+      "filename": "1412735582432.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "8YCEARz3X4wNbW+DH/SgAQ==",
+      "filename": "6A413131-1AB8-4AF6-9FD6-48EAAF2CCE36.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Q84PusP/GpE4UUG0r5mi8g==",
+      "filename": "Fe542bOakAAQr8j.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "sTBZYE4b8XQ5h+lGikHYLg==",
+      "filename": "56281607_p1.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "7Mjbb2uf3QVS/WKCsA+oAg==",
+      "filename": "1515801018342.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Pfp+usv9V1O5KuysObqfrg==",
+      "filename": "91082311_p7.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "OKMKRNkhI7a8Jt41DTI1tQ==",
+      "filename": "FFA478FE-057C-4E0F-9C03-3B758E79D5AB.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "zoL4v22uQBgbfCE+FpXTEQ==",
+      "filename": "1638612126774.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "1E1e0HClpCgOwAzfzh4iEQ==",
+      "filename": "1E9FDB7C-549D-415C-B582-5D0A4F307632.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "zUbBHpWDZTYp18G2IWTyqA==",
+      "filename": "FrcAsQ7aIAIhcsg.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "elmOZDF3U7emOsRTE7VNjg==",
+      "filename": "Yakedo Shoujo - Ch.001 - 6.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "XhkQSrMa7UyjBpAY0eGUwQ==",
+      "filename": "Yakedo Shoujo - Ch.003 - 8.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "qJL9UJgH4ot8bHWILnE4XA==",
+      "filename": "EH6Dzc3XYAADbo0.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "mpwQ3KHNo9mBqpFl17EGPw==",
+      "filename": "1677510859404045.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "5gOs9BL5lrHSmLe9dGfVaw==",
+      "filename": "1655217924616.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "95zG2V3u+GTSHI2AKCxvPQ==",
+      "filename": "__komiya_kaho_idolmaster_and_1_more_drawn_by_ginmugi__ba3764deda90d5ff1b17546e618f1b95.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "FytwVHqk7q8pu+JCUGHUiQ==",
+      "filename": "SSSS.GRIDMANANOTHERLOAD.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "1ghytRvM31iOD11tRHupAw==",
+      "filename": "wp7156634.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "voNJfq7aQlzvKzgFWCu6Vg==",
+      "filename": "1680703907794.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "xL34AoQnhwPWJVWIr2Qy8Q==",
+      "filename": "1662069893937253.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "KHhMEFcm2OGG9VyEd3Aj3A==",
+      "filename": "1583949603250.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "K0OKY1eA/nMWX+k7OF5n5g==",
+      "filename": "1593988779367.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "+gTZKZGaBTuYV43ZSpsABQ==",
+      "filename": "fa04d929919a053b98578dd94a9b0005.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "2XyA0ZlkwST8w6bam4k0xw==",
+      "filename": "FsFjbGCagAEcSER.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "XkEwjmKCmE5A09ftAwvXIA==",
+      "filename": "MEGALOBOX-3.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "zMJSUtvC3VNoO9QTrcU65g==",
+      "filename": "FuFG8YSaEAEheqG.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "jY8Me9ZVMhwWIwf6LTkKDA==",
+      "filename": "016.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "jtwkOTTijRMhmAiIpqNn0A==",
+      "filename": "EfQR_KgWsAAUSw_.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "yze8jajvPE2Z30mUymNRhQ==",
+      "filename": "FstvHB9agAE6M6Y.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "iHHEKaLbcvPqigmUJ6AP3Q==",
+      "filename": "Yakedo Shoujo - Chapter 001 - 26.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Le4j3GmHhi4Rg8/WkSL5WA==",
+      "filename": "Caulifla 35.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "7kh4mx4bw9SHqqjxgEn7aw==",
+      "filename": "bun senpai.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "LGsXNFKWcUECr/3wmOJGSg==",
+      "filename": "アカギ#11_149.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "oaYy2VE7RKRO8b6AqWEzIw==",
+      "filename": "アカギ#11_148.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "PIgDC8xOkLbmPJm1Ru4zkg==",
+      "filename": "アカギ#11_147.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "1Nw0R9WyEmVHXYN4904Nfw==",
+      "filename": "アカギ#11_146.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "YNDkDo33coTVbWfuMjNaVw==",
+      "filename": "アカギ#11_143.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Zg8wqv8gEHf/LTTgA0qKiA==",
+      "filename": "アカギ#11_142.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "qyUaKON7IHN3CO4kq1K+vw==",
+      "filename": "アカギ#11_139.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "K+EyFFFSzr6wAKiJtmkPwg==",
+      "filename": "アカギ#11_138.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "OCXsg80LOsaWGlQIxb4Yzg==",
+      "filename": "アカギ#11_135.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "LDb8+8o/DPz8BxCfvbsRHA==",
+      "filename": "アカギ#11_134.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "sT0WhAZn5X2bRWQhBj46Bw==",
+      "filename": "アカギ#11_133.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "KHt4jNveTf93GQdxb3cxJA==",
+      "filename": "アカギ#11_132.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "5G/6jga5Z0c1Q6HXCMzegA==",
+      "filename": "アカギ#11_129.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "OO2eorPTYlpcHDBsWUTjEg==",
+      "filename": "アカギ#11_128.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "4OV8RN668H1Benya+SGGEA==",
+      "filename": "アカギ#11_127.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "x/w/+dbSO3+pE60FY3O75g==",
+      "filename": "アカギ#11_126.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "xbcFYF50dPM0DrVIUMozLQ==",
+      "filename": "アカギ#11_125.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "c79Vx3HyhhDOAJYN4UDWhw==",
+      "filename": "アカギ#11_124.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "RfTyPx2Kn8r8aCVTkNoDlA==",
+      "filename": "アカギ#11_121.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "wMThtHyxMR7wjVjgffJEcA==",
+      "filename": "アカギ#11_120.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "9wK7xD/SIP+sn2zfkX8fhQ==",
+      "filename": "アカギ#11_119.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "MPuHEvnViIfEfOBUkvdGYA==",
+      "filename": "アカギ#11_118.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "J7HRy9X0Sxbez+uCEic2MA==",
+      "filename": "アカギ#11_115.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "lMhra0KLgfpEJcyyLOBp8g==",
+      "filename": "アカギ#11_114.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "0ABQ1A5DI4gy2+cMzT9dBg==",
+      "filename": "アカギ#11_113.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "svaW8HTHRvnmB+q+r+xWwg==",
+      "filename": "アカギ#11_073.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "fu8sjScsHEOdccjZ591g2A==",
+      "filename": "アカギ#11_072.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "VkVs/wp+ng1m0L5xytqVig==",
+      "filename": "アカギ#11_071.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "m99FYNK4iC9p30J76ScVDg==",
+      "filename": "アカギ#11_070.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "bZ2qmbhJwRWV8fLPV/e4IA==",
+      "filename": "アカギ#11_069.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "ucLwfpNt7+K/z6s/Hks3AA==",
+      "filename": "アカギ#11_068.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "5QvndrAeKiUnAFrxZzgf4A==",
+      "filename": "アカギ#11_067.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "SVNCsBL5bwpUrVgX4mVfcQ==",
+      "filename": "アカギ#11_066.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "2BTIZYKQdIPi4kkgwAzX9Q==",
+      "filename": "アカギ#11_063.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "wqo2uGYuNYLkCXai3MzmRg==",
+      "filename": "アカギ#11_062.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Q8xHjTUqEG4uXphcoRV3NQ==",
+      "filename": "アカギ#11_061.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "8DrpfRL7WlQNE9dxlKmfjg==",
+      "filename": "アカギ#11_060.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "InzEY7QnGE8YT72ei3mzGQ==",
+      "filename": "アカギ#11_059.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "i2gfn6VzT4qDKUuMnINIyw==",
+      "filename": "アカギ#11_058.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "O+UPo2NSKWolQlUt0f4aqg==",
+      "filename": "アカギ#11_057.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "hO5R3OfN5Qhropx8ftJOSA==",
+      "filename": "アカギ#11_056.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "M/xUf+Y2iOTMVc2EtfDa7A==",
+      "filename": "アカギ#11_053.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "4FC75sOOVpgowpoDRsjSgw==",
+      "filename": "アカギ#11_052.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "XEHbAGcQNXYCZRzbQe7vxw==",
+      "filename": "アカギ#11_051.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "1k69CXpY9xSPnxjc5yrPww==",
+      "filename": "アカギ#11_050.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "qLH9jFXOBSHTKMsVLIzQkg==",
+      "filename": "アカギ#11_049.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "2bZW5xKEfydyb+qo42clHA==",
+      "filename": "アカギ#11_048.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "2/DClfw+pSM4U2QCoosUWw==",
+      "filename": "アカギ#11_047.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "0oFzaJGv8R4lWf+t7QFE7g==",
+      "filename": "アカギ#11_046.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "ZMjsxZ7gqINri79mp+W69Q==",
+      "filename": "アカギ#11_043.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "eLD8XfiSs6Bm0Z6Mu4AihA==",
+      "filename": "1667664596284934.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "2c25Kqz2acHArkz+/y+WJA==",
+      "filename": "1667610928759.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "n8wOkUsNVbmUS6gOArpcIA==",
+      "filename": "89082813_p0.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "M9l3bsCS2oUmdfcQJif1nA==",
+      "filename": "1667068331015.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "+4MGXjFeblp4NcUB9znKLw==",
+      "filename": "Pripara readings.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "wghdBADQig933PqN/bZzMg==",
+      "filename": "yabuki kentarou's body of work.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "LIkYXgRu9dDDLzGLLA7TzA==",
+      "filename": "e2608c26c2889da03ccf9d969a0c4fac.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "mBIdPPa2W5bqUWr1wreKLQ==",
+      "filename": "803e1271448672c801270a1dfe98f084.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "bNng8eurb6WQyG3lbOOykQ==",
+      "filename": "1729700399395344.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Dxw7TA8CBOhT39UMwJplDQ==",
+      "filename": "1748878902466308.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "npR2M7V5Qd6806IVocwd7w==",
+      "filename": "131406359_p0_master1200.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "1oOrdWqGnVetOdO8GSxFZQ==",
+      "filename": "1638025760853.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "vfVC/uie0qgn6148EUZWHg==",
+      "filename": "1749555873468.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "i1TWjGeyaaXElabUVP4piA==",
+      "filename": "283f32be288c67084a190158d5b5a350756e16df.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "o60muiP33lMd0VdnWfixpQ==",
+      "filename": "1743871696718095.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "A/er/CbLtFu8QnVTh28qwA==",
+      "filename": "123784694_p0_master1200.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "0i713hLPbUr2H3uTV74XEA==",
+      "filename": "129111149_p0.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "gLut11QLsNRJiz4z6D5usw==",
+      "filename": "GsaVtUwWcAAvdi4.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "vs5tx+n9EvW3XXZqd1lknQ==",
+      "filename": "4koma.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "CH/GEdvCsTlXdWwOSfGq+Q==",
+      "filename": "HI91QI0bQAAhSLM.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "2JZRdDTvL8NcZVAXnihaFg==",
+      "filename": "022.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "X+KkbhvR1/fzUaOZOJpHxA==",
+      "filename": "Moon Daughter.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Y+m0Ncf8QWiUzSpUrTcPPQ==",
+      "filename": "1769565765574742.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "miPdozSqMKPPlkM5o3kFlw==",
+      "filename": "143701539_p0.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "i2BIDHwrFJ2XEjJTuVEmfQ==",
+      "filename": "03.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "lEXTfYAj9kt42iiz9f/rJQ==",
+      "filename": "73986379_p7.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "gMh1KZPwDKxhAUAav8w5Ww==",
+      "filename": "GBvXMy3XIAAGAWV.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "WTiNX/3jd9YO90J0N94Edg==",
+      "filename": "60738768.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "bwDNwRjHsOOYIh6b7PpBRg==",
+      "filename": "fuyu.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "vQHwcoqUFYZSaKtRR4x3+g==",
+      "filename": "chino_top.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "tKta0qeAg23hzCOHgfTw1g==",
+      "filename": "9785676453425.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "8QWbjZYGVk/08R1vjwj0lA==",
+      "filename": "1703203267037730.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Fd9lO1gzrjmezSqzxfoPyg==",
+      "filename": "Godk-vUXEAEujup.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "danCYvLSL9fLsv/zPKgrpQ==",
+      "filename": "Godkx76XoAAwTDj.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "9D1BR5evsP1p4w6W+T37vA==",
+      "filename": "GV-k4g2aoAEgQvb.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "vDPmDbSWVBahntd06ndzMQ==",
+      "filename": "43d28e4d519df8c1b539ce86d84a36d8.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "USgFORGBK6YuF6ouV2XYNA==",
+      "filename": "111.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "1XmpYMHCfivUVkzHqANOXA==",
+      "filename": "110.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "tpltLycYfHcTBrwWkKjS0g==",
+      "filename": "pet.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "B8/6AOJeBGYEJhOBBPS0Lg==",
+      "filename": "Eden_v14_174.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "4qzbM8bnC7vy8C9NLob2Gg==",
+      "filename": "Eden_v14_166.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "r5VMHdnfgrNk18+DTk+aTw==",
+      "filename": "file.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Sp98m3gHGJ2TpSSCKxR5XA==",
+      "filename": "GRr0GKsbMAIu3oY.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "yOcuS4ZcRiseMlIivJrxCA==",
+      "filename": "Eden_v14_162.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "cMXJBkm3YaI2QX62GOyx4g==",
+      "filename": "Eden_v14_158.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "tBIzRJOBCjlR/WwoxEYl+g==",
+      "filename": "Eden_v14_154.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "h8FURyHIHVy1kLcpKESYdA==",
+      "filename": "Eden_v14_134.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "ZECzluxwLTCjf5jMdSmEWQ==",
+      "filename": "Eden_v14_106.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "CZALPrw/FeoKkozKybtXsA==",
+      "filename": "Eden_v14_099.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "n1w9aZAVhYErzKYAqN9iSA==",
+      "filename": "Eden_v14_089.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "FqqsSu/3U7a+zVjb/4BQxA==",
+      "filename": "Eden_v14_084.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "uWlWLd3LdkLPSTw3Tj9K7Q==",
+      "filename": "Eden_v14_070.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "ZMK2cvbOAP+x+VVpg96s/g==",
+      "filename": "Eden_v14_031.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "l/amkUPfBrdQgZHwTknsAA==",
+      "filename": "108124251.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "b1bUsL3OuzTT8WVTIJEPNQ==",
+      "filename": "file.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "/NgsxVRvG3lAMd33T/xyhA==",
+      "filename": "1739824346977135.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "L4Gu8rT47SC9Z32IMUABhA==",
+      "filename": "134655849_p0_master1200.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "+GXUVRnclb6N04u+ITH8yA==",
+      "filename": "1740165924879138.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "QJiqKAJO0wWfxnlzD6dggA==",
+      "filename": "G4M5HUIXcAAs5T4.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "ukFccIv4FNDq4dzhcTfHqA==",
+      "filename": "アカギ#11_215.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "R/83jtUrviYfKa3QJXYsGw==",
+      "filename": "アカギ#11_214.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "FK4KgsKSoMeVU9PbDDi7DQ==",
+      "filename": "アカギ#11_213.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "DteRgR0bLaVbSqvPizw/cw==",
+      "filename": "アカギ#11_212.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Q8eOz9mm7iAr8Z8h+AUH1g==",
+      "filename": "アカギ#11_209.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "kGDJsyARqzOQkogn2xejjg==",
+      "filename": "アカギ#11_208.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "BP0U/7abBAuYt1FQoLGoIQ==",
+      "filename": "アカギ#11_205.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "fJc/5wJCr0s2LSmS316HPw==",
+      "filename": "アカギ#11_204.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "p6AfjSD974zBuXDrLe0QNg==",
+      "filename": "アカギ#11_203.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "olYfuQTtIPZsSdbqaUE2YQ==",
+      "filename": "アカギ#11_202.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "/s5LnVglA+afeK59e5JAYQ==",
+      "filename": "アカギ#11_201.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "fPQTOTc2ZUaQBH0CF3KPrw==",
+      "filename": "アカギ#11_200.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "kV7kLFNTYkcJIK8lZPt2YA==",
+      "filename": "アカギ#11_193.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "o6rXyHNp3qrRf/xeRcMBFA==",
+      "filename": "アカギ#11_192.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "fRe61lVCSSRQ1PmooVcCPQ==",
+      "filename": "アカギ#11_191.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "JtZ61ZLa24uqfDHv6poTjg==",
+      "filename": "アカギ#11_190.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "b/THKTjWQOh6gPYzQqccHg==",
+      "filename": "アカギ#11_187.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "RoqAhnVgZ9vdcbq/gwE5Ww==",
+      "filename": "アカギ#11_186.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "CSVJqlhBL0sjMD3av84N7A==",
+      "filename": "アカギ#11_185.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "2s+k7FUkH1ju6Ji+nlxU+A==",
+      "filename": "アカギ#11_184.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "WSHbXzKj9GoJyHH0MVUVMA==",
+      "filename": "アカギ#11_183.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "l9I2kALtTLARRm1OjBmldw==",
+      "filename": "アカギ#11_182.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Wqu7ymryQMByLGuFVo6nVg==",
+      "filename": "アカギ#11_181.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "5mT9m8i1D+xNhnHqKEK5/Q==",
+      "filename": "アカギ#11_180.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "PTdZgEuVUbaIF0skkA2J+g==",
+      "filename": "アカギ#11_179.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "75POi99IbiZrAPZ/1bwhLA==",
+      "filename": "FjYV-PPaAAUZjhG.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "hnHvxrDEsoBF5Ur7vLhbAw==",
+      "filename": "103286998_p1_master1200.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Dx0hEjnR4N4/3YBw9XQ1zA==",
+      "filename": "1670311357308.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "gRztBPAxSlcReRXQdsRXWg==",
+      "filename": "Fi_i4ZCVQAAxpvu.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "ctFq4BPnEI/ThJt7k8iPtg==",
+      "filename": "85909827_p0.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "/Qjm+E3lAn4o6XOEn/vfZQ==",
+      "filename": "1411080605021.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "6gwB7KTgb+n18JdCZZQAsA==",
+      "filename": "1425869933112.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "fko9xku/w+VVOuHV4E8pjQ==",
+      "filename": "アカギ#11_178.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "NMi6zS4fz31TDQ8qbxurtw==",
+      "filename": "アカギ#11_177.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "acmn53s6A43K6gZ2KsV4pA==",
+      "filename": "アカギ#11_176.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "4q4oPye9W07zDH9wVR50uA==",
+      "filename": "アカギ#11_175.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "DiyXD4/ML7DsbLJZDG22xg==",
+      "filename": "アカギ#11_174.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "zWJ4+rhswdTWCSN1mj8phg==",
+      "filename": "アカギ#11_173.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "X3F707ToFQ9EmROMLhbOtQ==",
+      "filename": "アカギ#11_172.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "5VZ+5RaSCv6l1zjPko2kmw==",
+      "filename": "アカギ#11_169.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "zKkEEE6oc1XKlf+bfoV5XA==",
+      "filename": "アカギ#11_168.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "xpDqqjUIqhDYatveX+hm4w==",
+      "filename": "アカギ#11_167.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "gXYYsOBb7975KTrzs+VGLg==",
+      "filename": "アカギ#11_166.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "RTXybXDecftHSL1Eye39oA==",
+      "filename": "アカギ#11_165.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "yQb0oKGRJ1eFKjjBj149lg==",
+      "filename": "アカギ#11_164.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "/G48k35AnuvAwMcZUtMN1A==",
+      "filename": "アカギ#11_163.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "G5bZ6JJl+zTmlyTkkqI2XA==",
+      "filename": "アカギ#11_162.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "cvCwOoKckjtZH11bBT4M/Q==",
+      "filename": "アカギ#11_161.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "tvDr0oyInNLJB1+41kwW9Q==",
+      "filename": "アカギ#11_160.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "ulDzbPlmUuKDjsvOxdLRkA==",
+      "filename": "アカギ#11_159.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "7QC/XI+5cTUzULHCFInqMg==",
+      "filename": "アカギ#11_158.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "WniuZ+75UigfWsseIWqnpA==",
+      "filename": "アカギ#11_157.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "t5yqMhdYgGfXmvCwf/+hRw==",
+      "filename": "アカギ#11_156.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "2hvq4drvRKFhorLTgruOLQ==",
+      "filename": "アカギ#11_153.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "JO44QN+Zhv+BhXaVxK5OKQ==",
+      "filename": "アカギ#11_152.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Y1eOC+dFaQ+BpMNuCe9I4g==",
+      "filename": "アカギ#11_151.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "2s0X1k+RaG9HJtbswSO2qA==",
+      "filename": "アカギ#11_150.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "BsOKJGw01V6mC3/0IsATmQ==",
+      "filename": "new-gridman-universe-show-info-v0-vwbwmhq70hoc1.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "PlqrjmztkvehkJenvUKjLg==",
+      "filename": "IMG_4615.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "B4j1ilJzAzot2w5W8wnweg==",
+      "filename": "1700248658219002.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "7tT47pOyeNuYXADod2sigQ==",
+      "filename": "アカギ#11_232.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "0jkdIbReBVjsEeEe7gjnvQ==",
+      "filename": "アカギ#11_231.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "8rRb7kuFv9roTDcjy+DEoQ==",
+      "filename": "アカギ#11_230.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "WOOYySfwzxYMkD2jxeml/w==",
+      "filename": "アカギ#11_229.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "p58VvU2hUNUzB50aDUiFzA==",
+      "filename": "アカギ#11_228.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "a0XvL8WSDqmt+gojN0tpkQ==",
+      "filename": "アカギ#11_227.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "pe0IrdGUOo23ZdXSdruMmg==",
+      "filename": "アカギ#11_226.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "U5d1KsstLz7ftBKqLqDETA==",
+      "filename": "アカギ#11_225.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "tIdsLNjiKXMO7BF8qCGuTQ==",
+      "filename": "アカギ#11_224.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "iKxGTqcnEPdaygMmCcfzpQ==",
+      "filename": "アカギ#11_223.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "ruIjX7QOsML3Uh0MnbQNZA==",
+      "filename": "アカギ#11_222.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "N0y1Qr20u+TVl4geOJiYYA==",
+      "filename": "アカギ#11_219.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "QklZCv+k4fB+tbUD7HcUKQ==",
+      "filename": "アカギ#11_218.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "zDvUeVjmIPoiKgaeo3bKmQ==",
+      "filename": "アカギ#11_217.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "zN0K481Hf+9bLKc77ABf5Q==",
+      "filename": "アカギ#11_216.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "qCOc++wr56eHycW0+lDmaA==",
+      "filename": "アカギ#11_008.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "blS43ZMaafllb1OWwx+Bhg==",
+      "filename": "アカギ#11_005.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Xk4cNEyFOYbhzB+QjPB8fw==",
+      "filename": "アカギ#11_004.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "gvVwTBAS2CCIpBourTkTLw==",
+      "filename": "アカギ#11_001.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "cYtOXhCBrboDgFMlomGKWw==",
+      "filename": "IMG_20240531_022628_033.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "FQ7DDaTm94J3rWB0efVkoA==",
+      "filename": "Et2tstNVIAU3yZt-orig.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "FG8+BY92bON6tPSmgQY27A==",
+      "filename": "1699558688595197.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "ZumcGGjRGAjgSS/uh5D57A==",
+      "filename": "118404277_p15_master1200.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "J/uuoOGN4HULxdOndaag4Q==",
+      "filename": "1714306597439816.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "ua55pGgiGNmEV/vrFSc59w==",
+      "filename": "1559107628756.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "kWiCkuZjVs8sNHXQQGZf3w==",
+      "filename": "__shibuya_rin_idolmaster_and_1_more_drawn_by_yoshiki360__b2507987e3cc02fc58f04af931ce0e5d.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "mY7YWS9QFBBsIYQCz9yQDQ==",
+      "filename": "Yakedo Shoujo.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "ofJDDRuERZEQgQR1WEMc7w==",
+      "filename": "da79ce094f4ae6c0fc6af60791698fe0dc75ca5d.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "lQuKthEoo/X5J00KIIop9g==",
+      "filename": "FiAorDVacAEtO4G.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "7pgzmqV1Z79tbH49H0pxeA==",
+      "filename": "20230105_114601.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "x8sDeqq7yb6tgW+gCcpS2A==",
+      "filename": "3B620E7A-F323-4443-8376-8400F6501871.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "ja9vXR4jFIraykgy+KMq8g==",
+      "filename": "91975190_p0.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "juube7+5KthRGlgBf1yHvA==",
+      "filename": "167124606011616860.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Lam3XhyriRFP+skKrfAl6A==",
+      "filename": "1671318843606565.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "6RHhkDjVpOpzpzzSMa1N/g==",
+      "filename": "Aussie uniforms.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "ZyWMZbA4pU7bye10q4Os/A==",
+      "filename": "102878737_p0_master1200.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "yI8U1tTu5UKVBLJDMFfuTg==",
+      "filename": "アカギ#11_042.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "MiUgP0KV6XM1gcTrezmRlA==",
+      "filename": "アカギ#11_041.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "bWWrgLScjgZuCzPLY20qkQ==",
+      "filename": "アカギ#11_040.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Xi80SlwH6BWzEx/y6+zTJQ==",
+      "filename": "アカギ#11_039.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "6NBB55lCvaPpbwJyLWlTOA==",
+      "filename": "アカギ#11_038.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "+eg0L0z7QSjlHTunVyfE2g==",
+      "filename": "アカギ#11_037.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "zFB6We6Q2axosezs2MWmRg==",
+      "filename": "アカギ#11_036.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "/EGQxQSUeDjwNiIGGeapuw==",
+      "filename": "アカギ#11_035.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "G6tL1bOYV6PT4J/EZnJylQ==",
+      "filename": "アカギ#11_034.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "SqGsG418zKryW0zweELtVg==",
+      "filename": "アカギ#11_029.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "N72ygt0J/lmuo8ej1k5kVQ==",
+      "filename": "アカギ#11_028.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "CzwtaW/eKqyTxPW76F8kiA==",
+      "filename": "アカギ#11_027.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "zOht+TtM7k4W+clLyUvLRw==",
+      "filename": "アカギ#11_026.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "DGjNb2M2NT+N9U4eBpGvEg==",
+      "filename": "アカギ#11_025.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "dmV8thY8LjI5KLxPy0sOsQ==",
+      "filename": "アカギ#11_024.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "VSAlEdPbA0ZPrq4I4JbDwg==",
+      "filename": "アカギ#11_023.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "s5BNY5reCMs2aAJtXNtXXQ==",
+      "filename": "アカギ#11_022.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "XkcYh+58PRWmS5Syipvohw==",
+      "filename": "アカギ#11_019.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "ZeBHRLo/Nz+AB64U1zU3Wg==",
+      "filename": "アカギ#11_018.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "RKxxIsx6tndHvmzkitBl0Q==",
+      "filename": "アカギ#11_017.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "16BhpFntl/tr6gGB6GXA6w==",
+      "filename": "アカギ#11_013.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "OLQ7F2T+ocXGHoHFEw5yww==",
+      "filename": "アカギ#11_012.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "6VMhxBjNPeq6nM/DNObozQ==",
+      "filename": "アカギ#11_011.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "5Mpxfs2lfm0ArMDo6zRBag==",
+      "filename": "アカギ#11_010.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "J8n4EaYJzwutq+BpSlCNnw==",
+      "filename": "アカギ#11_009.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "gQuITe1pRgEjWN4TNUCClg==",
+      "filename": "09.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Cz0N13AoKYfkjyDDCMSatg==",
+      "filename": "07.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "urT5pkQ4TrYfBWhDhW4B6Q==",
+      "filename": "1769081436518.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "W3mBIG/E4SAoSfO6/gEluw==",
+      "filename": "11.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "dY5il7k//oj45Z57EUXd6A==",
+      "filename": "06.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "5Tf9h5qIwNEJVFEi239d5Q==",
+      "filename": "01.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "k0Xnt7s9qTtuo3fnaDCELg==",
+      "filename": "HTirXMnaYAABoaa.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "vs5wD8uZJdRQsD5H4vsPDg==",
+      "filename": "1202008980430.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "K2lcU2ffxj4RWmdeJIlXYg==",
+      "filename": "HRXojpoa4AAfjjV.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "L6EaoqQRprPb2dqFMr/wGA==",
+      "filename": "1785981808821175.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "0ateIcwvtrhy8YL/X4I1sA==",
+      "filename": "__unryuu_katsuragi_and_amagi_kantai_collection_drawn_by_gahaku__561ede978354c8c88b0574fb87a3c141.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "LNhjuyXrScxL3ETuSGapSg==",
+      "filename": "1635677856856063.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "1FKo5GhXdw04nBipLJ/H7A==",
+      "filename": "292[1].jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "xhA/VpZ/nNrFNW8Q+EsuaQ==",
+      "filename": "animal abuser gf.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "tgulBavaNazTJWpApzBpJA==",
+      "filename": "102121340_p1_master1200.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "aVlj1fSVvjW0op4BYYrxFQ==",
+      "filename": "Yakedo Shoujo - Chapter 1 - 26.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "FdLbBumzq+Ng0g9RzdU4ng==",
+      "filename": "TnC7Aj2aAAANHDq.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "N8Nj/JVN6RJSbXkk4OSqoA==",
+      "filename": "TnC7AjNaYAcI1kp.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "GbxA6s1uotIeyOMHWNriWg==",
+      "filename": "TnC7AiqaEAEXth1.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "QaUyDMYkMGAq7SjsX7yy8A==",
+      "filename": "sna1v2bztlib1.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "TLdbCNF5lVlz+srtJqOs7Q==",
+      "filename": "yu.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "s2OGCzw3RrHGeFphgUEHqw==",
+      "filename": "fuyu.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "NSHAxuyS/+HNKIY6NmvyWQ==",
+      "filename": "115835098_p1.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "RI09EDAaTvH23jVKYfr3dw==",
+      "filename": "GundamSousei_c17_ENG.rar-GundamSousei_c17_ENG-009.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "AjqORqtdQR8Io9i077Bmfg==",
+      "filename": "IMG_2422.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "UbFAkmCUxustEsMfPVPtdg==",
+      "filename": "Konjiki.No.Gash!!-v20ch999pg999a[Null].jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "k5RPf5zKkOcZxTj0A0S0AQ==",
+      "filename": "oto calm.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "vaDQXcVT+G23wwwGzjyoUA==",
+      "filename": "0008-002.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "G4QC8HsBI8YsSw6JnI7NMQ==",
+      "filename": "1686235054442.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "nzZ8tCc84JLHdBXD2NYWTQ==",
+      "filename": "1657473688625.gif",
+      "reason": "non-PNG 860x1200 image (.gif) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "JQAhthCXo52DW5RGOxLTbA==",
+      "filename": "im not crying.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "NRedn8SBha7tSeHde+UhUw==",
+      "filename": "104928586_p0.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "KYt61bUo6mSmZw4/66lu/A==",
+      "filename": "0027.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "czApzM3Nr5Uh/FPy8SvvUw==",
+      "filename": "15839496032502.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "pTH2rVoZ49f1iMsjPBdeWg==",
+      "filename": "Senjougahara.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "bkuQiUXqCs/Y8iP/REF+qg==",
+      "filename": "c1041891785.1.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "jUuCQzYwzxUEMy2Te9Y1iw==",
+      "filename": "1506708307.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "oB6L+NDLdGvOmoiIzWmV3w==",
+      "filename": "1637554604149.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "u6sMtkGitkO9nLfTSZlaDA==",
+      "filename": "abe8ec9c6dcfda20021cfc5f8d8db7d1.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "GXP2npCbjQLXclTor345MQ==",
+      "filename": "94829584_p0.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "V69mwCnfCbKsm3l/v37BIw==",
+      "filename": "20241121_225925.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "KZACmr8x8TVsqpuHL5UTsg==",
+      "filename": "1648430202520.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "UYPI15jt/iETe1bxin2png==",
+      "filename": "20241030_011948.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "6LWTKfJLBlG2ympSTx0Z0w==",
+      "filename": "GZbrHkbasAQaxYq.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "2x8KnVDDaEmURrimYdl3vQ==",
+      "filename": "i-img860x1200-1703666012vlypv3294502.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "iONe0ix4BgWBVWPH1XugGA==",
+      "filename": "1.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "IrfDmdBJW4mW+FU7Ml26Jw==",
+      "filename": "ERNYPIxUwAAeG-4.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "cFdta6DYedo4j3xk58ko9w==",
+      "filename": "char and haman.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "bk8+CMNgiE5BDdW5ObeHBA==",
+      "filename": "1701850624965.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "4qmOB0oGPr+dyiceGN6vww==",
+      "filename": "1701802288578935.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "7OWTbTg7oslMWzRPZVlSSg==",
+      "filename": "canongigue48-1709570825488347262-img1.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "niEPn2XSgh0oPnHl32SQLA==",
+      "filename": "akgig.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "JK3pOr/1HrofuLdwW+vY3A==",
+      "filename": "[Hachimitsu_Scans]_Nettaigyo_b01_01.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "m5860ZXgCmKxLk1tANERag==",
+      "filename": "Gh-w975aIAAZd8x.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "bDIIZdmRPML5LNP7oTIwvg==",
+      "filename": "Pokemon_manga.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "fwYKrQGna3hxV8PXyWrIcQ==",
+      "filename": "132.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "nEjHHInLWn/e/i9LeNQ3fA==",
+      "filename": "131.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "eC0PZiqdi4qSC1A629Bh9w==",
+      "filename": "130.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "WIO6BSquROloRaN98ItG1Q==",
+      "filename": "128.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "2DPtsvWv86aF/d7k+oQvVA==",
+      "filename": "127.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "gkzfNVnxxN+zx0VEAWea7g==",
+      "filename": "126.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "gco79I7fQnJC4hY8IJ19vQ==",
+      "filename": "125.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "bCyFPFhpKDE1OMvJHdct6w==",
+      "filename": "124.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "WkEMi3mKkqmHlL/5x7LcjQ==",
+      "filename": "123.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "18AsMsTtAs8kln3H117sdQ==",
+      "filename": "122.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "1TFg/55QGlx22aPuKlt0jw==",
+      "filename": "121.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "CEN7RMfYdaOhTdT1K6gmww==",
+      "filename": "120.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "arySnIsNOL4mjn+jpvRXvQ==",
+      "filename": "119.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "eJpCOfVAt0WCvbr4NnSSqQ==",
+      "filename": "118.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Jv3OZT81sdFIwLxKzNi4mg==",
+      "filename": "117.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "w4zxQao8Ai2tSa9AHAcFbA==",
+      "filename": "116.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "c2Y2FokA6w2HSd/FsEo6ZA==",
+      "filename": "115.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "PfMGUinKh3FWJrTGxBoIbw==",
+      "filename": "114.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "nuNU8SBl9dugO/DhSqH66A==",
+      "filename": "113.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "GbKXIcElcCCvqEg26Hls2w==",
+      "filename": "112.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "V/657peop+kCbv0xTjR4kA==",
+      "filename": "1745821612674083.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "v231bQ/gbhzQCpOO5VNMtQ==",
+      "filename": "17015d341018327a4469e35a79c69b7e.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "GAlRQex7IebDtPjd9abUBA==",
+      "filename": "1658991063096951.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "o4Ivvqc752Gy6dqwrK/K0w==",
+      "filename": "405fed587e60631993104f62f8f568f3d030c17ee0b63b475a25dbcad6e8a04b.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "w6A2Ec48D3v6voQ5x77g8w==",
+      "filename": "96858821_p0.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "QEfM03kGDyR1Dyb2O5a5EA==",
+      "filename": "318.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "Hb6n5IyngBnTJEkYaSLrLw==",
+      "filename": "senseiplugsuits.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "4PLbPCcujouQildF/SFT0g==",
+      "filename": "0062.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "y3qjrROf44wfYn8h50iskQ==",
+      "filename": "Dr Du Ming.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "KsZNtYDKvzz2tnP3ouORIA==",
+      "filename": "Princess.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "8qz8LErdtldfO8fM4qzpbg==",
+      "filename": "faa8515a487890920e35cdc5fd8b4da1.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "M5NOoG7m9uJdg9XVg8llfQ==",
+      "filename": "F0nGFhHaIAIBYUR.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "b0sZ2E6+vqQr05cfnjtf9A==",
+      "filename": "00.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    },
+    {
+      "md5Base64": "+8R/zTKfnrtGdNO4vINoPw==",
+      "filename": "1685383908900962.jpg",
+      "reason": "non-PNG 860x1200 image (.jpg) — unrelated anime/fanart"
+    }
+  ],
+  "relatedTextLeads": [
+    {
+      "archive": "https://desuarchive.org",
+      "board": "a",
+      "thread": 243672284,
+      "post": 243675120,
+      "ts": 1665439262,
+      "url": "https://desuarchive.org/a/thread/243672284/#243675120",
+      "snippet": ">>243674950 Kiwi shitposting from hospital bed sounds preem tho. Bonus points for Falco mention and something along the lines of: <Lun4cy>: Maine is dead <Blue_Milk>: Good"
+    }
+  ]
+}
