@@ -2,7 +2,7 @@
 
 A self-contained HTML-text remake and archival restoration of **77ChatArchives** (*Cyberpunk: Edgerunners* / `77Net/Chat` fan chat logs), featuring all **30 original 2022 archival pages** (29 AO3 chapters + 1 recovered missing chapter) plus **5 clearly badged unofficial fan-continuation finale chapters** covering Episodes 8–10.
 
-Every chapter is recreated verbatim as selectable, searchable HTML/CSS terminal text with only the **19 actual inline pictures** embedded as local images—zero external CDN dependencies, working identically on GitHub Pages or directly via `file://`.
+Every chapter is recreated verbatim as selectable, searchable HTML/CSS terminal text with all **19 actual inline pictures** base64-embedded—**both `index.html` and `77ChatArchives.complete.html` are 100% standalone single-file HTML documents** with zero external or relative runtime asset dependencies. Either file can be copied anywhere and opened completely offline (or hosted directly on GitHub Pages), while `src/`, `styles/`, `data/`, and `assets/` remain clean editable sources.
 
 ## Editions Included
 
@@ -18,8 +18,13 @@ Every chapter is recreated verbatim as selectable, searchable HTML/CSS terminal 
 
 ## Usage & Verification
 
-- **Read locally:** Open `index.html` or `77ChatArchives.complete.html` directly in any browser (`file://`), or serve with `python3 -m http.server`.
+- **Read locally (100% standalone):** Open `index.html` or `77ChatArchives.complete.html` directly in any browser (`file://`)—you can even copy either single `.html` file by itself to another folder or device with no sibling files required.
 - **GitHub Pages:** Ready to serve directly from the repository root with zero build step.
+- **Rebuild standalone HTML files after editing sources (`src/`, `styles/`, `data/`, `assets/`):**
+  ```bash
+  python3 scripts/build_standalone_index.py
+  python3 scripts/generate_complete_html.py
+  ```
 - **Run integrity & logic tests:**
   ```bash
   node --test tests/archive-integrity.test.mjs tests/search-and-state.test.mjs
