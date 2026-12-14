@@ -142,6 +142,18 @@ a:focus-visible {
 
 .topbar-theme-btn {
   margin-left: auto;
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 3px;
+  background: #ffffff;
+  color: #111111;
+  border: 1px solid #ffffff;
+}
+
+.topbar-theme-btn:hover:not(:disabled) {
+  background: #e6e6e6;
+  color: #000000;
 }
 
 .btn.is-active {
@@ -149,6 +161,18 @@ a:focus-visible {
   color: var(--bg-void);
   border-color: var(--rail-inner);
   font-weight: 700;
+}
+
+body[data-theme="light"] .topbar-theme-btn,
+body[data-theme="light"] .topbar-theme-btn.is-active {
+  background: #111111;
+  color: #ffffff;
+  border: 1px solid #111111;
+}
+
+body[data-theme="light"] .topbar-theme-btn:hover:not(:disabled) {
+  background: #2b2b2b;
+  color: #ffffff;
 }
 
 /* White Background / Black Text Light Theme */

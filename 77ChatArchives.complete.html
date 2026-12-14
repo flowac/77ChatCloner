@@ -207,9 +207,115 @@
       .terminal-inner { padding: 12px 12px 16px; }
       .msg-chat { grid-template-columns: 1fr; row-gap: 1px; }
     }
+
+    /* Prominent Top-Right Light/Dark Toggle Bar */
+    .top-utility-bar {
+      position: sticky;
+      top: 10px;
+      z-index: 20;
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 6px;
+      pointer-events: none;
+    }
+    .theme-toggle-btn {
+      pointer-events: auto;
+      padding: 6px 14px;
+      font-family: "Courier New", "SF Mono", "Menlo", "Monaco", "Consolas", "Liberation Mono", monospace;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      border-radius: 3px;
+      background: #ffffff;
+      color: #111111;
+      border: 1px solid #ffffff;
+      cursor: pointer;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+    }
+    .theme-toggle-btn:hover {
+      background: #e6e6e6;
+      color: #000000;
+    }
+    .theme-toggle-btn:focus-visible {
+      outline: 2px solid #ff2e2e;
+      outline-offset: 2px;
+    }
+
+    /* White Background / Black Text Light Theme */
+    body[data-theme="light"] {
+      background: #ffffff;
+      color: #111111;
+    }
+    body[data-theme="light"] a { color: #991b1b; }
+    body[data-theme="light"] a:hover { color: #000000; }
+    body[data-theme="light"] .theme-toggle-btn {
+      background: #111111;
+      color: #ffffff;
+      border-color: #111111;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.16);
+    }
+    body[data-theme="light"] .theme-toggle-btn:hover {
+      background: #2b2b2b;
+      color: #ffffff;
+    }
+    body[data-theme="light"] .theme-toggle-btn:focus-visible {
+      outline-color: #111111;
+    }
+    body[data-theme="light"] .meta h1 { color: #000000; }
+    body[data-theme="light"] .meta h2 { color: #111111; }
+    body[data-theme="light"] .meta.recovered-chapter h2 { color: #a11212; }
+    body[data-theme="light"] .meta.continuation-chapter h2 { color: #0b5d7a; }
+    body[data-theme="light"] .meta dl.tags,
+    body[data-theme="light"] .toc-box {
+      background: #f7f7f7;
+      border-color: #c8c8c8;
+    }
+    body[data-theme="light"] .meta dt,
+    body[data-theme="light"] .toc-box summary {
+      color: #111111;
+    }
+    body[data-theme="light"] #afterword {
+      border-top-color: #c8c8c8;
+    }
+    body[data-theme="light"] blockquote.userstuff {
+      background: #f7f7f7;
+      border-left-color: #444444;
+    }
+    body[data-theme="light"] .terminal-outer {
+      --rail-outer: #c8c8c8;
+      --rail-mid: #444444;
+      --rail-inner: #111111;
+      --text-primary: #111111;
+      --text-bright: #000000;
+      --text-handle: #000000;
+      --text-server: #444444;
+      --text-greentext: #1d6b26;
+      background: #ffffff;
+      box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+    }
+    body[data-theme="light"] .terminal-inner,
+    body[data-theme="light"] .inline-media img {
+      background: #ffffff;
+    }
+    body[data-theme="light"] .terminal-outer.is-2020 {
+      --rail-outer: #b7d8c0;
+      --rail-mid: #1b5e20;
+      --rail-inner: #14532d;
+      --text-primary: #14532d;
+      --text-bright: #052e16;
+      --text-handle: #052e16;
+      --text-server: #1b5e20;
+      --text-greentext: #1b5e20;
+      box-shadow: 0 2px 16px rgba(20, 83, 45, 0.12);
+    }
   </style>
 </head>
 <body>
+
+<div class="top-utility-bar">
+  <button type="button" id="btn-theme" class="theme-toggle-btn" aria-pressed="false" title="Toggle white background / black text">Light</button>
+</div>
 
 <div id="preface">
   <h2 class="toc-heading">Preface</h2>
@@ -2039,6 +2145,41 @@
   <h2 class="toc-heading">Afterword</h2>
   <p class="message">Please <a href="https://archiveofourown.org/works/42673071/comments/new">drop by the Archive and comment</a> to let the creator know if you enjoyed their work!</p>
 </div>
+
+<script>
+(function () {
+  'use strict';
+  var KEY = '77net_complete_theme_v1';
+  var btn = document.getElementById('btn-theme');
+  var theme = 'classic';
+  try {
+    if (window.localStorage && window.localStorage.getItem(KEY) === 'light') {
+      theme = 'light';
+    }
+  } catch (_e) {}
+
+  function apply() {
+    var isLight = theme === 'light';
+    document.body.setAttribute('data-theme', isLight ? 'light' : 'classic');
+    if (btn) {
+      btn.textContent = isLight ? 'Dark' : 'Light';
+      btn.setAttribute('aria-pressed', isLight ? 'true' : 'false');
+    }
+  }
+
+  if (btn) {
+    btn.addEventListener('click', function () {
+      theme = theme === 'light' ? 'classic' : 'light';
+      try {
+        if (window.localStorage) window.localStorage.setItem(KEY, theme);
+      } catch (_e) {}
+      apply();
+    });
+  }
+
+  apply();
+})();
+</script>
 
 </body>
 </html>
