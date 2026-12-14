@@ -193,6 +193,8 @@ test('77ChatArchives.complete.html and index.html are 100% standalone single-fil
     assert.ok(!/<img\b[^>]*\bsrc\s*=\s*(["'])\s*\1/i.test(doc), `${name} must not contain empty <img src=""> tags`);
     assert.ok(!doc.includes('assets/originals/'), `${name} must not reference assets/originals/`);
     assert.ok(!doc.includes('assets/inline/'), `${name} must embed inline images as base64 data URIs, not assets/inline/ paths`);
+    assert.ok(doc.includes('id="btn-theme"'), `${name} must include the top-right #btn-theme Light/Dark toggle`);
+    assert.ok(doc.includes('data-theme="light"'), `${name} must include data-theme="light" styling rules`);
   }
 
   let expectedInlineCount = 0;
