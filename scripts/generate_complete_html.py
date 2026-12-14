@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """
-Generates 77ChatArchives.complete.html directly from data/archive.js.
+Generates a 100% standalone, single-file 77ChatArchives.complete.html from data/archive.js.
 Retains classic AO3 archival structure (#preface, .meta, #chapters, #afterword),
-recreates all 30 chapters as authentic, selectable HTML/CSS 77Net/Chat (and 20Net/Chat)
-terminal cards with crossing-corner double-rail borders, and embeds <img> tags ONLY
-for the 19 actual inline media attachments (assets/inline/*.png) — zero chapter PNGs.
+recreates all 35 chapters as authentic, selectable HTML/CSS 77Net/Chat (and 20Net/Chat)
+terminal cards with crossing-corner double-rail borders, and embeds all 19 actual inline
+media attachments as base64 data:image/png;base64,... URIs (zero external or relative runtime loads).
 """
 
+import base64
 import html
 import json
 import re
@@ -15,6 +16,19 @@ from pathlib import Path
 
 ROOT = Path("/Users/flow/77arc")
 OUT_HTML = ROOT / "77ChatArchives.complete.html"
+_DATA_URI_CACHE = {}
+
+
+def to_data_uri(rel_src: str) -> str:
+    if rel_src in _DATA_URI_CACHE:
+        return _DATA_URI_CACHE[rel_src]
+    p = ROOT / rel_src
+    raw = p.read_bytes()
+    ext = p.suffix.lower()
+    mime = "image/jpeg" if ext in (".jpg", ".jpeg") else "image/png"
+    uri = f"data:{mime};base64,{base64.b64encode(raw).decode('ascii')}"
+    _DATA_URI_CACHE[rel_src] = uri
+    return uri
 
 
 def load_archive():
@@ -73,7 +87,7 @@ def render_message_html(msg):
 
     img = msg.get("image")
     if img and img.get("src"):
-        src = img["src"]
+        src = to_data_uri(img["src"])
         alt = img.get("alt") or "Inline attachment"
         w_attr = f' width="{int(img["width"])}"' if img.get("width") else ""
         h_attr = f' height="{int(img["height"])}"' if img.get("height") else ""
@@ -439,7 +453,7 @@ def generate_html(archive):
   <p class="message">
     <b>77ChatArchives (Complete HTML Text Edition)</b><br />
     Posted originally on the <a href="https://archiveofourown.org/">Archive of Our Own</a> at <a href="https://archiveofourown.org/works/42673071">https://archiveofourown.org/works/42673071</a>.<br />
-    All {total} chapters ({archival_count} Archival [{ao3_count} AO3 + {rec_count} Recovered] + {cont_count} Fan Continuation) are recreated as selectable HTML text. Only the {inline_count} actual inline pictures are embedded as self-contained local images. Interactive terminal edition: <a href="index.html">index.html</a>.
+    All {total} chapters ({archival_count} Archival [{ao3_count} AO3 + {rec_count} Recovered] + {cont_count} Fan Continuation) are recreated as selectable HTML text. All {inline_count} inline pictures are base64-embedded so this single HTML file works 100% offline with zero external or relative asset dependencies. Interactive reader: <a href="index.html">index.html</a>.
   </p>
 
   <div class="meta">

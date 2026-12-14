@@ -175,16 +175,25 @@ test('self-contained runtime loads: zero external http(s):// src=, <link href=, 
   }
 });
 
-test('77ChatArchives.complete.html recreates all 35 chapters as HTML text with ONLY the 19 inline images (zero chapter PNGs)', () => {
-  const htmlPath = path.join(ROOT, '77ChatArchives.complete.html');
-  assert.ok(fs.existsSync(htmlPath), '77ChatArchives.complete.html must exist');
-  const html = fs.readFileSync(htmlPath, 'utf8');
+test('77ChatArchives.complete.html and index.html are 100% standalone single-file HTMLs with all 19 base64 inline images and zero external/relative runtime loads', () => {
+  const completePath = path.join(ROOT, '77ChatArchives.complete.html');
+  const indexPath = path.join(ROOT, 'index.html');
+  assert.ok(fs.existsSync(completePath), '77ChatArchives.complete.html must exist');
+  assert.ok(fs.existsSync(indexPath), 'index.html must exist');
+  const html = fs.readFileSync(completePath, 'utf8');
+  const indexHtml = fs.readFileSync(indexPath, 'utf8');
 
-  // Must NOT embed remote imgur images, chapter-as-image assets/originals/*.png, or empty src=""
-  assert.ok(!/src="https?:\/\/i\.imgur\.com/i.test(html), '77ChatArchives.complete.html must not load remote Imgur images');
-  assert.ok(!/<img\b[^>]*src="assets\/originals\//i.test(html), '77ChatArchives.complete.html must NOT embed assets/originals/ chapter PNGs');
-  assert.ok(!/<img\b[^>]*src=""/i.test(html), '77ChatArchives.complete.html must NOT contain empty <img src=""> tags');
-  assert.ok(!html.includes('assets/originals/'), '77ChatArchives.complete.html must not reference assets/originals/');
+  // Strict single-file standalone checks on BOTH HTML files
+  for (const [name, doc] of [['77ChatArchives.complete.html', html], ['index.html', indexHtml]]) {
+    assert.ok(!/<script\b[^>]*\bsrc\s*=/i.test(doc), `${name} must not have external/relative <script src=...> tags`);
+    assert.ok(!/<link\b[^>]*\brel\s*=\s*["']stylesheet["']/i.test(doc), `${name} must not have external/relative stylesheet <link> tags`);
+    assert.ok(!/\bsrc\s*=\s*["']https?:\/\//i.test(doc), `${name} must not load remote http(s):// src=`);
+    assert.ok(!/<link\b[^>]*\bhref\s*=\s*["']https?:\/\//i.test(doc), `${name} must not load remote http(s):// <link href=`);
+    assert.ok(!/\burl\(\s*["']?https?:\/\//i.test(doc), `${name} must not load remote http(s):// CSS url()`);
+    assert.ok(!/<img\b[^>]*\bsrc\s*=\s*(["'])\s*\1/i.test(doc), `${name} must not contain empty <img src=""> tags`);
+    assert.ok(!doc.includes('assets/originals/'), `${name} must not reference assets/originals/`);
+    assert.ok(!doc.includes('assets/inline/'), `${name} must embed inline images as base64 data URIs, not assets/inline/ paths`);
+  }
 
   let expectedInlineCount = 0;
   for (const e of ARCHIVE.entries) {
@@ -215,13 +224,16 @@ test('77ChatArchives.complete.html recreates all 35 chapters as HTML text with O
     for (const m of e.messages) {
       if (m.image && m.image.src) {
         expectedInlineCount += 1;
-        assert.ok(html.includes(`src="${m.image.src}"`), `Missing inline image ${m.image.src} in 77ChatArchives.complete.html`);
-        assert.ok(fs.existsSync(path.join(ROOT, m.image.src)), `Inline image missing on disk: ${m.image.src}`);
+        const imgAbs = path.join(ROOT, m.image.src);
+        assert.ok(fs.existsSync(imgAbs), `Inline image missing on disk: ${m.image.src}`);
+        const expectedDataUri = `data:image/png;base64,${fs.readFileSync(imgAbs).toString('base64')}`;
+        assert.ok(html.includes(`src="${expectedDataUri}"`), `Missing base64 inline image for ${m.image.src} in 77ChatArchives.complete.html`);
+        assert.ok(indexHtml.includes(expectedDataUri), `Missing base64 inline image for ${m.image.src} in standalone index.html`);
       }
     }
   }
 
-  // Exact <img> tag count must equal the 19 actual inline images
+  // Exact <img> tag count must equal the 19 actual inline images in 77ChatArchives.complete.html
   const imgTags = html.match(/<img\b[^>]*>/gi) || [];
   assert.equal(imgTags.length, expectedInlineCount, `Expected exactly ${expectedInlineCount} <img> tags, found ${imgTags.length}`);
   assert.equal(expectedInlineCount, 19, 'Expected 19 inline images');
