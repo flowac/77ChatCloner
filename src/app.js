@@ -71,7 +71,7 @@
     }
   }
 
-  function selectEntry(entryId, messageIndex, shouldScroll) {
+  function selectEntry(entryId, messageIndex, shouldScroll, ensureActiveVisible) {
     var entry = findEntryById(entryId);
     if (!entry) return;
     currentEntryId = entry.id;
@@ -85,15 +85,18 @@
       syncSidebarVisibility();
     }
 
-    render();
+    render(Boolean(ensureActiveVisible));
 
     if (messageIndex != null) {
       var targetEl = document.getElementById('msg-' + entry.id + '-' + messageIndex);
       if (targetEl) {
         targetEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
       }
-    } else if (shouldScroll) {
-      window.scrollTo({ top: 0, behavior: 'auto' });
+    } else if (shouldScroll && els.stage) {
+      els.stage.scrollTop = 0;
+    }
+    if (els.stage && typeof els.stage.focus === 'function') {
+      els.stage.focus({ preventScroll: true });
     }
   }
 
@@ -107,7 +110,7 @@
     }
   }
 
-  function render() {
+  function render(ensureActiveVisible) {
     applyTheme();
     syncSidebarVisibility();
 
@@ -119,8 +122,16 @@
     }
 
     var readSet = new Set(appState.readIds);
+    var prevSidebarScroll = els.entryList.scrollTop;
     els.entryCount.textContent = String(entries.length);
     els.entryList.innerHTML = Renderer.renderSidebarEntries(entries, currentEntryId, readSet);
+    els.entryList.scrollTop = prevSidebarScroll;
+    if (ensureActiveVisible) {
+      var activeBtn = els.entryList.querySelector('.entry-item.is-selected');
+      if (activeBtn && typeof activeBtn.scrollIntoView === 'function') {
+        activeBtn.scrollIntoView({ block: 'nearest' });
+      }
+    }
     els.stage.innerHTML = activeEntry
       ? Renderer.renderEntryBlock(activeEntry, currentJumpKey)
       : '<div class="empty-state">No chapters available.</div>';
@@ -154,7 +165,7 @@
   function navigateDelta(delta) {
     var targetId = State.getAdjacentEntryId(entries, currentEntryId, delta);
     if (targetId) {
-      selectEntry(targetId, null, true);
+      selectEntry(targetId, null, true, true);
     }
   }
 
@@ -175,7 +186,7 @@
   els.entryList.addEventListener('click', function (ev) {
     var btn = ev.target.closest('[data-entry-id]');
     if (!btn) return;
-    selectEntry(btn.getAttribute('data-entry-id'), null, true);
+    selectEntry(btn.getAttribute('data-entry-id'), null, true, false);
   });
 
   els.stage.addEventListener('click', function (ev) {
@@ -207,7 +218,7 @@
   window.addEventListener('hashchange', function () {
     var parsed = State.parseHash(window.location.hash);
     if (parsed.entryId && findEntryById(parsed.entryId)) {
-      selectEntry(parsed.entryId, parsed.messageIndex, parsed.messageIndex == null);
+      selectEntry(parsed.entryId, parsed.messageIndex, parsed.messageIndex == null, true);
     }
   });
 
@@ -229,12 +240,15 @@
     currentJumpKey = initialHash.messageIndex != null ? (initialHash.entryId + ':m' + initialHash.messageIndex) : '';
   }
 
-  render();
+  render(true);
 
   if (initialHash.entryId && initialHash.messageIndex != null) {
     var initEl = document.getElementById('msg-' + initialHash.entryId + '-' + initialHash.messageIndex);
     if (initEl) {
       initEl.scrollIntoView({ behavior: 'auto', block: 'center' });
     }
+  }
+  if (els.stage && typeof els.stage.focus === 'function') {
+    els.stage.focus({ preventScroll: true });
   }
 })();

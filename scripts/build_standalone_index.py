@@ -80,18 +80,9 @@ def main():
   </style>
 </head>
 <body>
-  <header class="topbar" role="banner">
-    <button type="button" id="btn-sidebar" class="btn btn-icon" aria-label="Toggle chapter list" title="Toggle chapter list">&#9776;</button>
-    <div class="brand">
-      <span>77Net/Chat</span>
-      <span class="brand-sub">// /ntr/-netrunners</span>
-    </div>
-    <button type="button" id="btn-theme" class="btn topbar-theme-btn" aria-pressed="false" title="Toggle white background / black text">Light</button>
-  </header>
-
   <div id="drawer-backdrop" class="drawer-backdrop"></div>
 
-  <div class="workspace">
+  <div class="app-shell">
     <aside id="sidebar" class="sidebar" aria-label="Chapters">
       <div class="sidebar-header">
         <span>Chapters</span>
@@ -100,14 +91,25 @@ def main():
       <nav id="entry-list" class="entry-list" aria-label="Chat log chapters"></nav>
     </aside>
 
-    <main id="stage" class="stage" role="main" tabindex="-1"></main>
-  </div>
+    <div class="main-column">
+      <header class="topbar" role="banner">
+        <button type="button" id="btn-sidebar" class="btn btn-icon" aria-label="Toggle chapter list" title="Toggle chapter list">&#9776;</button>
+        <div class="brand">
+          <span>77Net/Chat</span>
+          <span class="brand-sub">// /ntr/-netrunners</span>
+        </div>
+        <button type="button" id="btn-theme" class="btn topbar-theme-btn" aria-pressed="false" title="Toggle white background / black text">Light</button>
+      </header>
 
-  <footer id="bottom-nav" class="bottom-nav" role="contentinfo">
-    <button type="button" id="btn-prev" class="btn">&larr; Prev</button>
-    <div id="nav-info" class="bottom-nav-info">Loading archive...</div>
-    <button type="button" id="btn-next" class="btn">Next &rarr;</button>
-  </footer>
+      <main id="stage" class="stage" role="main" tabindex="-1"></main>
+
+      <footer id="bottom-nav" class="bottom-nav" role="contentinfo">
+        <button type="button" id="btn-prev" class="btn">&larr; Prev</button>
+        <div id="nav-info" class="bottom-nav-info">Loading archive...</div>
+        <button type="button" id="btn-next" class="btn">Next &rarr;</button>
+      </footer>
+    </div>
+  </div>
 
   <!-- Inline Image Lightbox -->
   <div id="modal-lightbox" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
