@@ -136,13 +136,11 @@
       bodyParts.push('<span>' + renderFormattedText(msg.text, msg.boldToken) + '</span>');
     }
     if (msg.image && msg.image.src) {
-      var cap = msg.image.alt || 'Inline attachment';
       bodyParts.push(
         '<div class="inline-media-wrap">' +
-          '<button type="button" class="inline-media-btn" data-lightbox-src="' + esc(msg.image.src) + '" data-lightbox-caption="' + esc(cap) + '">' +
-            '<img class="inline-media-img" src="' + esc(msg.image.src) + '" alt="' + esc(cap) + '" loading="lazy" />' +
+          '<button type="button" class="inline-media-btn" data-lightbox-src="' + esc(msg.image.src) + '">' +
+            '<img class="inline-media-img" src="' + esc(msg.image.src) + '" alt="" loading="lazy" />' +
           '</button>' +
-          '<div class="inline-media-caption">' + esc(cap) + '</div>' +
         '</div>'
       );
     }

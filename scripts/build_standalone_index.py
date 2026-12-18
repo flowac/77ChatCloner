@@ -120,7 +120,6 @@ def main():
       </div>
       <div class="modal-body">
         <img id="lightbox-img" class="lightbox-img" alt="" />
-        <div id="lightbox-caption" class="lightbox-caption"></div>
       </div>
     </div>
   </div>
