@@ -121,12 +121,11 @@ def render_message_html(msg):
     img = msg.get("image")
     if img and img.get("src"):
         src = to_data_uri(img["src"])
-        alt = img.get("alt") or "Inline attachment"
         w_attr = f' width="{int(img["width"])}"' if img.get("width") else ""
         h_attr = f' height="{int(img["height"])}"' if img.get("height") else ""
         body_parts.append(
             '<div class="inline-media">'
-            f'<img src="{esc(src)}" alt="{esc(alt)}"{w_attr}{h_attr} loading="lazy" />'
+            f'<img src="{esc(src)}" alt=""{w_attr}{h_attr} loading="lazy" />'
             '</div>'
         )
 
@@ -336,16 +335,17 @@ def generate_html(archive):
       --rail-outer: #4e0101;
       --rail-mid: #910000;
       --rail-inner: #bd0000;
-      --text-primary: #bd0000;
+      --text-primary: #e01a1a;
       --text-bright: #e01a1a;
-      --text-handle: #d41515;
-      --text-server: #a81010;
-      --text-greentext: #c93b2b;
+      --text-handle: #e01a1a;
+      --text-server: #c92828;
+      --text-greentext: #f05442;
       position: relative;
       background: #010101;
       color: var(--text-primary);
-      font-family: "Courier New", "SF Mono", "Menlo", "Monaco", "Consolas", "Liberation Mono", monospace;
+      font-family: ui-monospace, "SF Mono", "Menlo", "Monaco", "Consolas", "Liberation Mono", "Courier New", monospace;
       font-size: 15px;
+      font-weight: 500;
       line-height: 1.52;
       padding: 14px 16px;
       box-shadow: 0 0 28px rgba(78, 1, 1, 0.38), inset 0 0 20px rgba(78, 1, 1, 0.22);
@@ -393,7 +393,7 @@ def generate_html(archive):
     }}
     .terminal-net-title {{
       font-size: 24px;
-      font-weight: 700;
+      font-weight: 800;
       letter-spacing: 0.04em;
       color: var(--text-bright);
       line-height: 1.2;
@@ -406,7 +406,7 @@ def generate_html(archive):
     }}
     .terminal-channel {{
       font-size: 16px;
-      font-weight: 700;
+      font-weight: 800;
       color: var(--text-primary);
       letter-spacing: 0.02em;
     }}
@@ -430,7 +430,7 @@ def generate_html(archive):
     }}
     .msg-handle {{
       color: var(--text-handle);
-      font-weight: 700;
+      font-weight: 800;
       white-space: nowrap;
     }}
     .msg-body {{
@@ -450,7 +450,7 @@ def generate_html(archive):
       text-decoration-thickness: 1.5px;
     }}
     .msg-bold-token {{
-      font-weight: 700;
+      font-weight: 800;
       color: var(--text-bright);
       font-style: normal;
     }}
@@ -490,7 +490,7 @@ def generate_html(archive):
     .theme-toggle-btn {{
       pointer-events: auto;
       padding: 6px 14px;
-      font-family: "Courier New", "SF Mono", "Menlo", "Monaco", "Consolas", "Liberation Mono", monospace;
+      font-family: ui-monospace, "SF Mono", "Menlo", "Monaco", "Consolas", "Liberation Mono", "Courier New", monospace;
       font-size: 13px;
       font-weight: 700;
       letter-spacing: 0.04em;

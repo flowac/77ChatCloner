@@ -27,8 +27,7 @@
     btnNext: document.getElementById('btn-next'),
     navInfo: document.getElementById('nav-info'),
     modalLightbox: document.getElementById('modal-lightbox'),
-    lightboxImg: document.getElementById('lightbox-img'),
-    lightboxCaption: document.getElementById('lightbox-caption')
+    lightboxImg: document.getElementById('lightbox-img')
   };
 
   var appState = State.loadState(window.localStorage);
@@ -151,10 +150,10 @@
     els.navInfo.textContent = (idx + 1) + ' / ' + entries.length + ' · ' + activeEntry.title;
   }
 
-  function openLightbox(src, caption) {
+  function openLightbox(src) {
+    if (!els.modalLightbox || !els.lightboxImg) return;
     els.lightboxImg.src = src;
-    els.lightboxImg.alt = caption || '';
-    els.lightboxCaption.textContent = caption || '';
+    els.lightboxImg.alt = '';
     els.modalLightbox.hidden = false;
   }
 
@@ -192,7 +191,7 @@
   els.stage.addEventListener('click', function (ev) {
     var lbBtn = ev.target.closest('[data-lightbox-src]');
     if (lbBtn) {
-      openLightbox(lbBtn.getAttribute('data-lightbox-src'), lbBtn.getAttribute('data-lightbox-caption'));
+      openLightbox(lbBtn.getAttribute('data-lightbox-src'));
     }
   });
 

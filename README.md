@@ -2,8 +2,8 @@
 
 Standalone HTML-text remaster of **77ChatArchives** (*Cyberpunk: Edgerunners* fan chat logs): all **29 AO3 chapters**, the missing **Part 7** (*Meeting the In-Law*) restored from 4chan `/a/` & `r/Edgerunners`, plus **5 unofficial Episodes 8–10 fan-continuation chapters**.
 
-- **[`index.html`](index.html)** — Two-pane reader with left chapter nav, Light/Dark toggle, and inline image lightbox.
-- **[`77ChatArchives.complete.html`](77ChatArchives.complete.html)** — Single-page AO3-style HTML-text edition.
+- **[`index.html`](https://flowac.github.io/77ChatCloner/)** — Two-pane reader with left chapter nav, Light/Dark toggle, and inline image lightbox.
+- **[`77ChatArchives.complete.html`](https://flowac.github.io/77ChatCloner/77ChatArchives.complete.html)** — Single-page AO3-style HTML-text edition.
 
 Both HTML files are 100% self-contained (all CSS, JS, and inline images base64-embedded) and work offline via `file://` or on GitHub Pages (`https://flowac.github.io/77ChatCloner/`).
 
